@@ -1,6 +1,12 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-07 20:30 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-07 23:00 (CST)。
+
+## 2026-12-07 23:00 同步归档（+3 条）
+
+- **[大规模报错与故障]** **OpenAI API 将于 12 月 11 日正式停服 GPT-5 全系与 o3 系列，未迁移请求将返回 404**（2026-12-07）— 距离硬停服仅剩 4 天，硬编码旧模型 ID 的服务需立即迁移至 GPT-6 系列。[OpenAI Deprecations](https://platform.openai.com/docs/deprecations)
+- **[CS 职业赛场]** **PGL Major Singapore 2026 八强对阵与赛程公布：FURIA、Spirit、Vitality 同处死亡半区**（2026-12-07）— 12 月 10–13 日新加坡室内体育馆开战，下半区强强对话，NAVI 与 G2 同处另一半区。[HLTV](https://www.hltv.org/news)
+- **[模型与发布]** **OpenAI 与 Anthropic 联合披露前沿模型发现传统加密弱点，科技巨头加速向后量子加密迁移**（2026-12-05）— 两家实验室在测试中独立发现传统加密底层弱点，推动行业将 PQC 迁移提前至 2027 年上半年。[Anthropic News](https://www.anthropic.com/news)
 
 ## 2026-12-07 试跑归档（8 条）
 
