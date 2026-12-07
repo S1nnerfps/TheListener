@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-07T20:15:00+08:00",
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "hours": [9, 12, 15, 18, 21],
+    "retention_hours_for_recent": 48
+  },
+  "importance_criteria": {
+    "high": "重大突破、核心版本/产品发布、行业格局变化、重要政策或投融资、或明确命中高优先级关注项（永久写入重要归档）",
+    "medium": "值得了解的阶段性进展、优质深度分析、趋势信号（仅保留在近48小时动态流，不进入永久归档）",
+    "low": "常规资讯、重复报道、低信号噪音（默认过滤）"
+  },
+  "topics": [],
+  "global_exclude_keywords": []
+}
