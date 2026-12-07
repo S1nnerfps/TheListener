@@ -1,16 +1,172 @@
 {
-  "version": "1.0",
-  "updated_at": "2026-12-07T20:15:00+08:00",
+  "version": "2.0",
+  "updated_at": "2026-12-07T20:25:00+08:00",
   "schedule": {
     "timezone": "Asia/Shanghai",
     "hours": [9, 12, 15, 18, 21],
-    "retention_hours_for_recent": 48
+    "max_age_days": 5,
+    "retention_hours_for_recent": 120
   },
   "importance_criteria": {
-    "high": "重大突破、核心版本/产品发布、行业格局变化、重要政策或投融资、或明确命中高优先级关注项（永久写入重要归档）",
-    "medium": "值得了解的阶段性进展、优质深度分析、趋势信号（仅保留在近48小时动态流，不进入永久归档）",
-    "low": "常规资讯、重复报道、低信号噪音（默认过滤）"
+    "high": "重大模型发布/定价调整/大规模故障、CS大赛结果或重磅转会、V社大版本更新、二游官方前瞻/新角色/重大活动或高可信爆料、显卡/内存/存储显著调价或高性价比拐点（永久进入重要归档）",
+    "medium": "常规行业动态、赛场热议、小版本补丁、一般活动资讯、常规价格波动（仅保留在近5天动态中，过期自动清理，不进入永久归档）",
+    "low": "超过5天的旧闻、无来源传言、重复水帖（直接过滤，不采集）"
   },
-  "topics": [],
+  "categories": [
+    {
+      "id": "ai",
+      "name": "AI 前沿",
+      "short_name": "AI",
+      "description": "各大 AI 公司新模型发布与预告、定价/额度/重置策略调整、大规模报错与服务故障。",
+      "subcategories": [
+        {
+          "id": "ai-models",
+          "name": "模型与发布",
+          "priority": "high",
+          "description": "OpenAI、Anthropic、Google DeepMind/Gemini、xAI、Meta、DeepSeek、阿里通义、智谱、月之暗面等新模型发布、预告与核心能力更新。",
+          "keywords": ["OpenAI", "Anthropic", "Claude", "Gemini", "DeepSeek", "Grok", "Llama", "Qwen", "模型发布", "预告"]
+        },
+        {
+          "id": "ai-pricing",
+          "name": "定价与重置",
+          "priority": "high",
+          "description": "API 与订阅制价格调整、速率限制变化、额度重置策略、套餐权益调整。",
+          "keywords": ["API pricing", "price cut", "rate limit", "reset", "定价调整", "降价", "额度重置", "订阅"]
+        },
+        {
+          "id": "ai-incidents",
+          "name": "大规模报错与故障",
+          "priority": "high",
+          "description": "主流 AI 服务大规模报错、宕机、性能降级、事故复盘与补偿通知。",
+          "keywords": ["outage", "incident", "elevated error rates", "down", "大规模报错", "宕机", "服务异常"]
+        }
+      ],
+      "channels": [
+        { "name": "OpenAI News", "url": "https://openai.com/news/", "type": "official" },
+        { "name": "OpenAI Status", "url": "https://status.openai.com/", "type": "status" },
+        { "name": "Anthropic News", "url": "https://www.anthropic.com/news", "type": "official" },
+        { "name": "Anthropic Status", "url": "https://status.anthropic.com/", "type": "status" },
+        { "name": "Google DeepMind / Gemini Blog", "url": "https://blog.google/technology/ai/", "type": "official" },
+        { "name": "xAI News", "url": "https://x.ai/news", "type": "official" },
+        { "name": "DeepSeek", "url": "https://www.deepseek.com/", "type": "official" },
+        { "name": "Hacker News", "url": "https://news.ycombinator.com/", "type": "community" },
+        { "name": "r/LocalLLaMA", "url": "https://www.reddit.com/r/LocalLLaMA/", "type": "community" },
+        { "name": "机器之心", "url": "https://www.jiqizhixin.com/", "type": "media" }
+      ]
+    },
+    {
+      "id": "cs-valve",
+      "name": "CS & V社",
+      "short_name": "CS / V社",
+      "description": "CS 职业赛场热议话题、赛果与重磅转会，以及 Valve 官方 CS2 和 Deadlock 更新与爆料。",
+      "subcategories": [
+        {
+          "id": "cs-esports",
+          "name": "CS 职业赛场",
+          "priority": "high",
+          "description": "Major / IEM / BLAST / EPL 等大赛结果、焦点对局、选手转会与阵容变动、社区热议话题。",
+          "keywords": ["CS2", "HLTV", "Major", "IEM", "BLAST", "ESL", "transfer", "roster", "转会", "赛果"]
+        },
+        {
+          "id": "cs2-updates",
+          "name": "CS2 更新与爆料",
+          "priority": "high",
+          "description": "Valve CS2 官方更新日志、地图池与武器平衡调整、大行动/饰品机制、可靠数据挖掘爆料。",
+          "keywords": ["CS2 update", "Release Notes", "Valve", "Operation", "Gabe Follower", "CS2更新", "爆料"]
+        },
+        {
+          "id": "deadlock-updates",
+          "name": "Deadlock 更新与爆料",
+          "priority": "high",
+          "description": "Valve Deadlock 官方补丁说明、新英雄/装备/地图机制更新、测试进度与爆料。",
+          "keywords": ["Deadlock", "Valve", "patch notes", "update", "leak", "Deadlock更新", "新英雄"]
+        }
+      ],
+      "channels": [
+        { "name": "HLTV", "url": "https://www.hltv.org/", "type": "media" },
+        { "name": "CS2 Official Updates", "url": "https://www.counter-strike.net/news/updates", "type": "official" },
+        { "name": "Deadlock Steam News", "url": "https://store.steampowered.com/news/app/1422450", "type": "official" },
+        { "name": "r/GlobalOffensive", "url": "https://www.reddit.com/r/GlobalOffensive/", "type": "community" },
+        { "name": "r/DeadlockTheGame", "url": "https://www.reddit.com/r/DeadlockTheGame/", "type": "community" },
+        { "name": "Liquipedia Counter-Strike", "url": "https://liquipedia.net/counterstrike/Main_Page", "type": "wiki" },
+        { "name": "5EPlay", "url": "https://www.5eplay.com/", "type": "media" }
+      ]
+    },
+    {
+      "id": "gacha",
+      "name": "二游情报",
+      "short_name": "二游",
+      "description": "原神、绝区零、Umamusume（简中服）的官方前瞻、版本、角色、联动、大小活动及重要爆料。",
+      "subcategories": [
+        {
+          "id": "genshin",
+          "name": "原神",
+          "priority": "high",
+          "description": "官方前瞻特别节目、版本更新、新角色与卡池、联动合作、大小活动及高可信度爆料。",
+          "keywords": ["原神", "前瞻", "卡池", "新角色", "联动", "活动", "爆料", "Genshin Impact"]
+        },
+        {
+          "id": "zzz",
+          "name": "绝区零",
+          "priority": "high",
+          "description": "官方前瞻、版本更新、新代理人/音擎/邦布、联动、大小活动及高可信度爆料。",
+          "keywords": ["绝区零", "ZZZ", "前瞻", "代理人", "卡池", "联动", "活动", "爆料"]
+        },
+        {
+          "id": "umamusume-cn",
+          "name": "Umamusume 简中服",
+          "priority": "high",
+          "description": "《闪耀！优俊少女》简中服官方前瞻、版本日程、新赛马娘与协助卡池、联动、大小活动及重要爆料。",
+          "keywords": ["闪耀优俊少女", "赛马娘", "简中服", "国服", "卡池", "活动", "联动", "前瞻"]
+        }
+      ],
+      "channels": [
+        { "name": "米游社 · 原神", "url": "https://www.miyoushe.com/ys/", "type": "official" },
+        { "name": "米游社 · 绝区零", "url": "https://www.miyoushe.com/zzz/", "type": "official" },
+        { "name": "B站 · 闪耀优俊少女官方", "url": "https://space.bilibili.com/1605658905", "type": "official" },
+        { "name": "HoYoLAB", "url": "https://www.hoyolab.com/", "type": "official" },
+        { "name": "NGA 玩家社区", "url": "https://bbs.nga.cn/", "type": "community" },
+        { "name": "r/Genshin_Impact_Leaks", "url": "https://www.reddit.com/r/Genshin_Impact_Leaks/", "type": "community" },
+        { "name": "r/Zenlesszonezeroleaks_", "url": "https://www.reddit.com/r/Zenlesszonezeroleaks_/", "type": "community" }
+      ]
+    },
+    {
+      "id": "hardware",
+      "name": "硬件行情",
+      "short_name": "硬件",
+      "description": "NVIDIA/AMD 主流消费级显卡动态定价与二手性价比、DDR4/DDR5 内存各家价格对比、SSD/HDD 存储价格动态。",
+      "subcategories": [
+        {
+          "id": "hw-gpu",
+          "name": "显卡与二手",
+          "priority": "high",
+          "description": "NVIDIA/AMD 主流消费级显卡全新与二手市场动态价格、性价比对比、降价/缺货与新品发售动态。",
+          "keywords": ["RTX", "RX", "NVIDIA", "AMD", "显卡价格", "性价比", "二手显卡", "闲鱼", "降价"]
+        },
+        {
+          "id": "hw-ram",
+          "name": "内存 DDR4/5",
+          "priority": "high",
+          "description": "市面主流品牌 DDR4/DDR5 内存条价格对比、颗粒行情、涨跌趋势与好价推荐。",
+          "keywords": ["DDR4", "DDR5", "内存价格", "DRAM", "海力士", "长鑫", "性价比", "内存条"]
+        },
+        {
+          "id": "hw-storage",
+          "name": "存储 SSD/HDD",
+          "priority": "high",
+          "description": "主流消费级 NVMe SSD 与机械硬盘价格对比、NAND 闪存涨跌趋势与性价比动态。",
+          "keywords": ["SSD", "NVMe", "HDD", "NAND", "固态硬盘", "机械硬盘", "存储价格", "性价比"]
+        }
+      ],
+      "channels": [
+        { "name": "什么值得买 · 电脑数码", "url": "https://www.smzdm.com/fenlei/diannaoshuma/", "type": "price" },
+        { "name": "TrendForce 集邦咨询", "url": "https://www.trendforce.com/", "type": "industry" },
+        { "name": "VideoCardz", "url": "https://videocardz.com/", "type": "media" },
+        { "name": "TechPowerUp", "url": "https://www.techpowerup.com/", "type": "media" },
+        { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/", "type": "media" },
+        { "name": "中关村在线硬件", "url": "https://diy.zol.com.cn/", "type": "media" }
+      ]
+    }
+  ],
   "global_exclude_keywords": []
 }
