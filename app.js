@@ -1,25 +1,48 @@
 (function () {
   const MAX_AGE_MS = 5 * 24 * 60 * 60 * 1000;
+  const CST_OFFSET_MS = 8 * 60 * 60 * 1000;
+
+  const TIER_META = {
+    official: { label: "官方", group: "official_media" },
+    status: { label: "官方", group: "official_media" },
+    tier1_insider: { label: "知名爆料", group: "insider_hot" },
+    community_hot: { label: "高热帖", group: "insider_hot" },
+    community: { label: "热帖", group: "insider_hot" },
+    rumor: { label: "传闻", group: "insider_hot" },
+    media: { label: "媒体", group: "official_media" },
+    price: { label: "行情", group: "official_media" },
+    industry: { label: "行研", group: "official_media" },
+    wiki: { label: "资料", group: "official_media" },
+  };
 
   const state = {
     mainTab: "overview",
     subTab: "all",
     search: "",
+    sourceFilter: "all",
+    sortBy: "time",
     onlyImportant: false,
     latest: null,
     recent: null,
     archive: null,
     watchlist: null,
+    countdownTimerId: null,
+    lastAutoRefreshSlot: null,
   };
 
   const els = {
     lastUpdated: document.getElementById("lastUpdated"),
+    countdownPill: document.getElementById("countdownPill"),
+    countdownNext: document.getElementById("countdownNext"),
+    countdownTimer: document.getElementById("countdownTimer"),
     refreshBtn: document.getElementById("refreshBtn"),
     themeBtn: document.getElementById("themeBtn"),
     mainTabs: document.getElementById("mainTabs"),
     toolbar: document.getElementById("toolbar"),
     subTabs: document.getElementById("subTabs"),
     searchInput: document.getElementById("searchInput"),
+    sourceFilter: document.getElementById("sourceFilter"),
+    sortSelect: document.getElementById("sortSelect"),
     onlyImportant: document.getElementById("onlyImportant"),
     importantToggleWrap: document.getElementById("importantToggleWrap"),
     contentArea: document.getElementById("contentArea"),
@@ -47,12 +70,15 @@
       .replace(/'/g, "&#39;");
   }
 
+  function pad2(n) {
+    return String(n).padStart(2, "0");
+  }
+
   function formatTime(iso) {
     if (!iso) return "";
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return iso;
-    const pad = (n) => String(n).padStart(2, "0");
-    return `${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+    return `${pad2(d.getMonth() + 1)}-${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
   }
 
   function isWithin5Days(item) {
@@ -63,26 +89,112 @@
     return Date.now() - d.getTime() <= MAX_AGE_MS;
   }
 
+  function getScheduleHours() {
+    const hours = state.watchlist?.schedule?.hours;
+    if (Array.isArray(hours) && hours.length) {
+      return [...hours].map(Number).filter((h) => !Number.isNaN(h)).sort((a, b) => a - b);
+    }
+    return [9, 12, 15, 18, 21];
+  }
+
+  function computeNextSchedule() {
+    const hours = getScheduleHours();
+    const nowUtcMs = Date.now();
+    const cstNow = new Date(nowUtcMs + CST_OFFSET_MS);
+    const y = cstNow.getUTCFullYear();
+    const m = cstNow.getUTCMonth();
+    const d = cstNow.getUTCDate();
+
+    for (const h of hours) {
+      const slotUtcMs = Date.UTC(y, m, d, h, 0, 0) - CST_OFFSET_MS;
+      if (slotUtcMs > nowUtcMs) {
+        return {
+          targetMs: slotUtcMs,
+          label: `下次 ${pad2(h)}:00`,
+          slotKey: `${y}-${m + 1}-${d}-${h}`,
+        };
+      }
+    }
+
+    const firstHour = hours[0];
+    const tomorrowUtcMs = Date.UTC(y, m, d + 1, firstHour, 0, 0) - CST_OFFSET_MS;
+    return {
+      targetMs: tomorrowUtcMs,
+      label: `明日 ${pad2(firstHour)}:00`,
+      slotKey: `${y}-${m + 1}-${d + 1}-${firstHour}`,
+    };
+  }
+
+  function updateCountdown() {
+    const next = computeNextSchedule();
+    const diffSec = Math.max(0, Math.floor((next.targetMs - Date.now()) / 1000));
+    const hh = Math.floor(diffSec / 3600);
+    const mm = Math.floor((diffSec % 3600) / 60);
+    const ss = diffSec % 60;
+
+    if (els.countdownNext) els.countdownNext.textContent = next.label;
+    if (els.countdownTimer) els.countdownTimer.textContent = `${pad2(hh)}:${pad2(mm)}:${pad2(ss)}`;
+    if (els.countdownPill) {
+      const hrsText = getScheduleHours().map((h) => `${pad2(h)}:00`).join(" / ");
+      els.countdownPill.title = `排班：每天 ${hrsText} (Asia/Shanghai) · 距离${next.label}还有 ${pad2(hh)}小时${pad2(mm)}分${pad2(ss)}秒`;
+    }
+
+    if (diffSec === 0 && state.lastAutoRefreshSlot !== next.slotKey) {
+      state.lastAutoRefreshSlot = next.slotKey;
+      setTimeout(loadAll, 2000);
+    }
+  }
+
+  function startCountdown() {
+    if (state.countdownTimerId) clearInterval(state.countdownTimerId);
+    updateCountdown();
+    state.countdownTimerId = setInterval(updateCountdown, 1000);
+  }
+
+  function inferSourceTier(item) {
+    if (item.source_tier && TIER_META[item.source_tier]) return item.source_tier;
+    const src = (item.source_name || "").toLowerCase();
+    if (/krl|overdrive|gabe follower|thourcs|kopite7kimi|homdgcat|内鬼|爆料|leaks/.test(src)) return "tier1_insider";
+    if (/reddit|nga|贴吧|x\.com|twitter|热帖|hacker news/.test(src)) return "community_hot";
+    if (/官方|openai|anthropic|google|deepseek|valve|米游社|hoyolab|b站官方|status/.test(src)) return "official";
+    return "media";
+  }
+
+  function inferSignalScore(item) {
+    if (typeof item.signal_score === "number" && !Number.isNaN(item.signal_score)) {
+      return item.signal_score;
+    }
+    return item.importance === "high" ? 80 : 62;
+  }
+
   async function fetchJson(path) {
     const res = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return res.json();
   }
 
-  function getLiveItems() {
-    const map = new Map();
-    const add = (it) => {
-      if (!it || !isWithin5Days(it)) return;
-      const key = it.url || it.id || it.title;
-      if (!map.has(key)) map.set(key, it);
-    };
-    (state.latest?.items || []).forEach(add);
-    (state.recent?.runs || []).forEach((r) => (r.items || []).forEach(add));
-    return Array.from(map.values()).sort((a, b) => {
+  function sortItems(items) {
+    return [...items].sort((a, b) => {
+      if (state.sortBy === "score") {
+        const diff = inferSignalScore(b) - inferSignalScore(a);
+        if (diff !== 0) return diff;
+      }
       const ta = new Date(a.published_at || a.collected_at || 0).getTime();
       const tb = new Date(b.published_at || b.collected_at || 0).getTime();
       return tb - ta;
     });
+  }
+
+  function getLiveItems() {
+    const map = new Map();
+    const add = (it) => {
+      if (!it || !isWithin5Days(it)) return;
+      const key = it.id || it.url || it.title;
+      if (!map.has(key)) map.set(key, it);
+    };
+    (state.latest?.items || []).forEach(add);
+    (state.recent?.runs || []).forEach((r) => (r.items || []).forEach(add));
+    return sortItems(Array.from(map.values()));
   }
 
   function getCategories() {
@@ -167,7 +279,13 @@
     });
   }
 
-  function matchesSearch(item) {
+  function matchesFilters(item) {
+    if (state.sourceFilter !== "all") {
+      const tier = inferSourceTier(item);
+      const group = TIER_META[tier]?.group || "official_media";
+      if (group !== state.sourceFilter) return false;
+    }
+
     if (!state.search.trim()) return true;
     const q = state.search.trim().toLowerCase();
     const hay = [
@@ -177,6 +295,7 @@
       item.source_name,
       item.category_name,
       item.subcategory_name,
+      inferSourceTier(item),
       ...(item.tags || []),
     ]
       .filter(Boolean)
@@ -189,14 +308,34 @@
     const isHigh = item.importance === "high";
     const safeUrl = item.url ? esc(item.url) : "#";
     const tags = (item.tags || []).map((t) => `<span class="tag">#${esc(t)}</span>`).join("");
+    const tier = inferSourceTier(item);
+    const tierLabel = TIER_META[tier]?.label || "媒体";
+    const tierClass =
+      tier === "official" || tier === "status"
+        ? "badge-tier-official"
+        : tier === "tier1_insider"
+        ? "badge-tier-tier1_insider"
+        : tier === "community_hot" || tier === "community" || tier === "rumor"
+        ? "badge-tier-community_hot"
+        : "badge-tier-media";
+    const score = typeof item.signal_score === "number" ? item.signal_score : null;
+    const confBadge =
+      item.confidence === "unconfirmed"
+        ? `<span class="badge-unconfirmed">未官宣</span>`
+        : item.confidence === "likely"
+        ? `<span class="badge-unconfirmed">高可信爆料</span>`
+        : "";
 
     return `
       <article class="item ${isHigh ? "important" : ""}">
         <div class="item-meta">
           <div class="item-badges">
             ${isHigh ? `<span class="badge-star">★ 重要</span>` : ""}
+            <span class="badge-tier ${tierClass}">${esc(tierLabel)}</span>
+            ${confBadge}
             ${item.subcategory_name ? `<span class="badge-sub">${esc(item.subcategory_name)}</span>` : ""}
             ${item.source_name ? `<span>${esc(item.source_name)}</span>` : ""}
+            ${score !== null ? `<span class="badge-score" title="多维信号评分">S:${score}</span>` : ""}
           </div>
           <span>${formatTime(item.published_at || item.collected_at)}</span>
         </div>
@@ -215,7 +354,7 @@
 
   function renderOverview() {
     const latest = state.latest || {};
-    let items = getLiveItems().filter(matchesSearch);
+    let items = getLiveItems().filter(matchesFilters);
     if (state.subTab !== "all") items = items.filter((it) => it.category_id === state.subTab);
     if (state.onlyImportant) items = items.filter((it) => it.importance === "high");
 
@@ -237,7 +376,7 @@
   }
 
   function renderCategory(catId) {
-    let items = getLiveItems().filter((it) => it.category_id === catId && matchesSearch(it));
+    let items = getLiveItems().filter((it) => it.category_id === catId && matchesFilters(it));
     if (state.subTab !== "all") items = items.filter((it) => it.subcategory_id === state.subTab);
     if (state.onlyImportant) items = items.filter((it) => it.importance === "high");
 
@@ -247,27 +386,46 @@
   }
 
   function renderArchive() {
-    let items = (state.archive?.items || []).filter(matchesSearch);
+    let items = sortItems((state.archive?.items || []).filter(matchesFilters));
     if (state.subTab !== "all") items = items.filter((it) => it.category_id === state.subTab);
 
     els.contentArea.innerHTML = items.length
       ? `<div class="feed">${items.map(renderItem).join("")}</div>`
-      : `<div class="empty">重要归档暂无记录（仅永久保留高重要度信息）。</div>`;
+      : `<div class="empty">重要归档暂无匹配记录（仅永久保留高重要度信息）。</div>`;
   }
 
   function renderWatchlist() {
     const wl = state.watchlist || {};
     const criteria = wl.importance_criteria || {};
+    const scoring = wl.signal_scoring || {};
+    const tiers = scoring.source_tiers || {};
     const cats = getCategories();
 
     const ruleHtml = `
       <div class="brief-box">
         <div class="brief-meta">
-          <span>采集与归档规则</span>
-          <span>时效上限：${wl.schedule?.max_age_days || 5} 天</span>
+          <span>采集、打分与防假料算法</span>
+          <span>时效上限：${wl.schedule?.max_age_days || 5} 天 · 归档阈值 ≥ ${scoring.thresholds?.high || 75}</span>
         </div>
         <p class="brief-text"><strong>★ 重要（永久归档）：</strong>${esc(criteria.high || "-")}</p>
         <p class="brief-text" style="margin-top:4px;"><strong>· 一般（仅留 5 天）：</strong>${esc(criteria.medium || "-")}</p>
+        ${scoring.anti_rumor_guard ? `<p class="brief-text" style="margin-top:6px;"><strong>🛡 防假料护栏：</strong>${esc(scoring.anti_rumor_guard)}</p>` : ""}
+        ${
+          Object.keys(tiers).length
+            ? `<div class="score-grid">
+                ${Object.entries(tiers)
+                  .map(
+                    ([, info]) => `
+                  <div class="score-box">
+                    <strong>${esc(info.label)} · 基础分 ${info.base_weight}</strong>
+                    <span>${esc(info.description)}</span>
+                  </div>
+                `
+                  )
+                  .join("")}
+              </div>`
+            : ""
+        }
       </div>
     `;
 
@@ -291,10 +449,10 @@
           </div>
           <div class="channel-row">
             ${(c.channels || [])
-              .map(
-                (ch) =>
-                  `<a class="channel-chip" href="${esc(ch.url || "#")}" target="_blank" rel="noopener noreferrer">${esc(ch.name)} ↗</a>`
-              )
+              .map((ch) => {
+                const tLabel = TIER_META[ch.type]?.label || "";
+                return `<a class="channel-chip" href="${esc(ch.url || "#")}" target="_blank" rel="noopener noreferrer">${esc(ch.name)}${tLabel ? `<span class="channel-type">${esc(tLabel)}</span>` : ""} ↗</a>`;
+              })
               .join("")}
           </div>
         </div>
@@ -326,6 +484,7 @@
       state.archive = archive;
       state.watchlist = watchlist;
 
+      startCountdown();
       renderMainTabs();
       renderSubTabs();
       renderContent();
@@ -341,6 +500,18 @@
       state.search = e.target.value;
       renderContent();
     });
+    if (els.sourceFilter) {
+      els.sourceFilter.addEventListener("change", (e) => {
+        state.sourceFilter = e.target.value;
+        renderContent();
+      });
+    }
+    if (els.sortSelect) {
+      els.sortSelect.addEventListener("change", (e) => {
+        state.sortBy = e.target.value;
+        renderContent();
+      });
+    }
     els.onlyImportant.addEventListener("change", (e) => {
       state.onlyImportant = e.target.checked;
       renderContent();
@@ -351,5 +522,6 @@
 
   initTheme();
   bindEvents();
+  startCountdown();
   loadAll();
 })();

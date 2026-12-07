@@ -1,56 +1,101 @@
 {
-  "version": "2.0",
-  "updated_at": "2026-12-07T20:25:00+08:00",
+  "version": "2.1",
+  "updated_at": "2026-12-08T00:45:00+08:00",
   "schedule": {
     "timezone": "Asia/Shanghai",
     "hours": [9, 12, 15, 18, 21],
     "max_age_days": 5,
     "retention_hours_for_recent": 120
   },
+  "signal_scoring": {
+    "formula": "SignalScore = Clamp(0..100, SourceWeight + HeatScore + CorroborationScore + SubstanceScore + FreshnessScore - NoisePenalty)",
+    "thresholds": {
+      "high": 75,
+      "medium": 55,
+      "drop_below": 55
+    },
+    "source_tiers": {
+      "official": {
+        "label": "官方",
+        "base_weight": 40,
+        "description": "官方博客、官方公告、官方状态页、开发者更新日志"
+      },
+      "tier1_insider": {
+        "label": "知名爆料",
+        "base_weight": 34,
+        "description": "历史命中率高的知名业内爆料人、记者、数据挖掘者（如 KRL、OverDrive、Gabe Follower、kopite7kimi、HomDGCat 等）"
+      },
+      "media": {
+        "label": "垂直媒体",
+        "base_weight": 28,
+        "description": "主流垂直媒体、赛事/行情数据平台（HLTV、TrendForce、VideoCardz、什么值得买等）"
+      },
+      "community_hot": {
+        "label": "高热帖",
+        "base_weight": 16,
+        "description": "X/Reddit/NGA/B站/贴吧等高热度私人帖子与社区热议（需凭借高互动热度或硬证据/交叉印证达标）"
+      },
+      "rumor": {
+        "label": "传闻",
+        "base_weight": 6,
+        "description": "匿名或低信誉单源传闻，默认过滤，仅在出现硬证据与多源交叉印证时收录"
+      }
+    },
+    "dimensions": {
+      "heat_max": 22,
+      "corroboration_max": 18,
+      "substance_max": 12,
+      "freshness_max": 8,
+      "noise_penalty_max": 35
+    },
+    "anti_rumor_guard": "非官方爆料或高热私人帖要进入永久归档（high），必须同时满足 signal_score >= 75 且具备硬证据或双源以上交叉印证（corroboration >= 10），并在标题/摘要注明「爆料/未官宣」及标注 confidence。"
+  },
   "importance_criteria": {
-    "high": "重大模型发布/定价调整/大规模故障、CS大赛结果或重磅转会、V社大版本更新、二游官方前瞻/新角色/重大活动或高可信爆料、显卡/内存/存储显著调价或高性价比拐点（永久进入重要归档）",
-    "medium": "常规行业动态、赛场热议、小版本补丁、一般活动资讯、常规价格波动（仅保留在近5天动态中，过期自动清理，不进入永久归档）",
-    "low": "超过5天的旧闻、无来源传言、重复水帖（直接过滤，不采集）"
+    "high": "综合信号分 >= 75：重大模型发布/定价调整/大规模故障、CS大赛结果或高可信重磅转会爆料（如 KRL/OverDrive 交叉印证）、V社大版本更新或高可信解包、二游官方前瞻/新角色/重大活动或高可信爆料、显卡/内存/存储显著调价拐点（永久进入重要归档）",
+    "medium": "综合信号分 55–74：常规行业动态、高热度社区私人讨论帖、单一知名爆料人未交叉印证的前期风声、小版本补丁、一般活动与常规价格波动（仅保留在近5天动态中，过期自动清理，不进入永久归档）",
+    "low": "综合信号分 < 55 或超过 5 天：无证据臆测、情绪引战水帖、标题党搬运、已辟谣假料（直接过滤，不采集）"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 前沿",
       "short_name": "AI",
-      "description": "各大 AI 公司新模型发布与预告、定价/额度/重置策略调整、大规模报错与服务故障。",
+      "description": "各大 AI 公司新模型发布与预告、定价/额度/重置策略调整、大规模报错与服务故障，以及高热度研究员/开发者一线爆料。",
       "subcategories": [
         {
           "id": "ai-models",
           "name": "模型与发布",
           "priority": "high",
-          "description": "OpenAI、Anthropic、Google DeepMind/Gemini、xAI、Meta、DeepSeek、阿里通义、智谱、月之暗面等新模型发布、预告与核心能力更新。",
-          "keywords": ["OpenAI", "Anthropic", "Claude", "Gemini", "DeepSeek", "Grok", "Llama", "Qwen", "模型发布", "预告"]
+          "description": "OpenAI、Anthropic、Google DeepMind/Gemini、xAI、Meta、DeepSeek、阿里通义、智谱、月之暗面等新模型发布、预告、灰度测试曝光与核心能力更新。",
+          "keywords": ["OpenAI", "Anthropic", "Claude", "Gemini", "DeepSeek", "Grok", "Llama", "Qwen", "模型发布", "灰度测试", "leak"]
         },
         {
           "id": "ai-pricing",
           "name": "定价与重置",
           "priority": "high",
-          "description": "API 与订阅制价格调整、速率限制变化、额度重置策略、套餐权益调整。",
-          "keywords": ["API pricing", "price cut", "rate limit", "reset", "定价调整", "降价", "额度重置", "订阅"]
+          "description": "API 与订阅制价格调整、速率限制变化、额度重置策略、套餐权益调整与实测限流反馈。",
+          "keywords": ["API pricing", "price cut", "rate limit", "reset", "定价调整", "降价", "额度重置", "订阅", "限流"]
         },
         {
           "id": "ai-incidents",
           "name": "大规模报错与故障",
           "priority": "high",
-          "description": "主流 AI 服务大规模报错、宕机、性能降级、事故复盘与补偿通知。",
-          "keywords": ["outage", "incident", "elevated error rates", "down", "大规模报错", "宕机", "服务异常"]
+          "description": "主流 AI 服务大规模报错、宕机、降智热议、性能降级、API 停服与事故复盘通知。",
+          "keywords": ["outage", "incident", "elevated error rates", "down", "deprecation", "大规模报错", "宕机", "降智", "停服"]
         }
       ],
       "channels": [
         { "name": "OpenAI News", "url": "https://openai.com/news/", "type": "official" },
-        { "name": "OpenAI Status", "url": "https://status.openai.com/", "type": "status" },
+        { "name": "OpenAI Status", "url": "https://status.openai.com/", "type": "official" },
         { "name": "Anthropic News", "url": "https://www.anthropic.com/news", "type": "official" },
-        { "name": "Anthropic Status", "url": "https://status.anthropic.com/", "type": "status" },
+        { "name": "Anthropic Status", "url": "https://status.anthropic.com/", "type": "official" },
         { "name": "Google DeepMind / Gemini Blog", "url": "https://blog.google/technology/ai/", "type": "official" },
         { "name": "xAI News", "url": "https://x.ai/news", "type": "official" },
         { "name": "DeepSeek", "url": "https://www.deepseek.com/", "type": "official" },
-        { "name": "Hacker News", "url": "https://news.ycombinator.com/", "type": "community" },
-        { "name": "r/LocalLLaMA", "url": "https://www.reddit.com/r/LocalLLaMA/", "type": "community" },
+        { "name": "TestingCatalog (AI 灰度爆料)", "url": "https://www.testingcatalog.com/", "type": "tier1_insider" },
+        { "name": "X · AI 研究员/爆料高热帖", "url": "https://x.com/search?q=(OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek)%20(leak%20OR%20spotted%20OR%20outage)&f=live", "type": "community_hot" },
+        { "name": "Hacker News", "url": "https://news.ycombinator.com/", "type": "community_hot" },
+        { "name": "r/LocalLLaMA", "url": "https://www.reddit.com/r/LocalLLaMA/", "type": "community_hot" },
         { "name": "机器之心", "url": "https://www.jiqizhixin.com/", "type": "media" }
       ]
     },
@@ -58,37 +103,41 @@
       "id": "cs-valve",
       "name": "CS & V社",
       "short_name": "CS / V社",
-      "description": "CS 职业赛场热议话题、赛果与重磅转会，以及 Valve 官方 CS2 和 Deadlock 更新与爆料。",
+      "description": "CS 职业赛场热议话题、赛果、知名爆料人（KRL / OverDrive 等）转会爆料，以及 Valve 官方 CS2 和 Deadlock 更新与数据挖掘。",
       "subcategories": [
         {
           "id": "cs-esports",
           "name": "CS 职业赛场",
           "priority": "high",
-          "description": "Major / IEM / BLAST / EPL 等大赛结果、焦点对局、选手转会与阵容变动、社区热议话题。",
-          "keywords": ["CS2", "HLTV", "Major", "IEM", "BLAST", "ESL", "transfer", "roster", "转会", "赛果"]
+          "description": "Major / IEM / BLAST / EPL 等大赛结果、焦点对局、选手转会与阵容变动（含 KRL、OverDrive、neL 等爆料）、社区热议话题。",
+          "keywords": ["CS2", "HLTV", "Major", "IEM", "BLAST", "KRL", "OverDrive", "transfer", "roster", "转会", "爆料", "赛果"]
         },
         {
           "id": "cs2-updates",
           "name": "CS2 更新与爆料",
           "priority": "high",
-          "description": "Valve CS2 官方更新日志、地图池与武器平衡调整、大行动/饰品机制、可靠数据挖掘爆料。",
-          "keywords": ["CS2 update", "Release Notes", "Valve", "Operation", "Gabe Follower", "CS2更新", "爆料"]
+          "description": "Valve CS2 官方更新日志、地图池与武器平衡调整、大行动/饰品机制、Gabe Follower / ThourCS 等数据挖掘与爆料。",
+          "keywords": ["CS2 update", "Release Notes", "Valve", "Operation", "Gabe Follower", "ThourCS", "SteamDB", "CS2更新", "解包"]
         },
         {
           "id": "deadlock-updates",
           "name": "Deadlock 更新与爆料",
           "priority": "high",
-          "description": "Valve Deadlock 官方补丁说明、新英雄/装备/地图机制更新、测试进度与爆料。",
-          "keywords": ["Deadlock", "Valve", "patch notes", "update", "leak", "Deadlock更新", "新英雄"]
+          "description": "Valve Deadlock 官方补丁说明、SteamDB 后台构建、新英雄/装备/地图机制更新、测试进度与高热社区爆料。",
+          "keywords": ["Deadlock", "Valve", "patch notes", "SteamDB", "update", "leak", "Deadlock更新", "新英雄"]
         }
       ],
       "channels": [
         { "name": "HLTV", "url": "https://www.hltv.org/", "type": "media" },
         { "name": "CS2 Official Updates", "url": "https://www.counter-strike.net/news/updates", "type": "official" },
         { "name": "Deadlock Steam News", "url": "https://store.steampowered.com/news/app/1422450", "type": "official" },
-        { "name": "r/GlobalOffensive", "url": "https://www.reddit.com/r/GlobalOffensive/", "type": "community" },
-        { "name": "r/DeadlockTheGame", "url": "https://www.reddit.com/r/DeadlockTheGame/", "type": "community" },
-        { "name": "Liquipedia Counter-Strike", "url": "https://liquipedia.net/counterstrike/Main_Page", "type": "wiki" },
+        { "name": "KRL (X / 转会爆料)", "url": "https://x.com/KRL_STREAM", "type": "tier1_insider" },
+        { "name": "OverDrive (X / 独联体转会爆料)", "url": "https://x.com/ABOverDrive", "type": "tier1_insider" },
+        { "name": "Gabe Follower (X / V社数据挖掘)", "url": "https://x.com/gabefollower", "type": "tier1_insider" },
+        { "name": "ThourCS (X / CS2 实测与爆料)", "url": "https://x.com/ThourCS2", "type": "tier1_insider" },
+        { "name": "r/GlobalOffensive", "url": "https://www.reddit.com/r/GlobalOffensive/", "type": "community_hot" },
+        { "name": "r/DeadlockTheGame", "url": "https://www.reddit.com/r/DeadlockTheGame/", "type": "community_hot" },
+        { "name": "Liquipedia Counter-Strike", "url": "https://liquipedia.net/counterstrike/Main_Page", "type": "media" },
         { "name": "5EPlay", "url": "https://www.5eplay.com/", "type": "media" }
       ]
     },
@@ -96,28 +145,28 @@
       "id": "gacha",
       "name": "二游情报",
       "short_name": "二游",
-      "description": "原神、绝区零、Umamusume（简中服）的官方前瞻、版本、角色、联动、大小活动及重要爆料。",
+      "description": "原神、绝区零、Umamusume（简中服）的官方前瞻、版本、角色、联动、大小活动，以及高可信内鬼/解包与高热私人讨论帖。",
       "subcategories": [
         {
           "id": "genshin",
           "name": "原神",
           "priority": "high",
-          "description": "官方前瞻特别节目、版本更新、新角色与卡池、联动合作、大小活动及高可信度爆料。",
-          "keywords": ["原神", "前瞻", "卡池", "新角色", "联动", "活动", "爆料", "Genshin Impact"]
+          "description": "官方前瞻特别节目、版本更新、新角色与卡池、联动合作、大小活动、测试服解包及高可信度爆料。",
+          "keywords": ["原神", "前瞻", "卡池", "新角色", "联动", "活动", "内鬼", "解包", "爆料", "Genshin Impact"]
         },
         {
           "id": "zzz",
           "name": "绝区零",
           "priority": "high",
-          "description": "官方前瞻、版本更新、新代理人/音擎/邦布、联动、大小活动及高可信度爆料。",
-          "keywords": ["绝区零", "ZZZ", "前瞻", "代理人", "卡池", "联动", "活动", "爆料"]
+          "description": "官方前瞻、版本更新、新代理人/音擎/邦布、联动、大小活动、测试服解包及高可信度爆料。",
+          "keywords": ["绝区零", "ZZZ", "前瞻", "代理人", "卡池", "联动", "活动", "内鬼", "爆料"]
         },
         {
           "id": "umamusume-cn",
           "name": "Umamusume 简中服",
           "priority": "high",
-          "description": "《闪耀！优俊少女》简中服官方前瞻、版本日程、新赛马娘与协助卡池、联动、大小活动及重要爆料。",
-          "keywords": ["闪耀优俊少女", "赛马娘", "简中服", "国服", "卡池", "活动", "联动", "前瞻"]
+          "description": "《闪耀！优俊少女》简中服官方前瞻、版本日程、新赛马娘与协助卡池、联动、大小活动及社区千里眼/高热攻略帖。",
+          "keywords": ["闪耀优俊少女", "赛马娘", "简中服", "国服", "卡池", "活动", "联动", "前瞻", "千里眼"]
         }
       ],
       "channels": [
@@ -125,23 +174,24 @@
         { "name": "米游社 · 绝区零", "url": "https://www.miyoushe.com/zzz/", "type": "official" },
         { "name": "B站 · 闪耀优俊少女官方", "url": "https://space.bilibili.com/1605658905", "type": "official" },
         { "name": "HoYoLAB", "url": "https://www.hoyolab.com/", "type": "official" },
-        { "name": "NGA 玩家社区", "url": "https://bbs.nga.cn/", "type": "community" },
-        { "name": "r/Genshin_Impact_Leaks", "url": "https://www.reddit.com/r/Genshin_Impact_Leaks/", "type": "community" },
-        { "name": "r/Zenlesszonezeroleaks_", "url": "https://www.reddit.com/r/Zenlesszonezeroleaks_/", "type": "community" }
+        { "name": "HomDGCat / Hakush.in (解包数据)", "url": "https://homdgcat.wiki/", "type": "tier1_insider" },
+        { "name": "r/Genshin_Impact_Leaks", "url": "https://www.reddit.com/r/Genshin_Impact_Leaks/", "type": "tier1_insider" },
+        { "name": "r/Zenlesszonezeroleaks_", "url": "https://www.reddit.com/r/Zenlesszonezeroleaks_/", "type": "tier1_insider" },
+        { "name": "NGA 玩家社区 (含高热私人帖)", "url": "https://bbs.nga.cn/", "type": "community_hot" }
       ]
     },
     {
       "id": "hardware",
       "name": "硬件行情",
       "short_name": "硬件",
-      "description": "NVIDIA/AMD 主流消费级显卡动态定价与二手性价比、DDR4/DDR5 内存各家价格对比、SSD/HDD 存储价格动态。",
+      "description": "NVIDIA/AMD 主流消费级显卡动态定价与二手性价比、DDR4/DDR5 内存价格对比、SSD/HDD 存储行情，及知名硬件爆料人/渠道一线动态。",
       "subcategories": [
         {
           "id": "hw-gpu",
           "name": "显卡与二手",
           "priority": "high",
-          "description": "NVIDIA/AMD 主流消费级显卡全新与二手市场动态价格、性价比对比、降价/缺货与新品发售动态。",
-          "keywords": ["RTX", "RX", "NVIDIA", "AMD", "显卡价格", "性价比", "二手显卡", "闲鱼", "降价"]
+          "description": "NVIDIA/AMD 主流消费级显卡全新与二手市场动态价格、性价比对比、降价/缺货、新品规格爆料（kopite7kimi 等）与渠道实价。",
+          "keywords": ["RTX", "RX", "NVIDIA", "AMD", "kopite7kimi", "显卡价格", "性价比", "二手显卡", "闲鱼", "降价"]
         },
         {
           "id": "hw-ram",
@@ -159,14 +209,17 @@
         }
       ],
       "channels": [
-        { "name": "什么值得买 · 电脑数码", "url": "https://www.smzdm.com/fenlei/diannaoshuma/", "type": "price" },
-        { "name": "TrendForce 集邦咨询", "url": "https://www.trendforce.com/", "type": "industry" },
+        { "name": "什么值得买 · 电脑数码", "url": "https://www.smzdm.com/fenlei/diannaoshuma/", "type": "media" },
+        { "name": "TrendForce 集邦咨询", "url": "https://www.trendforce.com/", "type": "media" },
+        { "name": "kopite7kimi (X / NVIDIA 爆料)", "url": "https://x.com/kopite7kimi", "type": "tier1_insider" },
+        { "name": "HXL @9550pro (X / 硬件渠道爆料)", "url": "https://x.com/9550pro", "type": "tier1_insider" },
         { "name": "VideoCardz", "url": "https://videocardz.com/", "type": "media" },
         { "name": "TechPowerUp", "url": "https://www.techpowerup.com/", "type": "media" },
         { "name": "Tom's Hardware", "url": "https://www.tomshardware.com/", "type": "media" },
-        { "name": "中关村在线硬件", "url": "https://diy.zol.com.cn/", "type": "media" }
+        { "name": "中关村在线硬件", "url": "https://diy.zol.com.cn/", "type": "media" },
+        { "name": "贴吧显卡吧 / B站高热装机行情帖", "url": "https://www.bilibili.com/", "type": "community_hot" }
       ]
     }
   ],
-  "global_exclude_keywords": []
+  "global_exclude_keywords": ["标题党", "纯臆测", "已辟谣", "水帖"]
 }

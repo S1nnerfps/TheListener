@@ -103,7 +103,48 @@ html, body {
 
 .topbar-actions {
   display: flex;
+  align-items: center;
   gap: 6px;
+}
+
+/* Countdown Pill */
+.countdown-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.countdown-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  flex-shrink: 0;
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.85); }
+}
+
+.countdown-label {
+  color: var(--text-muted);
+}
+
+.countdown-time {
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
 }
 
 .icon-btn {
@@ -236,12 +277,30 @@ html, body {
 .filter-bar {
   display: flex;
   align-items: center;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .search-wrap {
   position: relative;
   flex: 1;
+  min-width: 180px;
+}
+
+.filter-select {
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.filter-select:focus {
+  border-color: var(--text-muted);
 }
 
 .search-icon {
@@ -385,6 +444,96 @@ html, body {
   padding: 1px 7px;
   border-radius: 6px;
   font-weight: 500;
+}
+
+.badge-tier {
+  padding: 1px 7px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.71rem;
+}
+
+.badge-tier-official {
+  background: rgba(16, 185, 129, 0.12);
+  color: #059669;
+}
+
+[data-theme="dark"] .badge-tier-official {
+  color: #34d399;
+}
+
+.badge-tier-tier1_insider {
+  background: rgba(139, 92, 246, 0.12);
+  color: #7c3aed;
+}
+
+[data-theme="dark"] .badge-tier-tier1_insider {
+  color: #a78bfa;
+}
+
+.badge-tier-community_hot {
+  background: rgba(14, 165, 233, 0.12);
+  color: #0284c7;
+}
+
+[data-theme="dark"] .badge-tier-community_hot {
+  color: #38bdf8;
+}
+
+.badge-tier-media {
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+}
+
+.badge-score {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.71rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 0 6px;
+  border-radius: 999px;
+}
+
+.badge-unconfirmed {
+  font-size: 0.71rem;
+  color: #d97706;
+  background: rgba(245, 158, 11, 0.12);
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+
+[data-theme="dark"] .badge-unconfirmed {
+  color: #fbbf24;
+}
+
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.score-box {
+  background: var(--surface-subtle);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.78rem;
+}
+
+.score-box strong {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
+.score-box span {
+  color: var(--text-muted);
+}
+
+.channel-type {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  margin-left: 3px;
 }
 
 .item-title {
@@ -550,5 +699,13 @@ html, body {
   .main-tab {
     padding: 9px 9px;
     font-size: 0.83rem;
+  }
+  .countdown-pill {
+    padding: 0 7px;
+    gap: 4px;
+    font-size: 0.72rem;
+  }
+  .countdown-label {
+    display: none;
   }
 }
