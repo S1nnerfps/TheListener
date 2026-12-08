@@ -26,6 +26,7 @@
     recent: null,
     archive: null,
     watchlist: null,
+    boards: null,
     countdownTimerId: null,
     lastAutoRefreshSlot: null,
   };
@@ -375,14 +376,248 @@
     els.contentArea.innerHTML = briefHtml + listHtml;
   }
 
+  function formatBannerCountdown(startIso, endIso) {
+    const now = Date.now();
+    const start = startIso ? new Date(startIso).getTime() : NaN;
+    const end = endIso ? new Date(endIso).getTime() : NaN;
+    const fmtDelta = (ms) => {
+      const totalHours = Math.max(0, Math.floor(ms / 3600000));
+      const days = Math.floor(totalHours / 24);
+      const hours = totalHours % 24;
+      return days > 0 ? `${days}天${hours}小时` : `${hours}小时`;
+    };
+    if (!Number.isNaN(start) && now < start) {
+      return { text: `距开启 ${fmtDelta(start - now)}`, cls: "board-pill-next" };
+    }
+    if (!Number.isNaN(end) && now <= end) {
+      return { text: `剩 ${fmtDelta(end - now)}`, cls: "board-pill-live" };
+    }
+    if (!Number.isNaN(end) && now > end) {
+      return { text: "已结束", cls: "" };
+    }
+    return { text: "待定", cls: "" };
+  }
+
+  function renderAiPricingBoard() {
+    const board = state.boards?.ai_pricing;
+    if (!board || !board.providers?.length) return "";
+    return `
+      <section class="pinned-board">
+        <div class="board-head">
+          <h2 class="board-title">⚡ ${esc(board.title || "AI 动态定价对比")}</h2>
+          <span class="count">更新于 ${formatTime(state.boards?.updated_at)}</span>
+        </div>
+        ${board.note ? `<p class="board-note">${esc(board.note)}</p>` : ""}
+        <div class="board-grid board-grid-2">
+          ${board.providers
+            .map(
+              (p) => `
+            <div class="board-card">
+              <div class="board-card-head">
+                <a class="board-card-title" href="${esc(p.url || "#")}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a>
+                ${p.badge ? `<span class="board-pill">${esc(p.badge)}</span>` : ""}
+              </div>
+              <table class="price-table">
+                <thead>
+                  <tr><th>模型</th><th>输入</th><th>输出</th><th>缓存</th></tr>
+                </thead>
+                <tbody>
+                  ${(p.models || [])
+                    .map(
+                      (m) => `
+                    <tr>
+                      <td><strong>${esc(m.model)}</strong> <span class="count">${esc(m.tier || "")}</span></td>
+                      <td class="price-val">${esc(m.input)}</td>
+                      <td class="price-val">${esc(m.output)}</td>
+                      <td>${esc(m.cache || "-")}</td>
+                    </tr>
+                  `
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+              ${p.footnote ? `<div class="board-foot">${esc(p.footnote)}</div>` : ""}
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderHardwarePricingBoard(subTab) {
+    const board = state.boards?.hardware_pricing;
+    if (!board || !board.groups?.length) return "";
+    const groups = subTab && subTab !== "all"
+      ? board.groups.filter((g) => g.subcategory_id === subTab)
+      : board.groups;
+    if (!groups.length) return "";
+
+    return `
+      <section class="pinned-board">
+        <div class="board-head">
+          <h2 class="board-title">📊 ${esc(board.title || "硬件动态行情")}</h2>
+          <span class="count">更新于 ${formatTime(state.boards?.updated_at)}</span>
+        </div>
+        ${board.note ? `<p class="board-note">${esc(board.note)}</p>` : ""}
+        <div class="board-grid">
+          ${groups
+            .map((g) => {
+              const pillCls =
+                g.trend_type === "up"
+                  ? "board-pill-up"
+                  : g.trend_type === "soft"
+                  ? "board-pill-soft"
+                  : "";
+              return `
+              <div class="board-card">
+                <div class="board-card-head">
+                  <span class="board-card-title">${esc(g.name)}</span>
+                  ${g.trend ? `<span class="board-pill ${pillCls}">${esc(g.trend)}</span>` : ""}
+                </div>
+                <table class="price-table">
+                  <tbody>
+                    ${(g.items || [])
+                      .map(
+                        (it) => `
+                      <tr>
+                        <td><strong>${esc(it.spec)}</strong><br/><span class="count">${esc(it.note || "")}</span></td>
+                        <td class="price-val" style="text-align:right;">${esc(it.price)}</td>
+                      </tr>
+                    `
+                      )
+                      .join("")}
+                  </tbody>
+                </table>
+                ${g.advice ? `<div class="board-foot"><strong>建议：</strong>${esc(g.advice)}</div>` : ""}
+              </div>
+            `;
+            })
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderGachaBannersBoard(subTab) {
+    const board = state.boards?.gacha_banners;
+    if (!board || !board.games?.length) return "";
+    const games = subTab && subTab !== "all"
+      ? board.games.filter((g) => g.subcategory_id === subTab)
+      : board.games;
+    if (!games.length) return "";
+
+    const umaGame = games.find((g) => g.subcategory_id === "umamusume-cn" && g.clairvoyance?.pools?.length);
+
+    const cardsHtml = games
+      .map((g) => {
+        const curCd = formatBannerCountdown(g.current?.start_at, g.current?.end_at);
+        const nextCd = formatBannerCountdown(g.next?.start_at, g.next?.end_at);
+        return `
+          <div class="board-card">
+            <div class="board-card-head">
+              <span class="board-card-title">${esc(g.name)}</span>
+              ${g.version ? `<span class="board-pill">${esc(g.version)}</span>` : ""}
+            </div>
+            ${
+              g.current
+                ? `<div class="banner-slot banner-slot-current">
+                    <div class="banner-slot-head">
+                      <strong>${esc(g.current.label || "当前卡池")}</strong>
+                      <span class="board-pill ${curCd.cls}">${esc(curCd.text)}</span>
+                    </div>
+                    <p class="banner-featured">${esc(g.current.featured)}</p>
+                    <p class="banner-time">${formatTime(g.current.start_at)} ~ ${formatTime(g.current.end_at)}</p>
+                    <p class="banner-desc">${esc(g.current.details || "")}</p>
+                  </div>`
+                : ""
+            }
+            ${
+              g.next
+                ? `<div class="banner-slot banner-slot-next">
+                    <div class="banner-slot-head">
+                      <strong>${esc(g.next.label || "下期卡池")}</strong>
+                      <span class="board-pill ${nextCd.cls}">${esc(nextCd.text)}</span>
+                    </div>
+                    <p class="banner-featured">${esc(g.next.featured)}</p>
+                    <p class="banner-time">开启：${formatTime(g.next.start_at)}${g.next.end_at ? ` ~ ${formatTime(g.next.end_at)}` : ""}</p>
+                    <p class="banner-desc">${esc(g.next.details || "")}</p>
+                  </div>`
+                : ""
+            }
+          </div>
+        `;
+      })
+      .join("");
+
+    const cvHtml = umaGame
+      ? `
+        <div class="clairvoyance-box">
+          <h3 class="clairvoyance-title">🔭 Umamusume 简中服 · 日服历史对照千里眼前瞻</h3>
+          <p class="board-note" style="margin-bottom:4px;">${esc(umaGame.clairvoyance.jp_sync_note || "")}</p>
+          <div class="table-scroll">
+            <table class="cv-table">
+              <thead>
+                <tr>
+                  <th>预计国服时间</th>
+                  <th>对应日服节点</th>
+                  <th>预测 UP 赛马娘</th>
+                  <th>预测 UP 协助卡</th>
+                  <th>建议</th>
+                  <th>前瞻要点</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${umaGame.clairvoyance.pools
+                  .map((p) => {
+                    const isMust = String(p.priority || "").includes("★");
+                    return `
+                    <tr>
+                      <td style="white-space:nowrap;font-weight:600;color:var(--text);">${esc(p.eta)}</td>
+                      <td style="white-space:nowrap;">${esc(p.jp_ref)}</td>
+                      <td><strong>${esc(p.uma)}</strong></td>
+                      <td>${esc(p.support)}</td>
+                      <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
+                      <td>${esc(p.note)}</td>
+                    </tr>
+                  `;
+                  })
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `
+      : "";
+
+    return `
+      <section class="pinned-board">
+        <div class="board-head">
+          <h2 class="board-title">🎯 ${esc(board.title || "二游卡池排期")}</h2>
+          <span class="count">更新于 ${formatTime(state.boards?.updated_at)}</span>
+        </div>
+        <div class="board-grid">${cardsHtml}</div>
+        ${cvHtml}
+      </section>
+    `;
+  }
+
   function renderCategory(catId) {
+    let boardHtml = "";
+    if (catId === "ai") boardHtml = renderAiPricingBoard();
+    else if (catId === "hardware") boardHtml = renderHardwarePricingBoard(state.subTab);
+    else if (catId === "gacha") boardHtml = renderGachaBannersBoard(state.subTab);
+
     let items = getLiveItems().filter((it) => it.category_id === catId && matchesFilters(it));
     if (state.subTab !== "all") items = items.filter((it) => it.subcategory_id === state.subTab);
     if (state.onlyImportant) items = items.filter((it) => it.importance === "high");
 
-    els.contentArea.innerHTML = items.length
+    const listHtml = items.length
       ? `<div class="feed">${items.map(renderItem).join("")}</div>`
       : `<div class="empty">该板块近 5 天暂无匹配动态。</div>`;
+
+    els.contentArea.innerHTML = boardHtml + listHtml;
   }
 
   function renderArchive() {
@@ -473,16 +708,18 @@
   async function loadAll() {
     els.lastUpdated.textContent = "同步中…";
     try {
-      const [latest, recent, archive, watchlist] = await Promise.all([
+      const [latest, recent, archive, watchlist, boards] = await Promise.all([
         fetchJson("data/latest.json"),
         fetchJson("data/recent.json"),
         fetchJson("data/archive.json"),
         fetchJson("watchlist.json"),
+        fetchJson("data/boards.json").catch(() => null),
       ]);
       state.latest = latest;
       state.recent = recent;
       state.archive = archive;
       state.watchlist = watchlist;
+      state.boards = boards;
 
       startCountdown();
       renderMainTabs();

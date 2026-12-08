@@ -1,0 +1,200 @@
+{
+  "updated_at": "2026-12-08T19:45:00+08:00",
+  "ai_pricing": {
+    "title": "主流 AI API 动态定价对比（$/百万 Token）",
+    "note": "12 月初多款旗舰结束推广期转入标准价；OpenAI GPT-5/o3 系列将于 12/11 硬停服。",
+    "providers": [
+      {
+        "name": "OpenAI",
+        "badge": "12/11 停服旧版",
+        "url": "https://openai.com/api/pricing/",
+        "models": [
+          { "model": "GPT-6.2 Astra", "tier": "旗舰", "input": "$8.00", "output": "$40.00", "cache": "$0.40" },
+          { "model": "GPT-6.2 Sol", "tier": "主力", "input": "$2.00", "output": "$10.00", "cache": "$0.10" }
+        ],
+        "footnote": "Batch API 5 折；超 272K 上下文输入翻倍、输出 +50%。"
+      },
+      {
+        "name": "Anthropic",
+        "badge": "标准费率",
+        "url": "https://www.anthropic.com/pricing",
+        "models": [
+          { "model": "Claude Fable 5.2", "tier": "顶配", "input": "$8.00", "output": "$40.00", "cache": "$0.20" },
+          { "model": "Claude Opus 5.5", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
+          { "model": "Claude Sonnet 5.5", "tier": "主力", "input": "$2.00", "output": "$10.00", "cache": "$0.10" }
+        ],
+        "footnote": "Sonnet 4.5 已退市；Batch API 统一 5 折。"
+      },
+      {
+        "name": "Google Gemini",
+        "badge": "12/01 转标准价",
+        "url": "https://ai.google.dev/pricing",
+        "models": [
+          { "model": "Gemini 4 Carbon/Argon", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
+          { "model": "Gemini 4 Neon", "tier": "高速推理", "input": "$3.00", "output": "$15.00", "cache": "$0.15" },
+          { "model": "Gemini 4 Hydrogen", "tier": "轻量", "input": "$1.50", "output": "$7.50", "cache": "$0.075" }
+        ],
+        "footnote": "Gemini 2.5 旧调用已自动路由至 3.5/3.8 档位。"
+      },
+      {
+        "name": "DeepSeek",
+        "badge": "非高峰 5 折",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "models": [
+          { "model": "DeepSeek-V4-Pro", "tier": "旗舰", "input": "$1.32", "output": "$3.96", "cache": "$0.044" },
+          { "model": "DeepSeek-V4.1-Flash", "tier": "轻量", "input": "$0.30", "output": "$1.20", "cache": "$0.006" }
+        ],
+        "footnote": "上表为高峰时段基准价，非高峰时段享 50% 折扣。"
+      }
+    ]
+  },
+  "hardware_pricing": {
+    "title": "硬件行情动态定价并列看板（国内渠道参考）",
+    "note": "显卡受 GDDR7 成本推高仍处高溢价；12 月初部分渠道 DDR5 与 SSD 率先出现价格松动。",
+    "groups": [
+      {
+        "subcategory_id": "hw-gpu",
+        "name": "显卡与二手",
+        "trend": "高位溢价",
+        "trend_type": "up",
+        "advice": "非刚需观望，刚需优先横向对比 RX 9070 系列性价比。",
+        "items": [
+          { "spec": "RTX 5070 12G（现货）", "price": "¥5,200–8,500", "note": "海外 ~$900，溢价高" },
+          { "spec": "RTX 5080 16G（现货）", "price": "¥15,000–16,000", "note": "较 10 月末峰值小幅微调" },
+          { "spec": "RX 9070 / 9070 XT 16G", "price": "¥6,000–8,500", "note": "16G 显存光栅性价比突出" }
+        ]
+      },
+      {
+        "subcategory_id": "hw-ram",
+        "name": "内存 DDR4 / DDR5",
+        "trend": "高位松动",
+        "trend_type": "soft",
+        "advice": "单条 16G 率先松动，刚需装机可先买单条过渡，勿盲目囤货。",
+        "items": [
+          { "spec": "DDR5 16GB 单条（主流）", "price": "¥880 左右", "note": "12 月初渠道小幅回落" },
+          { "spec": "DDR5 32GB (16G×2) 套装", "price": "¥3,000–4,500", "note": "高频一线品牌仍处高位" },
+          { "spec": "PC DRAM Q4 合约价", "price": "环比 +10~18%", "note": "TrendForce 预测高位延续" }
+        ]
+      },
+      {
+        "subcategory_id": "hw-storage",
+        "name": "存储 SSD / HDD",
+        "trend": "筑顶企稳",
+        "trend_type": "flat",
+        "advice": "部分渠道 1TB 出现松动，刚需可择机锁价；大厂正品仍坚挺。",
+        "items": [
+          { "spec": "1TB PCIe 4.0（渠道松动档）", "price": "¥600–900", "note": "大厂旗舰正品约 ¥900–1,150" },
+          { "spec": "2TB PCIe 4.0（主流）", "price": "¥1,400–2,000", "note": "较谷底仍涨超 100%" },
+          { "spec": "客户端 SSD Q4 合约价", "price": "环比 +0~5%", "note": "涨幅明显放缓，高位横盘" }
+        ]
+      }
+    ]
+  },
+  "gacha_banners": {
+    "title": "二游当前卡池 & 下期预告看板",
+    "games": [
+      {
+        "subcategory_id": "genshin",
+        "name": "原神",
+        "version": "7.2 下半 → 7.3",
+        "current": {
+          "label": "7.2 下半 UP（进行中）",
+          "featured": "兹白 / 莉奈娅 + 纳塔集录祈愿",
+          "start_at": "2026-11-24T18:00:00+08:00",
+          "end_at": "2026-12-15T14:59:00+08:00",
+          "details": "距离 7.3 版本更新仅剩约 1 周，非真爱建议留石备战至冬冰神。"
+        },
+        "next": {
+          "label": "7.3 上半 UP（定档）",
+          "featured": "安娜丝塔夏（冰神·五星）/ 达妮卡（雷·辅助）",
+          "start_at": "2026-12-16T11:00:00+08:00",
+          "end_at": "2027-01-05T17:59:00+08:00",
+          "details": "7.3「她所眷爱的世界」主线天空岛终局决战 + 两套新圣遗物；下半预告为尼可（火）与法尔伽（风）。"
+        }
+      },
+      {
+        "subcategory_id": "zzz",
+        "name": "绝区零",
+        "version": "3.4 长日终尽",
+        "current": {
+          "label": "3.4 上半 UP（进行中）",
+          "featured": "挽昼（火·锋御·虚狩）+ 登录免费送「知更鸟」（以太·防护）",
+          "start_at": "2026-12-02T11:00:00+08:00",
+          "end_at": "2026-12-23T11:59:00+08:00",
+          "details": "首位“结使”虚狩核心领队；活动期间登录白嫖星铁联动 S 级代理人「知更鸟」+ 签到 10 抽与 1840 菲林。"
+        },
+        "next": {
+          "label": "3.4 下半 UP（预告）",
+          "featured": "卡芙卡（电·异常·星铁联动）/ 爱丽丝（物理·异常）",
+          "start_at": "2026-12-23T12:00:00+08:00",
+          "end_at": "2027-01-13T14:59:00+08:00",
+          "details": "《崩坏：星穹铁道》联动限定电异常主 C 登场（预计 12 月下旬至元旦前后开启，3.4 版本持续至 2027-01-13）。"
+        }
+      },
+      {
+        "subcategory_id": "umamusume-cn",
+        "name": "Umamusume 简中服",
+        "version": "凯旋门后期 → 3 周年庆",
+        "current": {
+          "label": "12 月上旬精选 UP（进行中）",
+          "featured": "【重叠交织的心意】优秀素质 / 雪之美人・曼城茶座精选 & 自定义协助卡池",
+          "start_at": "2026-11-28T12:00:00+08:00",
+          "end_at": "2026-12-13T11:59:00+08:00",
+          "details": "同步开放赛事助力活动第 2 弹与爱丽速子因子研究；建议优先存萝卜迎接 12 月 13 日庆典及后续人权池。"
+        },
+        "next": {
+          "label": "简中服 3 周年庆典（官宣）",
+          "featured": "庆典纪念卡池 + 最高 120 免费抽 + 9750 宝石福利",
+          "start_at": "2026-12-13T12:00:00+08:00",
+          "end_at": "2026-12-28T11:59:00+08:00",
+          "details": "年度最大福利节点，请务必每日登录白嫖免费十连，预留宝石冲击后续 UAF 剧本友人卡与黄金巨匠等 T0 人权。"
+        },
+        "clairvoyance": {
+          "jp_sync_note": "进度对照：简中服已于 2026 秋季实装「凯旋门计划」（对应日服 2.5 周年 2023-08），较日服落后约 2.8–3 年且含国服运营节奏加速。下表基于日服 2023-12 至 2024-08 历史排期推演未来 5 个关键节点（具体日期以 B站官方公告为准）：",
+          "pools": [
+            {
+              "eta": "2026-12 中下旬",
+              "jp_ref": "日服 2023-12 中旬",
+              "uma": "强击（Dantsu Flame）",
+              "support": "年末强力功能卡 / 精选复刻",
+              "priority": "观望",
+              "note": "高人气实力马娘，但临近圣诞/新年与大周年，无氪建议跳过留井。"
+            },
+            {
+              "eta": "2026-12 底 ~ 2027-01 初",
+              "jp_ref": "日服 2023-12 圣诞",
+              "uma": "圣诞伏特加 / 圣诞大和赤骥",
+              "support": "圣诞限定 SSR 支援卡",
+              "priority": "XP 党可抽",
+              "note": "经典双人气圣诞换装池；强度党建议继续攒钻。"
+            },
+            {
+              "eta": "2027-01 中下旬",
+              "jp_ref": "日服 2024-01 新年",
+              "uma": "新年北部玄驹 / 新年里见光钻",
+              "support": "新年 SSR 支援卡（附每日免费 10 连）",
+              "priority": "推荐白嫖",
+              "note": "高人气和风双限定，伴随大量免费抽福利，性价比高。"
+            },
+            {
+              "eta": "2027-03 ~ 05（大节点）",
+              "jp_ref": "日服 2024-02 3 周年 (UAF)",
+              "uma": "大鸣大放 / 黄金巨匠预热（3 周年重磅）",
+              "support": "★ SSR 都留岐凉花（UAF 剧本友人人权）+ SSR 黄金巨匠（顶级根卡）",
+              "priority": "★ 必抽留井",
+              "note": "UAF 剧本数值膨胀起点！友人卡 + 顶级根卡双人权池，至少预留 1–2 井。"
+            },
+            {
+              "eta": "2027 下半年",
+              "jp_ref": "日服 2024-08 3.5 周年",
+              "uma": "3.5 周年限定核心马娘",
+              "support": "大丰食祭剧本核心友人 / 泛用速力人权卡",
+              "priority": "★ 长期规划",
+              "note": "大丰食祭剧本开启新一轮中短/泛用属性上限，提前做好长期萝卜规划。"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

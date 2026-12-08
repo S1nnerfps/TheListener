@@ -22,7 +22,8 @@ TheListener/
 ├── data/
 │   ├── latest.json       # 最近一次 3h 运行的完整简报与统计
 │   ├── recent.json       # 近 5 天滚动动态批次（超期自动淘汰）
-│   └── archive.json      # 永久高重要度归档（仅 importance === "high"）
+│   ├── archive.json      # 永久高重要度归档（仅 importance === "high"）
+│   └── boards.json       # 置顶并列看板（AI/硬件动态定价、二游卡池倒计时、赛马娘千里眼）
 ├── archive/
 │   └── important.md      # 高重要度归档的 Markdown 同步副本
 ├── robots.txt            # 禁止搜索引擎抓取
@@ -99,6 +100,7 @@ SignalScore = Clamp(0..100, SourceWeight + HeatScore + CorroborationScore + Subs
    - 覆写 `data/latest.json`（更新 `run_id`、`generated_at`、`summary`、`stats`、`items`）。
    - 更新 `data/recent.json`（将本轮插入队首，并移除超过 5 天的旧条目/空批次）。
    - 仅将本轮中 `importance === "high"` 的新条目去重后插入 `data/archive.json` 队首，并同步更新 `archive/important.md`。
+   - 若 AI API 定价、硬件市场参考价、二游当前/下期卡池或赛马娘简中服千里眼进度有变化，同步刷新 `data/boards.json`。
 6. **发布同步**：在仓库根目录执行 `git add data/ archive/ watchlist.json` → `git commit` → `git push origin main`。
 
 ## 6. 动态增删改监听需求指南
