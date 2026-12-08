@@ -1,7 +1,129 @@
 {
-  "updated_at": "2026-12-07T23:00:00+08:00",
-  "total_archived": 11,
+  "updated_at": "2026-12-08T19:05:00+08:00",
+  "total_archived": 16,
   "items": [
+    {
+      "id": "ai-20261208-openai-poincare-paper",
+      "title": "OpenAI 发布 177 页数学论文宣称推翻平滑四维庞加莱猜想，引发 AI 证明可验证性热议",
+      "summary": "OpenAI 公布一份长达 177 页的数学研究论文，宣称其前沿模型在百年拓扑难题（平滑四维庞加莱猜想）上取得反例突破；数学界围绕超长 AI 生成证明的人工审核与可验证性展开激烈讨论。",
+      "why_it_matters": "若经数学界同行评审验证，将是 AI 在纯数学前沿领域最具里程碑意义的突破，同时倒逼形式化验证工具加速普及。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI / The Guardian",
+      "source_tier": "official",
+      "signal_score": 92,
+      "confidence": "confirmed",
+      "url": "https://www.theguardian.com/technology",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "collected_at": "2026-12-08T19:05:00+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "数学突破",
+        "庞加莱猜想",
+        "前沿模型"
+      ]
+    },
+    {
+      "id": "cs-20261208-krl-falcons-overhaul",
+      "title": "【爆料】KRL 曝 Falcons 拟下放 kyousuke 与 karrigan，NiKo 将转型接任队内指挥",
+      "summary": "在新加坡 Major 止步 12–14 名后，法国知名爆料人 KRL 透露 Falcons 正筹备大幅重组，计划将 18 岁步枪手 kyousuke 与老将指挥 karrigan 移出首发，由 NiKo 接任 IGL；多家 CS 媒体与社区正跟进热议 2027 阵容重建。",
+      "why_it_matters": "一线豪门 Falcons 冬季转会期大地震前兆，若落地将直接牵动 2027 赛季顶级自由人与核心步枪手流向。",
+      "category_id": "cs-valve",
+      "category_name": "CS & V社",
+      "subcategory_id": "cs-esports",
+      "subcategory_name": "CS 职业赛场",
+      "source_name": "KRL (X) / BO3.gg",
+      "source_tier": "tier1_insider",
+      "signal_score": 86,
+      "confidence": "likely",
+      "url": "https://x.com/KRL_STREAM",
+      "published_at": "2026-12-08T03:00:00+08:00",
+      "collected_at": "2026-12-08T19:05:00+08:00",
+      "importance": "high",
+      "tags": [
+        "KRL爆料",
+        "Falcons",
+        "NiKo",
+        "kyousuke",
+        "karrigan",
+        "转会"
+      ]
+    },
+    {
+      "id": "cs-20261208-krl-navi-two-changes",
+      "title": "【爆料】KRL 称 NAVI 计划在新加坡 Major 后进行两处阵容调整",
+      "summary": "KRL 在直播中透露 NAVI 计划针对 2026 年起伏不定的战绩进行两名队员的阵容更换；结合队长 Aleksib 此前暗示当前阵容迎来“最后一舞”及 Draft5 曾披露 NAVI 关注巴西步枪手 insani，休赛期变阵预期显著升温。",
+      "why_it_matters": "顶级强队 NAVI 若在 Major 后双人换血，将成为冬季转会期最具影响力的连锁事件之一。",
+      "category_id": "cs-valve",
+      "category_name": "CS & V社",
+      "subcategory_id": "cs-esports",
+      "subcategory_name": "CS 职业赛场",
+      "source_name": "KRL (X) / Draft5",
+      "source_tier": "tier1_insider",
+      "signal_score": 78,
+      "confidence": "likely",
+      "url": "https://bo3.gg/news",
+      "published_at": "2026-12-08T04:30:00+08:00",
+      "collected_at": "2026-12-08T19:05:00+08:00",
+      "importance": "high",
+      "tags": [
+        "KRL爆料",
+        "NAVI",
+        "Aleksib",
+        "转会"
+      ]
+    },
+    {
+      "id": "ai-20261208-gemini-interactions-preview",
+      "title": "Google Gemini 4 Interactions API 开放公测：支持对话中途热更新系统指令与工具集",
+      "summary": "Google 为 Gemini 4 系列开放 Interactions API 新特性公测，允许开发者在多轮对话中途动态更新 system instructions 与函数工具定义，且无需清空已有对话上下文缓存。",
+      "why_it_matters": "显著降低复杂 Agent 工作流在状态切换时的上下文重建延迟与 Token 缓存失效成本。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Google Gemini / Korea IT Times",
+      "source_tier": "official",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "published_at": "2026-12-07T22:00:00+08:00",
+      "collected_at": "2026-12-08T19:05:00+08:00",
+      "importance": "high",
+      "tags": [
+        "Gemini 4",
+        "Interactions API",
+        "Agent",
+        "缓存优化"
+      ]
+    },
+    {
+      "id": "hw-20261208-hub-gpu-2027-warning",
+      "title": "Hardware Unboxed 警示：若显存成本继续恶化，2027 年显卡或涨至首发价 2–2.5 倍",
+      "summary": "12 月 7–8 日硬件评测机构 Hardware Unboxed 发布分析警告，受 GDDR7/GDDR6 显存成本数倍暴涨拖累，RTX 5070 海外现货已近 $900、RTX 5080 冲至 $1500–1900；若趋势延续，2027 年 RTX 5080 可能上探 $2000–2500。",
+      "why_it_matters": "显存供应链压力正从短期缺货演变为中长期结构性高价，刚需装机需重新评估显卡预算上限。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "Hardware Unboxed / 游民硬件",
+      "source_tier": "media",
+      "signal_score": 77,
+      "confidence": "confirmed",
+      "url": "https://www.youtube.com/@Hardwareunboxed",
+      "published_at": "2026-12-08T10:00:00+08:00",
+      "collected_at": "2026-12-08T19:05:00+08:00",
+      "importance": "high",
+      "tags": [
+        "RTX 5070",
+        "RTX 5080",
+        "显存涨价",
+        "Hardware Unboxed"
+      ]
+    },
     {
       "id": "ai-20261207-openai-gpt5-o3-shutdown",
       "title": "OpenAI API 将于 12 月 11 日正式停服 GPT-5 全系与 o3 系列，未迁移请求将返回 404",
@@ -16,7 +138,13 @@
       "published_at": "2026-12-07T09:00:00+08:00",
       "collected_at": "2026-12-07T23:00:00+08:00",
       "importance": "high",
-      "tags": ["OpenAI", "API停服", "GPT-5", "o3", "迁移"]
+      "tags": [
+        "OpenAI",
+        "API停服",
+        "GPT-5",
+        "o3",
+        "迁移"
+      ]
     },
     {
       "id": "cs-20261207-singapore-major-bracket",
@@ -32,7 +160,14 @@
       "published_at": "2026-12-07T02:00:00+08:00",
       "collected_at": "2026-12-07T23:00:00+08:00",
       "importance": "high",
-      "tags": ["PGL Major", "八强对阵", "FURIA", "Spirit", "Vitality", "NAVI"]
+      "tags": [
+        "PGL Major",
+        "八强对阵",
+        "FURIA",
+        "Spirit",
+        "Vitality",
+        "NAVI"
+      ]
     },
     {
       "id": "ai-20261205-openai-anthropic-pqc",
@@ -48,7 +183,12 @@
       "published_at": "2026-12-05T08:00:00+08:00",
       "collected_at": "2026-12-07T23:00:00+08:00",
       "importance": "high",
-      "tags": ["OpenAI", "Anthropic", "加密安全", "PQC"]
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "加密安全",
+        "PQC"
+      ]
     },
     {
       "id": "cs-20261206-singapore-major-stage3",
@@ -64,7 +204,13 @@
       "published_at": "2026-12-06T23:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["PGL Major", "NAVI", "Spirit", "MOUZ", "Astralis"]
+      "tags": [
+        "PGL Major",
+        "NAVI",
+        "Spirit",
+        "MOUZ",
+        "Astralis"
+      ]
     },
     {
       "id": "hw-20261206-gpu-pricing",
@@ -80,7 +226,12 @@
       "published_at": "2026-12-06T10:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["RTX 5070", "RTX 5080", "RX 9070", "二手显卡"]
+      "tags": [
+        "RTX 5070",
+        "RTX 5080",
+        "RX 9070",
+        "二手显卡"
+      ]
     },
     {
       "id": "hw-20261206-ram-surge",
@@ -96,7 +247,12 @@
       "published_at": "2026-12-06T09:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["DDR5", "DDR4", "DRAM涨价", "TrendForce"]
+      "tags": [
+        "DDR5",
+        "DDR4",
+        "DRAM涨价",
+        "TrendForce"
+      ]
     },
     {
       "id": "gacha-20261205-umamusume-cn-3rd",
@@ -112,7 +268,11 @@
       "published_at": "2026-12-05T15:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["3周年", "免费120抽", "简中服"]
+      "tags": [
+        "3周年",
+        "免费120抽",
+        "简中服"
+      ]
     },
     {
       "id": "ai-20261207-pricing-standard",
@@ -128,7 +288,12 @@
       "published_at": "2026-12-05T10:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["API定价", "Claude", "GPT-6.2", "Gemini 4"]
+      "tags": [
+        "API定价",
+        "Claude",
+        "GPT-6.2",
+        "Gemini 4"
+      ]
     },
     {
       "id": "gacha-20261204-genshin-73",
@@ -144,7 +309,12 @@
       "published_at": "2026-12-04T20:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["原神7.3", "前瞻", "安娜丝塔夏", "法尔伽"]
+      "tags": [
+        "原神7.3",
+        "前瞻",
+        "安娜丝塔夏",
+        "法尔伽"
+      ]
     },
     {
       "id": "ai-20261207-frontier-wave",
@@ -160,7 +330,12 @@
       "published_at": "2026-12-04T18:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["GPT-6.2", "Claude Fable", "Gemini 4", "DeepSeek"]
+      "tags": [
+        "GPT-6.2",
+        "Claude Fable",
+        "Gemini 4",
+        "DeepSeek"
+      ]
     },
     {
       "id": "gacha-20261202-zzz-34",
@@ -176,7 +351,12 @@
       "published_at": "2026-12-02T11:00:00+08:00",
       "collected_at": "2026-12-07T20:30:00+08:00",
       "importance": "high",
-      "tags": ["绝区零3.4", "知更鸟", "挽昼", "福利"]
+      "tags": [
+        "绝区零3.4",
+        "知更鸟",
+        "挽昼",
+        "福利"
+      ]
     }
   ]
 }

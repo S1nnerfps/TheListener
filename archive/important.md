@@ -1,6 +1,14 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-07 23:00 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-08 19:05 (CST)。
+
+## 2026-12-08 19:05 同步归档（+5 条）
+
+- **[模型与发布]** **OpenAI 发布 177 页数学论文宣称推翻平滑四维庞加莱猜想，引发 AI 证明可验证性热议**（2026-12-08 · 官方 · S:92）— 前沿模型冲击百年纯数学难题，引发同行评审与形式化验证讨论。[The Guardian](https://www.theguardian.com/technology)
+- **[CS 职业赛场]** **【爆料】KRL 曝 Falcons 拟下放 kyousuke 与 karrigan，NiKo 将转型接任队内指挥**（2026-12-08 · 知名爆料 · 高可信 · S:86）— 新加坡 Major 失利后豪门大地震前兆。[KRL (X)](https://x.com/KRL_STREAM)
+- **[CS 职业赛场]** **【爆料】KRL 称 NAVI 计划在新加坡 Major 后进行两处阵容调整**（2026-12-08 · 知名爆料 · 高可信 · S:78）— 结合 Aleksib 此前暗示与 Draft5 传闻，休赛期换血预期升温。[BO3.gg](https://bo3.gg/news)
+- **[模型与发布]** **Google Gemini 4 Interactions API 开放公测：支持对话中途热更新系统指令与工具集**（2026-12-07 · 官方 · S:78）— 无需清空对话缓存即可切换 Agent 指令与工具。[Gemini Docs](https://ai.google.dev/gemini-api/docs)
+- **[显卡与二手]** **Hardware Unboxed 警示：若显存成本继续恶化，2027 年显卡或涨至首发价 2–2.5 倍**（2026-12-08 · 媒体 · S:77）— RTX 5070 海外现货近 \$900，RTX 5080 冲至 \$1500–1900。[Hardware Unboxed](https://www.youtube.com/@Hardwareunboxed)
 
 ## 2026-12-07 23:00 同步归档（+3 条）
 
