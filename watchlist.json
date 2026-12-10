@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "updated_at": "2026-12-08T00:45:00+08:00",
+  "updated_at": "2026-12-10T20:50:00+08:00",
   "schedule": {
     "timezone": "Asia/Shanghai",
     "hours": [9, 12, 15, 18, 21],
@@ -10,9 +10,9 @@
   "signal_scoring": {
     "formula": "SignalScore = Clamp(0..100, SourceWeight + HeatScore + CorroborationScore + SubstanceScore + FreshnessScore - NoisePenalty)",
     "thresholds": {
-      "high": 75,
-      "medium": 55,
-      "drop_below": 55
+      "high": 70,
+      "medium": 45,
+      "drop_below": 45
     },
     "source_tiers": {
       "official": {
@@ -32,7 +32,7 @@
       },
       "community_hot": {
         "label": "高热帖",
-        "base_weight": 16,
+        "base_weight": 20,
         "description": "X/Reddit/NGA/B站/贴吧等高热度私人帖子与社区热议（需凭借高互动热度或硬证据/交叉印证达标）"
       },
       "rumor": {
@@ -48,12 +48,12 @@
       "freshness_max": 8,
       "noise_penalty_max": 35
     },
-    "anti_rumor_guard": "非官方爆料或高热私人帖要进入永久归档（high），必须同时满足 signal_score >= 75 且具备硬证据或双源以上交叉印证（corroboration >= 10），并在标题/摘要注明「爆料/未官宣」及标注 confidence。"
+    "anti_rumor_guard": "非官方爆料或高热私人帖要进入永久归档（high），必须同时满足 signal_score >= 70 且具备硬证据或双源以上交叉印证（corroboration >= 10），并在标题/摘要注明「爆料/未官宣」及标注 confidence。"
   },
   "importance_criteria": {
-    "high": "综合信号分 >= 75：重大模型发布/定价调整/大规模故障、CS大赛结果或高可信重磅转会爆料（如 KRL/OverDrive 交叉印证）、V社大版本更新或高可信解包、二游官方前瞻/新角色/重大活动或高可信爆料、显卡/内存/存储显著调价拐点（永久进入重要归档）",
-    "medium": "综合信号分 55–74：常规行业动态、高热度社区私人讨论帖、单一知名爆料人未交叉印证的前期风声、小版本补丁、一般活动与常规价格波动（仅保留在近5天动态中，过期自动清理，不进入永久归档）",
-    "low": "综合信号分 < 55 或超过 5 天：无证据臆测、情绪引战水帖、标题党搬运、已辟谣假料（直接过滤，不采集）"
+    "high": "综合信号分 >= 70：重大模型发布/定价调整/大规模故障、CS大赛结果或高可信重磅转会爆料（如 KRL/OverDrive 交叉印证）、V社大版本更新或高可信解包、二游官方前瞻/新角色/重大活动或高可信爆料、显卡/内存/存储显著调价拐点（永久进入重要归档）",
+    "medium": "综合信号分 45–69：常规行业动态、高热度社区私人讨论帖、单一知名爆料人未交叉印证的前期风声、小版本补丁、一般活动与常规价格波动（仅保留在近5天动态中，过期自动清理，不进入永久归档）",
+    "low": "综合信号分 < 45 或超过 5 天：无证据臆测、情绪引战水帖、标题党搬运、已辟谣假料（直接过滤，不采集）"
   },
   "categories": [
     {

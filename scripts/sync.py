@@ -246,8 +246,8 @@ def build_curate_prompt(
     cand_json = json.dumps(candidates[:45], ensure_ascii=False, indent=2)
     existing_sample = "\n".join(f"- {t}" for t in existing_titles[:30])
     return f"""你是 The Listener 情报编辑。当前北京时间：{now_cst.isoformat(timespec="seconds")}。
-下面是刚抓取到的近 5 天真实候选条目，请你筛选出最有价值的 5–10 条增量（去重、过滤水帖），翻译并提炼成精炼中文，按 signal_score (55–100) 打分：
-- 官方重要发布/故障/大赛赛果（如 Major 淘汰赛）/显卡内存显著价格变动 >= 75 (high)，其余有效资讯 55–74 (medium)。
+下面是刚抓取到的近 5 天真实候选条目，请你筛选出最有价值的 6–14 条增量（去重、过滤水帖），翻译并提炼成精炼中文，按 signal_score (45–100) 打分：
+- 官方重要发布/故障/大赛赛果（如 Major 淘汰赛）/显卡内存显著价格变动 >= 70 (high)，其余有效资讯 45–69 (medium)。
 - 爆料或社区热帖标题以【爆料】或【热议】开头，标注 confidence 为 likely 或 unconfirmed。
 
 已收录标题（勿重复）：
@@ -289,7 +289,10 @@ def local_score_fallback(
     now_cst: datetime,
     watchlist: dict[str, Any],
 ) -> dict[str, Any]:
-    tier_weights = {"official": 40, "tier1_insider": 34, "media": 28, "community_hot": 16, "rumor": 6}
+    tier_weights = {"official": 40, "tier1_insider": 34, "media": 28, "community_hot": 20, "rumor": 6}
+    thresholds = watchlist.get("signal_scoring", {}).get("thresholds", {})
+    high_threshold = int(thresholds.get("high", 70))
+    drop_below = int(thresholds.get("drop_below", 45))
     sub_lookup = {
         s["id"]: (c["id"], c["name"], s["name"])
         for c in watchlist.get("categories", [])
@@ -310,7 +313,7 @@ def local_score_fallback(
         age_h = max(0.0, (now_cst - pub_dt).total_seconds() / 3600.0)
         fresh = 8 if age_h <= 24 else (5 if age_h <= 48 else (3 if age_h <= 72 else 1))
         score = max(0, min(100, base + heat + corroboration + substance + fresh))
-        if score < 55:
+        if score < drop_below:
             continue
 
         cat_id, cat_name, sub_name = sub_lookup.get(
@@ -329,7 +332,7 @@ def local_score_fallback(
             elif any(k in hay for k in ("outage", "incident", "down", "error", "elevated")):
                 sub_id, sub_name = "ai-incidents", "大规模报错与故障"
 
-        is_high = score >= 75 and (tier == "official" or kw_hits >= 2)
+        is_high = score >= high_threshold and (tier == "official" or kw_hits >= 2)
         if tier in {"tier1_insider", "community_hot"} and not title.startswith("【"):
             title = f"【爆料/热议】{title}"
 
@@ -356,7 +359,7 @@ def local_score_fallback(
         )
 
     scored.sort(key=lambda x: (x["signal_score"], x["published_at"]), reverse=True)
-    top_items = scored[:10]
+    top_items = scored[:14]
     return {
         "summary": f"云端 RSS/官方源直连同步完成（Gemini 配额受限自动切换本地打分模式），新增 {len(top_items)} 条近 5 天动态。",
         "items": top_items,
@@ -380,6 +383,9 @@ def sanitize_items(
         for c in watchlist.get("categories", [])
         for s in c.get("subcategories", [])
     }
+    thresholds = watchlist.get("signal_scoring", {}).get("thresholds", {})
+    high_threshold = int(thresholds.get("high", 70))
+    drop_below = int(thresholds.get("drop_below", 45))
     cand_map = candidates_by_url or {}
 
     cleaned: list[dict[str, Any]] = []
@@ -415,9 +421,9 @@ def sanitize_items(
         try:
             score_int = max(0, min(100, int(round(float(score)))))
         except (TypeError, ValueError):
-            score_int = 78 if it.get("importance") == "high" else 64
-        if score_int < 55:
-            print(f"  [drop #{idx}] low score ({score_int}): {title[:40]}")
+            score_int = high_threshold if it.get("importance") == "high" else max(drop_below, 55)
+        if score_int < drop_below:
+            print(f"  [drop #{idx}] low score ({score_int} < {drop_below}): {title[:40]}")
             continue
 
         sub_id = str(it.get("subcategory_id") or orig.get("subcategory_id") or "").strip()
@@ -445,7 +451,7 @@ def sanitize_items(
         if confidence not in {"confirmed", "likely", "unconfirmed"}:
             confidence = "likely"
 
-        importance = "high" if score_int >= 75 else "medium"
+        importance = "high" if score_int >= high_threshold else "medium"
         if tier in {"community_hot", "rumor"} and confidence == "unconfirmed" and importance == "high":
             importance = "medium"
 

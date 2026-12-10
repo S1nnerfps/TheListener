@@ -69,7 +69,7 @@ SignalScore = Clamp(0..100, SourceWeight + HeatScore + CorroborationScore + Subs
    - `official`（官方公告/状态页）：**40**
    - `tier1_insider`（知名高命中率爆料人/记者/解包站，如 KRL、OverDrive、Gabe Follower、ThourCS、kopite7kimi、HomDGCat）：**34**
    - `media`（垂直媒体/数据站，如 HLTV、TrendForce、VideoCardz）：**28**
-   - `community_hot`（X / Reddit / NGA / B站等高热度私人帖）：**16**
+   - `community_hot`（X / Reddit / NGA / B站等高热度私人帖）：**20**
    - `rumor`（匿名/低信誉单源传闻）：**6**
 2. **热度与传播速度（`HeatScore`，0–22）**：
    - 高互动量（转发/点赞/回复显著高于板块常态）且短时间内引发跨平台搬运讨论（如 X 私人帖被 Reddit/NGA/HLTV 迅速跟进）：**+16~22**；
@@ -83,9 +83,9 @@ SignalScore = Clamp(0..100, SourceWeight + HeatScore + CorroborationScore + Subs
 6. **去噪惩罚（`NoisePenalty`，0–35）**：情绪引战/标题党/纯猜想 **-15~25**；前科假料号或已被官方辟谣 **-35**（直接淘汰）。
 
 ### 准入阈值与防假料护栏
-- **`SignalScore >= 75` → `high`（永久归档）**：非官方来源（`tier1_insider` / `community_hot`）要进入永久归档，**必须同时满足 `CorroborationScore >= 10`**（有硬证据或双源印证），并在标题/摘要注明「爆料/未官宣」及设置 `confidence` 为 `likely` 或 `unconfirmed`。
-- **`55 <= SignalScore < 75` → `medium`（近 5 天动态流）**：收录展示，5 天后自动淘汰，不进入永久归档。
-- **`SignalScore < 55` → 丢弃**：不采集。
+- **`SignalScore >= 70` → `high`（永久归档）**：非官方来源（`tier1_insider` / `community_hot`）要进入永久归档，**必须同时满足 `CorroborationScore >= 10`**（有硬证据或双源印证），并在标题/摘要注明「爆料/未官宣」及设置 `confidence` 为 `likely` 或 `unconfirmed`。
+- **`45 <= SignalScore < 70` → `medium`（近 5 天动态流）**：收录展示，5 天后自动淘汰，不进入永久归档。
+- **`SignalScore < 45` → 丢弃**：不采集。
 
 ## 5. 每次定时运行的标准执行流程
 
@@ -93,7 +93,7 @@ SignalScore = Clamp(0..100, SourceWeight + HeatScore + CorroborationScore + Subs
 2. **多源检索**：按 `watchlist.json` 中所有大类与子界面检索官方渠道、知名爆料人（`tier1_insider`）及高热度社区私人帖（`community_hot`）。
 3. **5 天时效、信号打分与去重过滤**：
    - 丢弃发布时间距今超过 5 天的信息。
-   - 按第 4 节算法计算 `signal_score`，过滤 `< 55` 的低信噪比水帖与无据传闻。
+   - 按第 4 节算法计算 `signal_score`，过滤 `< 45` 的低信噪比水帖与无据传闻。
    - 按 `id` / `url` / 语义去重，避免重复收录已存在条目。
 4. **重要度与可信度标注**：按阈值与防假料护栏标注 `importance`、`source_tier`、`signal_score`、`confidence`。
 5. **写入数据文件**：
