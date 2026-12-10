@@ -98,8 +98,14 @@
     return [9, 12, 15, 18, 21];
   }
 
+  function getScheduleMinute() {
+    const m = Number(state.watchlist?.schedule?.minute);
+    return !Number.isNaN(m) && m >= 0 && m <= 59 ? m : 17;
+  }
+
   function computeNextSchedule() {
     const hours = getScheduleHours();
+    const minute = getScheduleMinute();
     const nowUtcMs = Date.now();
     const cstNow = new Date(nowUtcMs + CST_OFFSET_MS);
     const y = cstNow.getUTCFullYear();
@@ -107,22 +113,22 @@
     const d = cstNow.getUTCDate();
 
     for (const h of hours) {
-      const slotUtcMs = Date.UTC(y, m, d, h, 0, 0) - CST_OFFSET_MS;
+      const slotUtcMs = Date.UTC(y, m, d, h, minute, 0) - CST_OFFSET_MS;
       if (slotUtcMs > nowUtcMs) {
         return {
           targetMs: slotUtcMs,
-          label: `下次 ${pad2(h)}:00`,
-          slotKey: `${y}-${m + 1}-${d}-${h}`,
+          label: `下次 ${pad2(h)}:${pad2(minute)}`,
+          slotKey: `${y}-${m + 1}-${d}-${h}-${minute}`,
         };
       }
     }
 
     const firstHour = hours[0];
-    const tomorrowUtcMs = Date.UTC(y, m, d + 1, firstHour, 0, 0) - CST_OFFSET_MS;
+    const tomorrowUtcMs = Date.UTC(y, m, d + 1, firstHour, minute, 0) - CST_OFFSET_MS;
     return {
       targetMs: tomorrowUtcMs,
-      label: `明日 ${pad2(firstHour)}:00`,
-      slotKey: `${y}-${m + 1}-${d + 1}-${firstHour}`,
+      label: `明日 ${pad2(firstHour)}:${pad2(minute)}`,
+      slotKey: `${y}-${m + 1}-${d + 1}-${firstHour}-${minute}`,
     };
   }
 
@@ -136,7 +142,8 @@
     if (els.countdownNext) els.countdownNext.textContent = next.label;
     if (els.countdownTimer) els.countdownTimer.textContent = `${pad2(hh)}:${pad2(mm)}:${pad2(ss)}`;
     if (els.countdownPill) {
-      const hrsText = getScheduleHours().map((h) => `${pad2(h)}:00`).join(" / ");
+      const minute = getScheduleMinute();
+      const hrsText = getScheduleHours().map((h) => `${pad2(h)}:${pad2(minute)}`).join(" / ");
       els.countdownPill.title = `排班：每天 ${hrsText} (Asia/Shanghai) · 距离${next.label}还有 ${pad2(hh)}小时${pad2(mm)}分${pad2(ss)}秒`;
     }
 

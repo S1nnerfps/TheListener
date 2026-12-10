@@ -4,6 +4,7 @@
   "schedule": {
     "timezone": "Asia/Shanghai",
     "hours": [9, 12, 15, 18, 21],
+    "minute": 17,
     "max_age_days": 5,
     "retention_hours_for_recent": 120
   },

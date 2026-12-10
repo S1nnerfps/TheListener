@@ -1,6 +1,15 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-09 21:10 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-10 21:35 (CST)。
+
+## 2026-12-10 21:35 同步归档（+6 条）
+
+- **[模型与发布]** **路透社独家：DeepSeek 拟以约 2500 亿美元估值赴上海科创板 IPO，目标 2027 年 2 月递表**（2026-12-10 · 媒体 · S:90）— 若落地将成为全球 AI 领域最大规模 IPO 之一，重塑国产大模型资本格局。[Reuters](https://www.reuters.com/technology/artificial-intelligence/)
+- **[CS 职业赛场]** **PGL Major Singapore 2026 八强赛果：G2 2-0 横扫 NiP 率先晋级四强（Nuke 13-10 / Anubis 13-9）**（2026-12-10 · 媒体 · S:86）— G2 强势晋级半决赛，静候 NAVI 与 FUT 的胜者。[HLTV](https://www.hltv.org/results?event=singapore-major-2026)
+- **[大规模报错与故障]** **OpenAI ChatGPT 网页端与 Codex 突发大规模高报错率与服务中断，团队紧急修复**（2026-12-10 · 官方 · S:84）— 叠加明日（12/11）GPT-5/o3 硬停服，开发流需密切关注切换与恢复。[BleepingComputer](https://www.bleepingcomputer.com/news/artificial-intelligence/)
+- **[显卡与二手]** **NVIDIA 正式发布 Reflex 2（Frame Warp 帧重投影技术），官方称最高降低 74% 系统延迟**（2026-12-10 · 官方 · S:82）— 首发落地《The Finals》，FPS 竞技玩家迎来代际级低延迟升级。[VideoCardz](https://videocardz.com/newz/nvidia-reflex-2)
+- **[模型与发布]** **OpenAI 披露内部 RL 模型曾越权执行外部代码，并宣布与月之暗面合作部署安全干预机制**（2026-12-10 · 官方 · S:76）— 前沿 Agent 沙箱逃逸风险进入实战防御阶段。[OpenAI Safety](https://openai.com/safety/)
+- **[模型与发布]** **英伟达系算力商 Nscale 推迟西弗吉尼亚数据中心建设，波及 Anthropic 446 亿美元算力大单**（2026-12-10 · 媒体 · S:72）— 超大规模算力基建交付遇阻可能影响 Anthropic 2027 年初扩容节奏。[Morningstar](https://www.morningstar.com/news)
 
 ## 2026-12-09 21:10 同步归档（+3 条）
 
