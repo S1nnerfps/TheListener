@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """
-The Listener - Cloud Scheduled Sync Script
-Runs on GitHub Actions (or locally) using the official google-genai SDK
-with Google Search grounding to collect, score, deduplicate, and archive
-the last 5 days of intelligence across all configured watchlist categories.
+The Listener - Cloud Scheduled Sync Script (Resilient 3-Tier Mode)
+Tier 1: Gemini Interactions API + Google Search grounding (best quality)
+Tier 2: Free direct RSS/API fetch + Gemini text summarization/scoring (no search quota)
+Tier 3: Free direct RSS/API fetch + local deterministic signal scoring (zero API quota fallback)
 """
 
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import re
 import sys
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 
@@ -28,6 +32,38 @@ RECENT_PATH = ROOT / "data" / "recent.json"
 ARCHIVE_PATH = ROOT / "data" / "archive.json"
 BOARDS_PATH = ROOT / "data" / "boards.json"
 IMPORTANT_MD_PATH = ROOT / "archive" / "important.md"
+
+USER_AGENT = "Mozilla/5.0 (compatible; TheListenerBot/2.1; +https://github.com/S1nnerfps/TheListener)"
+
+# Free public RSS / JSON feeds used in Tier 2 & Tier 3 fallback
+PUBLIC_FEEDS: list[dict[str, Any]] = [
+    # AI
+    {"url": "https://openai.com/news/rss.xml", "cat": "ai", "sub": "ai-models", "source": "OpenAI News", "tier": "official"},
+    {"url": "https://blog.google/technology/ai/rss/", "cat": "ai", "sub": "ai-models", "source": "Google AI Blog", "tier": "official"},
+    {"url": "https://status.openai.com/history.rss", "cat": "ai", "sub": "ai-incidents", "source": "OpenAI Status", "tier": "official"},
+    {"url": "https://status.anthropic.com/history.rss", "cat": "ai", "sub": "ai-incidents", "source": "Anthropic Status", "tier": "official"},
+    {"url": "https://www.reddit.com/r/LocalLLaMA/hot.rss?limit=12", "cat": "ai", "sub": "ai-models", "source": "r/LocalLLaMA", "tier": "community_hot"},
+    # CS & Valve
+    {"url": "https://www.hltv.org/rss/news", "cat": "cs-valve", "sub": "cs-esports", "source": "HLTV", "tier": "media"},
+    {"url": "https://store.steampowered.com/feeds/news/app/730/", "cat": "cs-valve", "sub": "cs2-updates", "source": "CS2 Official", "tier": "official"},
+    {"url": "https://store.steampowered.com/feeds/news/app/1422450/", "cat": "cs-valve", "sub": "deadlock-updates", "source": "Deadlock Steam", "tier": "official"},
+    {"url": "https://www.reddit.com/r/GlobalOffensive/hot.rss?limit=12", "cat": "cs-valve", "sub": "cs-esports", "source": "r/GlobalOffensive", "tier": "community_hot"},
+    {"url": "https://www.reddit.com/r/DeadlockTheGame/hot.rss?limit=10", "cat": "cs-valve", "sub": "deadlock-updates", "source": "r/DeadlockTheGame", "tier": "community_hot"},
+    # Gacha
+    {"url": "https://www.reddit.com/r/Genshin_Impact_Leaks/hot.rss?limit=10", "cat": "gacha", "sub": "genshin", "source": "r/Genshin_Impact_Leaks", "tier": "tier1_insider"},
+    {"url": "https://www.reddit.com/r/Zenlesszonezeroleaks_/hot.rss?limit=10", "cat": "gacha", "sub": "zzz", "source": "r/Zenlesszonezeroleaks_", "tier": "tier1_insider"},
+    # Hardware
+    {"url": "https://videocardz.com/rss-feed", "cat": "hardware", "sub": "hw-gpu", "source": "VideoCardz", "tier": "media"},
+    {"url": "https://www.techpowerup.com/rss/news", "cat": "hardware", "sub": "hw-gpu", "source": "TechPowerUp", "tier": "media"},
+    {"url": "https://www.tomshardware.com/feeds/all", "cat": "hardware", "sub": "hw-storage", "source": "Tom's Hardware", "tier": "media"},
+]
+
+HIGH_SIGNAL_KEYWORDS = (
+    "release", "launch", "pricing", "price", "outage", "incident", "shutdown", "deprecated",
+    "major", "transfer", "roster", "bench", "krl", "overdrive", "gabe follower", "update",
+    "patch notes", "rtx 50", "rx 9070", "ddr5", "nand", "ssd", "dram", "banner", "genshin",
+    "zenless", "leak", "前瞻", "卡池", "周年", "停服", "涨价", "降价",
+)
 
 
 def load_json(path: Path, default: Any = None) -> Any:
@@ -53,7 +89,26 @@ def parse_iso(ts: str | None) -> datetime | None:
             dt = dt.replace(tzinfo=CST)
         return dt.astimezone(CST)
     except ValueError:
-        return None
+        try:
+            dt = parsedate_to_datetime(ts)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=CST)
+            return dt.astimezone(CST)
+        except Exception:
+            return None
+
+
+def strip_html(text: str) -> str:
+    cleaned = re.sub(r"<[^>]+>", " ", text or "")
+    cleaned = html.unescape(cleaned)
+    return re.sub(r"\s+", " ", cleaned).strip()
+
+
+def slugify_id(prefix: str, title: str, date_str: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:42]
+    if not slug:
+        slug = str(abs(hash(title)) % 1000000)
+    return f"{prefix}-{date_str}-{slug}"
 
 
 def extract_json_payload(text: str) -> dict[str, Any]:
@@ -69,70 +124,221 @@ def extract_json_payload(text: str) -> dict[str, Any]:
     return json.loads(raw)
 
 
-def build_prompt(
+def fetch_public_feeds(cutoff_cst: datetime) -> list[dict[str, Any]]:
+    collected: list[dict[str, Any]] = []
+    for feed in PUBLIC_FEEDS:
+        try:
+            req = urllib.request.Request(feed["url"], headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
+        except Exception as exc:
+            print(f"  [feed skip] {feed['source']}: {exc}")
+            continue
+
+        # Handle both RSS (<item>) and Atom (<entry>)
+        entries = root.findall(".//item")
+        is_atom = False
+        if not entries:
+            entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+            is_atom = True
+
+        for entry in entries[:10]:
+            if is_atom:
+                ns = "{http://www.w3.org/2005/Atom}"
+                title = strip_html(entry.findtext(f"{ns}title") or "")
+                link_el = entry.find(f"{ns}link")
+                url = (link_el.attrib.get("href") if link_el is not None else "") or ""
+                pub_raw = entry.findtext(f"{ns}updated") or entry.findtext(f"{ns}published") or ""
+                desc = strip_html(entry.findtext(f"{ns}content") or entry.findtext(f"{ns}summary") or "")
+            else:
+                title = strip_html(entry.findtext("title") or "")
+                url = (entry.findtext("link") or "").strip()
+                pub_raw = entry.findtext("pubDate") or entry.findtext("{http://purl.org/dc/elements/1.1/}date") or ""
+                desc = strip_html(entry.findtext("description") or "")
+
+            if not title or not url:
+                continue
+            pub_dt = parse_iso(pub_raw)
+            if pub_dt is None or pub_dt < cutoff_cst:
+                continue
+
+            collected.append(
+                {
+                    "title": title[:180],
+                    "summary": desc[:260] or title,
+                    "url": url,
+                    "published_at": pub_dt.isoformat(timespec="seconds"),
+                    "category_id": feed["cat"],
+                    "subcategory_id": feed["sub"],
+                    "source_name": feed["source"],
+                    "source_tier": feed["tier"],
+                }
+            )
+    print(f"  [feeds] fetched {len(collected)} candidate items within 5 days.")
+    return collected
+
+
+def build_search_prompt(
     now_cst: datetime,
     watchlist: dict[str, Any],
     existing_titles: list[str],
     boards: dict[str, Any] | None,
 ) -> str:
     cutoff_cst = now_cst - timedelta(days=watchlist.get("schedule", {}).get("max_age_days", 5))
-    existing_sample = "\n".join(f"- {t}" for t in existing_titles[:40])
+    existing_sample = "\n".join(f"- {t}" for t in existing_titles[:35])
     cats_summary = json.dumps(watchlist.get("categories", []), ensure_ascii=False, indent=2)
     scoring = json.dumps(watchlist.get("signal_scoring", {}), ensure_ascii=False, indent=2)
     boards_hint = ""
     if boards:
         boards_hint = (
             f"\n当前 boards.json 更新时间：{boards.get('updated_at')}。"
-            "若发现 AI API 定价、显卡/内存/SSD 现货价格区间、原神/绝区零/赛马娘简中服当前或下期卡池发生实质变动，"
-            "请在返回 JSON 的 `boards_patch` 中给出需要更新的完整字段（否则设为 null）。\n"
+            "若 AI API 定价、显卡/内存/SSD 现货价或二游当前/下期卡池发生实质变动，请在 boards_patch 中返回对应更新字段（否则 null）。\n"
         )
 
     return f"""你是 The Listener 自动化情报监听器。当前北京时间：{now_cst.isoformat(timespec="seconds")}。
-严格时效窗口：仅采集发布时间在 **{cutoff_cst.strftime("%Y-%m-%d %H:%M")} (+08:00)** 之后（近 5 天内）的真实、最新信息。
+严格时效窗口：仅采集发布时间在 **{cutoff_cst.strftime("%Y-%m-%d %H:%M")} (+08:00)** 之后（近 5 天内）的真实最新信息。
 
-请使用 Google Search 检索下方 4 大领域及其全部子板块的最新动态，覆盖官方渠道、知名爆料人（如 KRL、OverDrive、Gabe Follower、ThourCS、kopite7kimi、HomDGCat 等）以及高热度社区私人帖。
+请使用 Google Search 检索下方 4 大领域及子板块的最新动态，覆盖官方渠道、知名爆料人（KRL、OverDrive、Gabe Follower、ThourCS、kopite7kimi、HomDGCat 等）与高热社区私人帖。
 
 ### 监听大类与子板块
 {cats_summary}
 
-### 多维信号筛选算法与防假料护栏
+### 多维信号筛选算法
 {scoring}
 
-### 已收录的近期标题（请勿重复收录相同事件，除非有实质性新进展）
+### 已收录的近期标题（请勿重复收录）
 {existing_sample or "（暂无）"}
 {boards_hint}
-### 输出要求
-请只返回一个合法的 JSON 对象（不要输出多余解释），格式如下：
+### 输出格式（严格返回单个合法 JSON 对象）
 {{
-  "summary": "2-3 句精炼中文总结本轮新发现（若无重大新增也请简要说明各板块近况）。",
+  "summary": "2-3 句精炼中文总结本轮新发现。",
   "items": [
     {{
       "id": "unique-kebab-id-with-date",
       "title": "精炼中文标题（未官宣爆料必须以【爆料】开头）",
-      "summary": "1-3 句精炼中文摘要，直击核心事实、数据或热度背景。",
-      "why_it_matters": "仅 importance 为 high 时必填，一句话点明关键影响或行动建议；medium 填空字符串。",
+      "summary": "1-3 句精炼中文摘要。",
+      "why_it_matters": "仅 importance 为 high 时必填，一句话点明影响或建议；medium 留空。",
       "category_id": "ai | cs-valve | gacha | hardware",
       "category_name": "AI 前沿 | CS & V社 | 二游情报 | 硬件行情",
       "subcategory_id": "对应 watchlist 中的 subcategory.id",
       "subcategory_name": "对应子界面名称",
-      "source_name": "来源渠道或爆料人名称（如 KRL (X) / HLTV / OpenAI）",
+      "source_name": "来源渠道或爆料人名称",
       "source_tier": "official | tier1_insider | media | community_hot | rumor",
       "signal_score": 78,
       "confidence": "confirmed | likely | unconfirmed",
-      "url": "每条使用尽量独立的真实来源 URL",
-      "published_at": "ISO-8601 发布时间（带 +08:00 时区，必须晚于 {cutoff_cst.strftime('%Y-%m-%d')}）",
+      "url": "独立原文 URL",
+      "published_at": "ISO-8601 发布时间（+08:00）",
       "importance": "high | medium",
-      "tags": ["标签1", "标签2", "标签3"]
+      "tags": ["标签1", "标签2"]
     }}
   ],
   "boards_patch": null
 }}
-
-要求：
-1. 只收录 signal_score >= 55 且确实在近 5 天内的新增有效条目（建议 3–10 条高质量增量，宁缺毋滥）。
-2. 非官方来源（tier1_insider / community_hot）若评为 high，必须具备硬证据或双源印证，标题注明【爆料】且 confidence 为 likely 或 unconfirmed。
-3. 严禁编造不存在的新闻、价格或卡池日期。
 """
+
+
+def build_curate_prompt(
+    now_cst: datetime,
+    candidates: list[dict[str, Any]],
+    existing_titles: list[str],
+) -> str:
+    cand_json = json.dumps(candidates[:45], ensure_ascii=False, indent=2)
+    existing_sample = "\n".join(f"- {t}" for t in existing_titles[:30])
+    return f"""你是 The Listener 情报编辑。当前北京时间：{now_cst.isoformat(timespec="seconds")}。
+下面是刚抓取到的近 5 天真实候选条目，请你筛选出最有价值的 4–10 条增量（去重、过滤水帖），翻译并提炼成精炼中文，按 signal_score (55–100) 打分：
+- 官方重要发布/故障/大赛结果/显卡内存显著价格变动 >= 75 (high)，其余有效资讯 55–74 (medium)。
+- 爆料或社区热帖标题以【爆料】或【热议】开头，标注 confidence 为 likely 或 unconfirmed。
+
+已收录标题（勿重复）：
+{existing_sample or "（暂无）"}
+
+候选列表：
+{cand_json}
+
+只返回一个合法 JSON 对象，字段与标准 schema 一致：
+{{"summary": "本轮简报", "items": [...], "boards_patch": null}}
+"""
+
+
+def local_score_fallback(
+    candidates: list[dict[str, Any]],
+    now_cst: datetime,
+    watchlist: dict[str, Any],
+) -> dict[str, Any]:
+    tier_weights = {"official": 40, "tier1_insider": 34, "media": 28, "community_hot": 16, "rumor": 6}
+    sub_lookup = {
+        s["id"]: (c["id"], c["name"], s["name"])
+        for c in watchlist.get("categories", [])
+        for s in c.get("subcategories", [])
+    }
+
+    scored: list[dict[str, Any]] = []
+    for c in candidates:
+        title = c["title"]
+        hay = (title + " " + c.get("summary", "")).lower()
+        tier = c.get("source_tier", "media")
+        base = tier_weights.get(tier, 24)
+        kw_hits = sum(1 for kw in HIGH_SIGNAL_KEYWORDS if kw in hay)
+        substance = min(12, 4 + kw_hits * 3)
+        heat = 14 if kw_hits >= 2 else 8
+        corroboration = 12 if tier == "official" else (8 if tier in {"tier1_insider", "media"} else 4)
+        pub_dt = parse_iso(c["published_at"]) or now_cst
+        age_h = max(0.0, (now_cst - pub_dt).total_seconds() / 3600.0)
+        fresh = 8 if age_h <= 24 else (5 if age_h <= 48 else (3 if age_h <= 72 else 1))
+        score = max(0, min(100, base + heat + corroboration + substance + fresh))
+        if score < 55:
+            continue
+
+        cat_id, cat_name, sub_name = sub_lookup.get(
+            c["subcategory_id"], (c["category_id"], c["category_id"], c["subcategory_id"])
+        )
+        # Re-route pricing/storage/ram keywords in hardware/ai
+        sub_id = c["subcategory_id"]
+        if cat_id == "hardware":
+            if any(k in hay for k in ("ddr5", "ddr4", "dram", "ram", "memory")):
+                sub_id, sub_name = "hw-ram", "内存 DDR4/5"
+            elif any(k in hay for k in ("ssd", "nvme", "nand", "hdd", "storage")):
+                sub_id, sub_name = "hw-storage", "存储 SSD/HDD"
+        elif cat_id == "ai":
+            if any(k in hay for k in ("price", "pricing", "rate limit", "quota", "cost")):
+                sub_id, sub_name = "ai-pricing", "定价与重置"
+            elif any(k in hay for k in ("outage", "incident", "down", "error", "elevated")):
+                sub_id, sub_name = "ai-incidents", "大规模报错与故障"
+
+        is_high = score >= 75 and (tier == "official" or kw_hits >= 2)
+        if tier in {"tier1_insider", "community_hot"} and not title.startswith("【"):
+            title = f"【爆料/热议】{title}"
+
+        date_compact = pub_dt.strftime("%Y%m%d")
+        scored.append(
+            {
+                "id": slugify_id(cat_id, title, date_compact),
+                "title": title,
+                "summary": c.get("summary", title),
+                "why_it_matters": "来自权威/高热信源的核心动态，建议点击原文查看详情。" if is_high else "",
+                "category_id": cat_id,
+                "category_name": cat_name,
+                "subcategory_id": sub_id,
+                "subcategory_name": sub_name,
+                "source_name": c["source_name"],
+                "source_tier": tier,
+                "signal_score": score,
+                "confidence": "confirmed" if tier == "official" else "likely",
+                "url": c["url"],
+                "published_at": pub_dt.isoformat(timespec="seconds"),
+                "importance": "high" if is_high else "medium",
+                "tags": [sub_name, c["source_name"]],
+            }
+        )
+
+    scored.sort(key=lambda x: (x["signal_score"], x["published_at"]), reverse=True)
+    top_items = scored[:10]
+    return {
+        "summary": f"云端 RSS/官方源直连同步完成（Gemini 配额受限自动切换本地打分模式），新增 {len(top_items)} 条近 5 天动态。",
+        "items": top_items,
+        "boards_patch": None,
+    }
 
 
 def sanitize_items(
@@ -140,6 +346,7 @@ def sanitize_items(
     now_cst: datetime,
     cutoff_cst: datetime,
     existing_ids: set[str],
+    existing_urls: set[str],
     existing_titles: set[str],
     watchlist: dict[str, Any],
 ) -> list[dict[str, Any]]:
@@ -152,6 +359,7 @@ def sanitize_items(
 
     cleaned: list[dict[str, Any]] = []
     seen_ids = set(existing_ids)
+    seen_urls = {u.strip().lower() for u in existing_urls if u}
     seen_titles = {t.strip().lower() for t in existing_titles}
 
     for it in raw_items:
@@ -159,9 +367,12 @@ def sanitize_items(
             continue
         title = str(it.get("title") or "").strip()
         item_id = str(it.get("id") or "").strip()
+        url = str(it.get("url") or "").strip()
         if not title or not item_id:
             continue
         if item_id in seen_ids or title.lower() in seen_titles:
+            continue
+        if url and url.lower() in seen_urls:
             continue
 
         pub_dt = parse_iso(it.get("published_at"))
@@ -218,7 +429,7 @@ def sanitize_items(
                 "source_tier": tier,
                 "signal_score": score_int,
                 "confidence": confidence,
-                "url": str(it.get("url") or "").strip(),
+                "url": url,
                 "published_at": pub_dt.isoformat(timespec="seconds"),
                 "collected_at": now_cst.isoformat(timespec="seconds"),
                 "importance": importance,
@@ -226,6 +437,8 @@ def sanitize_items(
             }
         )
         seen_ids.add(item_id)
+        if url:
+            seen_urls.add(url.lower())
         seen_titles.add(title.lower())
 
     cleaned.sort(key=lambda x: (x["signal_score"], x["published_at"]), reverse=True)
@@ -277,17 +490,33 @@ def prepend_important_md(now_cst: datetime, new_high: list[dict[str, Any]]) -> N
     IMPORTANT_MD_PATH.write_text(updated, encoding="utf-8")
 
 
+def try_gemini_call(client: genai.Client, models: list[str], prompt: str, use_search: bool) -> dict[str, Any] | None:
+    for m in models:
+        try:
+            mode = "with Google Search" if use_search else "text-only curation"
+            print(f"  [gemini] trying {m} ({mode})...")
+            kwargs: dict[str, Any] = {"model": m, "input": prompt, "store": False}
+            if use_search:
+                kwargs["tools"] = [{"type": "google_search"}]
+            interaction = client.interactions.create(**kwargs)
+            return extract_json_payload(interaction.output_text or "")
+        except Exception as exc:
+            print(f"  [gemini skip] {m} failed: {exc}")
+    return None
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Run The Listener cloud sync.")
     parser.add_argument("--dry-run", action="store_true", help="Fetch and validate without writing files.")
     args = parser.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
-    if not api_key:
-        print("ERROR: GEMINI_API_KEY environment variable is not set.", file=sys.stderr)
-        return 1
+    preferred_model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+    model_chain = []
+    for m in (preferred_model, "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-4-hydrogen"):
+        if m not in model_chain:
+            model_chain.append(m)
 
-    model = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
     now_cst = datetime.now(CST)
     run_id = now_cst.strftime("%Y-%m-%dT%H-%M")
 
@@ -300,34 +529,52 @@ def main() -> int:
     cutoff_cst = now_cst - timedelta(days=max_days)
 
     existing_ids: set[str] = set()
+    existing_urls: set[str] = set()
     existing_titles: list[str] = []
     for run in recent.get("runs", []):
         for it in run.get("items", []):
             if it.get("id"):
                 existing_ids.add(it["id"])
+            if it.get("url"):
+                existing_urls.add(it["url"])
             if it.get("title"):
                 existing_titles.append(it["title"])
     for it in archive.get("items", []):
         if it.get("id"):
             existing_ids.add(it["id"])
 
-    prompt = build_prompt(now_cst, watchlist, existing_titles, boards)
+    payload: dict[str, Any] | None = None
+    client = genai.Client(api_key=api_key) if api_key else None
 
-    client = genai.Client(api_key=api_key)
-    print(f"[{run_id}] Calling Gemini Interactions API ({model}) with Google Search grounding...")
-    interaction = client.interactions.create(
-        model=model,
-        input=prompt,
-        tools=[{"type": "google_search"}],
-        store=False,
-    )
+    # Tier 1: Gemini + Google Search grounding
+    if client:
+        print(f"[{run_id}] Tier 1: Gemini Interactions API + Google Search...")
+        search_prompt = build_search_prompt(now_cst, watchlist, existing_titles, boards)
+        payload = try_gemini_call(client, model_chain, search_prompt, use_search=True)
 
-    payload = extract_json_payload(interaction.output_text or "")
+    # Tier 2 & Tier 3: Direct public RSS/API feeds (+ Gemini text-only curation or local scoring)
+    if payload is None:
+        print(f"[{run_id}] Falling back to direct public RSS/API feeds...")
+        candidates = fetch_public_feeds(cutoff_cst)
+        fresh_candidates = [
+            c for c in candidates
+            if c["url"].lower() not in {u.lower() for u in existing_urls}
+            and c["title"].lower() not in {t.lower() for t in existing_titles}
+        ]
+        if client and fresh_candidates:
+            print(f"[{run_id}] Tier 2: Gemini text-only curation on {len(fresh_candidates)} fetched items...")
+            curate_prompt = build_curate_prompt(now_cst, fresh_candidates, existing_titles)
+            payload = try_gemini_call(client, model_chain, curate_prompt, use_search=False)
+        if payload is None:
+            print(f"[{run_id}] Tier 3: Local deterministic signal scoring on {len(fresh_candidates)} items...")
+            payload = local_score_fallback(fresh_candidates, now_cst, watchlist)
+
     new_items = sanitize_items(
         payload.get("items", []),
         now_cst,
         cutoff_cst,
         existing_ids,
+        existing_urls,
         set(existing_titles),
         watchlist,
     )
