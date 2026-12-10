@@ -246,18 +246,41 @@ def build_curate_prompt(
     cand_json = json.dumps(candidates[:45], ensure_ascii=False, indent=2)
     existing_sample = "\n".join(f"- {t}" for t in existing_titles[:30])
     return f"""你是 The Listener 情报编辑。当前北京时间：{now_cst.isoformat(timespec="seconds")}。
-下面是刚抓取到的近 5 天真实候选条目，请你筛选出最有价值的 4–10 条增量（去重、过滤水帖），翻译并提炼成精炼中文，按 signal_score (55–100) 打分：
-- 官方重要发布/故障/大赛结果/显卡内存显著价格变动 >= 75 (high)，其余有效资讯 55–74 (medium)。
+下面是刚抓取到的近 5 天真实候选条目，请你筛选出最有价值的 5–10 条增量（去重、过滤水帖），翻译并提炼成精炼中文，按 signal_score (55–100) 打分：
+- 官方重要发布/故障/大赛赛果（如 Major 淘汰赛）/显卡内存显著价格变动 >= 75 (high)，其余有效资讯 55–74 (medium)。
 - 爆料或社区热帖标题以【爆料】或【热议】开头，标注 confidence 为 likely 或 unconfirmed。
 
 已收录标题（勿重复）：
 {existing_sample or "（暂无）"}
 
-候选列表：
+候选列表（请保留对应的 url、published_at、category_id、subcategory_id、source_name、source_tier）：
 {cand_json}
 
-只返回一个合法 JSON 对象，字段与标准 schema 一致：
-{{"summary": "本轮简报", "items": [...], "boards_patch": null}}
+请严格只返回一个合法 JSON 对象，每个 item 必须包含以下全部字段：
+{{
+  "summary": "2-3 句精炼中文总结本轮筛选出的核心新闻。",
+  "items": [
+    {{
+      "id": "unique-kebab-id-with-date",
+      "title": "精炼中文标题",
+      "summary": "1-3 句精炼中文摘要",
+      "why_it_matters": "仅 importance 为 high 时必填一句话要点，medium 填空字符串",
+      "category_id": "ai | cs-valve | gacha | hardware",
+      "category_name": "AI 前沿 | CS & V社 | 二游情报 | 硬件行情",
+      "subcategory_id": "原候选中的 subcategory_id",
+      "subcategory_name": "对应中文子板块名",
+      "source_name": "原候选中的 source_name",
+      "source_tier": "official | tier1_insider | media | community_hot | rumor",
+      "signal_score": 80,
+      "confidence": "confirmed | likely | unconfirmed",
+      "url": "原候选中的 url",
+      "published_at": "原候选中的 ISO-8601 published_at",
+      "importance": "high | medium",
+      "tags": ["标签1", "标签2"]
+    }}
+  ],
+  "boards_patch": null
+}}
 """
 
 
@@ -349,6 +372,7 @@ def sanitize_items(
     existing_urls: set[str],
     existing_titles: set[str],
     watchlist: dict[str, Any],
+    candidates_by_url: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     valid_cats = {c["id"]: c for c in watchlist.get("categories", [])}
     valid_subs = {
@@ -356,48 +380,64 @@ def sanitize_items(
         for c in watchlist.get("categories", [])
         for s in c.get("subcategories", [])
     }
+    cand_map = candidates_by_url or {}
 
     cleaned: list[dict[str, Any]] = []
     seen_ids = set(existing_ids)
     seen_urls = {u.strip().lower() for u in existing_urls if u}
     seen_titles = {t.strip().lower() for t in existing_titles}
 
-    for it in raw_items:
+    for idx, it in enumerate(raw_items):
         if not isinstance(it, dict):
             continue
         title = str(it.get("title") or "").strip()
-        item_id = str(it.get("id") or "").strip()
         url = str(it.get("url") or "").strip()
-        if not title or not item_id:
+        orig = cand_map.get(url.lower(), {})
+
+        if not title:
+            print(f"  [drop #{idx}] missing title")
             continue
-        if item_id in seen_ids or title.lower() in seen_titles:
+        if title.lower() in seen_titles:
+            print(f"  [drop #{idx}] duplicate title: {title[:40]}")
             continue
         if url and url.lower() in seen_urls:
+            print(f"  [drop #{idx}] duplicate url: {url[:60]}")
             continue
 
-        pub_dt = parse_iso(it.get("published_at"))
-        if pub_dt is None or pub_dt < cutoff_cst or pub_dt > now_cst + timedelta(hours=12):
+        pub_dt = parse_iso(it.get("published_at") or orig.get("published_at"))
+        if pub_dt is None:
+            pub_dt = now_cst
+        if pub_dt < cutoff_cst or pub_dt > now_cst + timedelta(hours=12):
+            print(f"  [drop #{idx}] out of 5-day window ({pub_dt.isoformat()}): {title[:40]}")
             continue
 
         score = it.get("signal_score")
         try:
             score_int = max(0, min(100, int(round(float(score)))))
         except (TypeError, ValueError):
-            score_int = 75 if it.get("importance") == "high" else 62
+            score_int = 78 if it.get("importance") == "high" else 64
         if score_int < 55:
+            print(f"  [drop #{idx}] low score ({score_int}): {title[:40]}")
             continue
 
-        sub_id = str(it.get("subcategory_id") or "").strip()
-        cat_id = str(it.get("category_id") or "").strip()
+        sub_id = str(it.get("subcategory_id") or orig.get("subcategory_id") or "").strip()
+        cat_id = str(it.get("category_id") or orig.get("category_id") or "").strip()
         if sub_id in valid_subs:
             cat_id, cat_name, sub_name = valid_subs[sub_id]
         elif cat_id in valid_cats:
             cat_name = valid_cats[cat_id]["name"]
-            sub_name = str(it.get("subcategory_name") or "")
+            default_sub = (valid_cats[cat_id].get("subcategories") or [{}])[0]
+            sub_id = sub_id or default_sub.get("id", "")
+            sub_name = str(it.get("subcategory_name") or default_sub.get("name", ""))
         else:
+            print(f"  [drop #{idx}] invalid category/sub ({cat_id}/{sub_id}): {title[:40]}")
             continue
 
-        tier = str(it.get("source_tier") or "media").strip()
+        item_id = str(it.get("id") or "").strip() or slugify_id(cat_id, title, pub_dt.strftime("%Y%m%d"))
+        if item_id in seen_ids:
+            item_id = f"{item_id}-{idx}"
+
+        tier = str(it.get("source_tier") or orig.get("source_tier") or "media").strip()
         if tier not in {"official", "tier1_insider", "media", "community_hot", "rumor"}:
             tier = "media"
 
@@ -415,17 +455,19 @@ def sanitize_items(
         if importance != "high":
             why = ""
 
+        source_name = str(it.get("source_name") or orig.get("source_name") or "网络检索").strip()
+
         cleaned.append(
             {
                 "id": item_id,
                 "title": title,
-                "summary": str(it.get("summary") or "").strip(),
+                "summary": str(it.get("summary") or orig.get("summary") or title).strip(),
                 "why_it_matters": why,
                 "category_id": cat_id,
                 "category_name": cat_name,
                 "subcategory_id": sub_id,
                 "subcategory_name": sub_name,
-                "source_name": str(it.get("source_name") or "网络检索").strip(),
+                "source_name": source_name,
                 "source_tier": tier,
                 "signal_score": score_int,
                 "confidence": confidence,
@@ -433,7 +475,7 @@ def sanitize_items(
                 "published_at": pub_dt.isoformat(timespec="seconds"),
                 "collected_at": now_cst.isoformat(timespec="seconds"),
                 "importance": importance,
-                "tags": [str(t).strip() for t in (it.get("tags") or []) if str(t).strip()][:6],
+                "tags": [str(t).strip() for t in (it.get("tags") or [sub_name, source_name]) if str(t).strip()][:6],
             }
         )
         seen_ids.add(item_id)
@@ -544,6 +586,7 @@ def main() -> int:
             existing_ids.add(it["id"])
 
     payload: dict[str, Any] | None = None
+    candidates_by_url: dict[str, dict[str, Any]] = {}
     client = genai.Client(api_key=api_key) if api_key else None
 
     # Tier 1: Gemini + Google Search grounding
@@ -556,6 +599,7 @@ def main() -> int:
     if payload is None:
         print(f"[{run_id}] Falling back to direct public RSS/API feeds...")
         candidates = fetch_public_feeds(cutoff_cst)
+        candidates_by_url = {c["url"].lower(): c for c in candidates if c.get("url")}
         fresh_candidates = [
             c for c in candidates
             if c["url"].lower() not in {u.lower() for u in existing_urls}
@@ -577,6 +621,7 @@ def main() -> int:
         existing_urls,
         set(existing_titles),
         watchlist,
+        candidates_by_url=candidates_by_url,
     )
     summary = str(payload.get("summary") or "").strip() or f"本轮定时同步完成，新增 {len(new_items)} 条近 {max_days} 天有效动态。"
     new_high = [it for it in new_items if it["importance"] == "high"]
@@ -587,19 +632,24 @@ def main() -> int:
         print(json.dumps({"run_id": run_id, "summary": summary, "items": new_items}, ensure_ascii=False, indent=2))
         return 0
 
-    # 1. Update data/latest.json
-    latest_data = {
-        "run_id": run_id,
-        "generated_at": now_cst.isoformat(timespec="seconds"),
-        "summary": summary,
-        "stats": {
-            "total_items": len(new_items),
-            "important_items": len(new_high),
-            "categories_checked": len(watchlist.get("categories", [])),
-        },
-        "items": new_items,
-    }
-    save_json(LATEST_PATH, latest_data)
+    # 1. Update data/latest.json (preserve previous items if this run yielded 0 new items)
+    if new_items:
+        latest_data = {
+            "run_id": run_id,
+            "generated_at": now_cst.isoformat(timespec="seconds"),
+            "summary": summary,
+            "stats": {
+                "total_items": len(new_items),
+                "important_items": len(new_high),
+                "categories_checked": len(watchlist.get("categories", [])),
+            },
+            "items": new_items,
+        }
+        save_json(LATEST_PATH, latest_data)
+    else:
+        prev_latest = load_json(LATEST_PATH, {})
+        prev_latest["generated_at"] = now_cst.isoformat(timespec="seconds")
+        save_json(LATEST_PATH, prev_latest)
 
     # 2. Update data/recent.json (prepend if non-empty, prune > max_days)
     runs = list(recent.get("runs", []))
