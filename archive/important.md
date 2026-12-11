@@ -1,6 +1,15 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-10 21:35 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-12 00:21 (CST)。
+
+
+## 2026-12-12 00:21 同步归档（+5 条）
+
+- **[CS 职业赛场]** **PGL Major 新加坡站：FURIA 击败 Spirit 强势晋级半决赛**（2026-12-12 · 媒体 · S:78）— 作为顶级 CS 赛事，本次 Major 淘汰赛爆出强强对抗冷门，直接重塑了全球顶尖战队在年底收官战中的竞争格局。 [HLTV](https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals)
+- **[CS 职业赛场]** **黑马奇迹继续：1win 爆冷击败 Vitality 杀入新加坡 Major 四强**（2026-12-11 · 媒体 · S:76）— 黑马队伍在 Major 淘汰赛阶段连续掀翻豪门，刷新了年度赛事的竞技格局与外界预期。 [HLTV](https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals)
+- **[显卡与二手]** **Intel 首款对标锐龙 X3D 处理器现身 Geekbench：Core Ultra 9 4970K BFC 拥有 144MB 缓存**（2026-12-11 · 媒体 · S:75）— 标志着英特尔正式在游戏与大缓存桌面 CPU 赛道正面迎战 AMD X3D 架构，有望彻底改变高端游戏处理器的竞争态势。 [VideoCardz](https://videocardz.com/newz/intels-first-ryzen-x3d-competitor-appears-ongeekbench-core-ultra-9-4970k-bfc-features-144mb-cache)
+- **[模型与发布]** **OpenAI 携手月之暗面推出 ChatGPT 暴力风险早期干预机制**（2026-12-10 · 官方 · S:75）— 头部 AI 厂商跨国联手部署前沿安全干预机制，标志着大模型服务在防范涉暴力等极端违规内容上进入全球协同治理阶段。 [OpenAI News](https://openai.com/index/violence-interventions-in-chatgpt)
+- **[模型与发布]** **Google 升级 SynthID 检测器并正式发布 Verify AI API**（2026-12-11 · 官方 · S:72）— 标志着大厂在 AI 生成内容鉴伪与 C2PA 标准落地方面迈出关键一步，对构建可信赖的数字生态具有深远影响。 [Google AI Blog](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
 
 ## 2026-12-10 21:35 同步归档（+6 条）
 

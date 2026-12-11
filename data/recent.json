@@ -1,7 +1,181 @@
 {
-  "updated_at": "2026-12-10T21:35:00+08:00",
+  "updated_at": "2026-12-12T00:21:40+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-12T00-21",
+      "generated_at": "2026-12-12T00:21:40+08:00",
+      "items": [
+        {
+          "id": "furia-overcome-spirit-major-semi-20261212",
+          "title": "PGL Major 新加坡站：FURIA 击败 Spirit 强势晋级半决赛",
+          "summary": "在 PGL Major Singapore 淘汰赛中，FURIA 凭借出色的战术发挥战胜 Spirit 挺进四强，donk 在决胜图表现低迷成为比赛转折点。",
+          "why_it_matters": "作为顶级 CS 赛事，本次 Major 淘汰赛爆出强强对抗冷门，直接重塑了全球顶尖战队在年底收官战中的竞争格局。",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 78,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals",
+          "published_at": "2026-12-12T00:21:00+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "high",
+          "tags": [
+            "CS2",
+            "PGL Major",
+            "FURIA",
+            "Spirit"
+          ]
+        },
+        {
+          "id": "1win-stun-vitality-singapore-major-20261211",
+          "title": "黑马奇迹继续：1win 爆冷击败 Vitality 杀入新加坡 Major 四强",
+          "summary": "俄罗斯战队 1win 在新加坡 Major 延续黑马之势，爆冷击败夺冠热门 Vitality，成功闯入赛事半决赛。",
+          "why_it_matters": "黑马队伍在 Major 淘汰赛阶段连续掀翻豪门，刷新了年度赛事的竞技格局与外界预期。",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 76,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals",
+          "published_at": "2026-12-11T19:33:00+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "high",
+          "tags": [
+            "CS2",
+            "PGL Major",
+            "1win",
+            "Vitality"
+          ]
+        },
+        {
+          "id": "intel-core-ultra-9-4970k-bfc-geekbench-20261211",
+          "title": "Intel 首款对标锐龙 X3D 处理器现身 Geekbench：Core Ultra 9 4970K BFC 拥有 144MB 缓存",
+          "summary": "英特尔针对 AMD Ryzen X3D 推出的首款搭载大末级缓存（bLLC）的桌面处理器 Core Ultra 9 4970K BFC 首次现身 Geekbench，集成 144MB 缓存。",
+          "why_it_matters": "标志着英特尔正式在游戏与大缓存桌面 CPU 赛道正面迎战 AMD X3D 架构，有望彻底改变高端游戏处理器的竞争态势。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/intels-first-ryzen-x3d-competitor-appears-ongeekbench-core-ultra-9-4970k-bfc-features-144mb-cache",
+          "published_at": "2026-12-11T23:25:46+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "high",
+          "tags": [
+            "Intel",
+            "Nova Lake",
+            "CPU",
+            "X3D竞争"
+          ]
+        },
+        {
+          "id": "openai-moonshot-safety-intervention-20261210",
+          "title": "OpenAI 携手月之暗面推出 ChatGPT 暴力风险早期干预机制",
+          "summary": "OpenAI 联合月之暗面（Moonshot）强化 ChatGPT 安全防护，引入聊天内警告与临时账号暂停机制，旨在提前防范暴力相关伤害。",
+          "why_it_matters": "头部 AI 厂商跨国联手部署前沿安全干预机制，标志着大模型服务在防范涉暴力等极端违规内容上进入全球协同治理阶段。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "published_at": "2026-12-10T02:00:00+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "high",
+          "tags": [
+            "OpenAI",
+            "月之暗面",
+            "AI安全",
+            "ChatGPT"
+          ]
+        },
+        {
+          "id": "google-synthid-detector-update-20261211",
+          "title": "Google 升级 SynthID 检测器并正式发布 Verify AI API",
+          "summary": "Google 宣布更新 SynthID 检测器以支持 C2PA 内容凭证验证，并同步推出全新的 Verify AI API，进一步强化生成式内容的溯源与防伪能力。",
+          "why_it_matters": "标志着大厂在 AI 生成内容鉴伪与 C2PA 标准落地方面迈出关键一步，对构建可信赖的数字生态具有深远影响。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "Google AI Blog",
+          "source_tier": "official",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "published_at": "2026-12-11T01:00:00+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "high",
+          "tags": [
+            "Google",
+            "SynthID",
+            "AI鉴伪",
+            "C2PA"
+          ]
+        },
+        {
+          "id": "final-fantasy-vii-revelation-pc-specs-20261211",
+          "title": "《最终幻想7：启示》PC 配置需求公开：4K 最高画质需 250GB SSD 与 RTX 5070 Ti",
+          "summary": "Square Enix 公布《最终幻想7：启示》PC 版官方系统配置，游戏本体需要高达 250GB 的固态硬盘空间，且在 4K 分辨率下推荐使用 RTX 5070 Ti 显卡。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/final-fantasy-vii-revelation-pc-specs-revealed-requires-250-gb-ssd-and-rtx-5070-ti-for-4k",
+          "published_at": "2026-12-11T20:41:14+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "medium",
+          "tags": [
+            "Final Fantasy",
+            "PC配置",
+            "RTX 5070 Ti",
+            "SSD"
+          ]
+        },
+        {
+          "id": "gigabyte-aorus-z990i-pro-mini-itx-20261212",
+          "title": "技嘉预热首款面向 Intel Nova Lake 的 Mini-ITX 主板：AORUS Z990I PRO",
+          "summary": "技嘉曝光了旗下首款基于 Intel Z990 芯片组的 Mini-ITX 主板——AORUS Z990I PRO，采用竖向子卡设计集成双 M.2 插槽。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/gigabyte-teases-aorus-z990i-pro-first-mini-itx-motherboard-for-intel-nova-lake",
+          "published_at": "2026-12-12T00:15:22+08:00",
+          "collected_at": "2026-12-12T00:21:40+08:00",
+          "importance": "medium",
+          "tags": [
+            "技嘉",
+            "Z990",
+            "Mini-ITX",
+            "主板"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-10T21-35",
       "generated_at": "2026-12-10T21:35:00+08:00",
@@ -615,114 +789,6 @@
             "RTX 5090",
             "RTX 5070",
             "价格微调"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-07T20-30",
-      "generated_at": "2026-12-07T20:30:00+08:00",
-      "items": [
-        {
-          "id": "ai-20261207-status-minor",
-          "title": "主流云端 AI API 近期仅现零星延迟波动，未发生大规模宕机事故",
-          "summary": "近期多家云与模型提供商推送系统性安全补丁与底层更新，引发部分区域短暂 API 延迟升高与零星报错，整体服务稳定性维持正常。",
-          "why_it_matters": "",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-incidents",
-          "subcategory_name": "大规模报错与故障",
-          "source_name": "MLQ.ai / Status",
-          "url": "https://status.openai.com/",
-          "published_at": "2026-12-06T14:00:00+08:00",
-          "collected_at": "2026-12-07T20:30:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "API状态",
-            "稳定性"
-          ]
-        },
-        {
-          "id": "cs-20261206-singapore-major-stage3",
-          "title": "PGL Major Singapore 2026 第三阶段收官：NAVI、Spirit 晋级八强，Astralis 0-3 出局",
-          "summary": "新加坡 Major 第三阶段于 12 月 6 日结束：NAVI 2-0 轻取 Aurora 晋级淘汰赛，Spirit 苦战三图 2-1 淘汰 MOUZ 搭上末班车，Astralis 0-3 负于 BetBoom 惨遭淘汰。八强淘汰赛将于 12 月 10–13 日开打（总奖金 125 万美元）。",
-          "why_it_matters": "年度收官 Major 八强格局落定，12 月 10 日起进入最终冠军争夺。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "url": "https://www.hltv.org/results",
-          "published_at": "2026-12-06T23:00:00+08:00",
-          "collected_at": "2026-12-07T20:30:00+08:00",
-          "importance": "high",
-          "tags": [
-            "PGL Major",
-            "NAVI",
-            "Spirit",
-            "MOUZ",
-            "Astralis"
-          ]
-        },
-        {
-          "id": "cs-20261206-post-major-shuffle",
-          "title": "一线 CS 战队暂未官宣重磅转会，新加坡 Major 结束后预计迎来大洗牌",
-          "summary": "受新加坡 Major 赛程影响，一线队伍阵容目前处于锁定状态，仅次级与青训层面有零星变动；社区与业内普遍预期 12 月 13 日决赛落幕后将迅速开启大规模 Post-Major 转会潮。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV Transfers",
-          "url": "https://www.hltv.org/transfers",
-          "published_at": "2026-12-06T12:00:00+08:00",
-          "collected_at": "2026-12-07T20:30:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "转会",
-            "阵容洗牌"
-          ]
-        },
-        {
-          "id": "hw-20261206-gpu-pricing",
-          "title": "消费级显卡持续高溢价：RTX 5070 现货 8000–9000 元，RX 9070 XT 成相对高性价比替代",
-          "summary": "受 GDDR7 显存供应偏紧与 AI 算力需求外溢影响，RTX 5070 国内现货达 8000–9000 元、RTX 5080 溢价更甚；AMD RX 9070/9070 XT（6299 元档起步）凭借 16GB 显存性价比相对突出。二手市场随一手高位震荡，保值率偏虚高。",
-          "why_it_matters": "当前显卡一手与二手均处于高溢价区间，非刚需建议观望，刚需优先对比 RX 9070 系列性价比。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "什么值得买 / ZOL 硬件行情",
-          "url": "https://www.smzdm.com/fenlei/diannaoshuma/",
-          "published_at": "2026-12-06T10:00:00+08:00",
-          "collected_at": "2026-12-07T20:30:00+08:00",
-          "importance": "high",
-          "tags": [
-            "RTX 5070",
-            "RTX 5080",
-            "RX 9070",
-            "二手显卡"
-          ]
-        },
-        {
-          "id": "hw-20261206-ram-surge",
-          "title": "DDR4/DDR5 内存延续超级涨价周期：32GB DDR5 套装 3500–4500 元，Q4 合约价料再涨 13–18%",
-          "summary": "上游三大原厂产能全面向 HBM 与企业级内存倾斜，消费级 32GB DDR5 套装价格较谷底翻倍以上（约 3500–4500 元），DDR4 亦因产能缩减走强。TrendForce 预计 Q4 PC DRAM 合约价环比再涨 13–18%，高位或延续至 2027 年。",
-          "why_it_matters": "内存处于周期高位且短期缺乏回落动力，升级装机需严格评估刚需。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-ram",
-          "subcategory_name": "内存 DDR4/5",
-          "source_name": "TrendForce / ZOL",
-          "url": "https://www.trendforce.com/",
-          "published_at": "2026-12-06T09:00:00+08:00",
-          "collected_at": "2026-12-07T20:30:00+08:00",
-          "importance": "high",
-          "tags": [
-            "DDR5",
-            "DDR4",
-            "DRAM涨价",
-            "TrendForce"
           ]
         }
       ]
