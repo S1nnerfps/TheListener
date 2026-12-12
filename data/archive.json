@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-12T00:21:40+08:00",
-  "total_archived": 30,
+  "updated_at": "2026-12-12T23:34:52+08:00",
+  "total_archived": 32,
   "items": [
+    {
+      "id": "gpt-6-3-astra-launch-20261212",
+      "title": "OpenAI 正式发布全新旗舰模型 GPT-6.3 Astra",
+      "summary": "OpenAI 推出全新旗舰大模型 GPT-6.3 Astra，旨在应对用户最高难度的复杂工作任务，展现了其在模型性能上的持续迭代与突破。",
+      "why_it_matters": "OpenAI 迭代发布全新一代旗舰模型，标志着大模型在复杂任务处理能力上迈入新阶段。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "2026-12-12T03:00:00+08:00",
+      "collected_at": "2026-12-12T23:34:52+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "大模型"
+      ]
+    },
+    {
+      "id": "ai-agent-cracks-hdmi-encryption-20261212",
+      "title": "【热议】AI 代理通过显示器固件提取私钥成功破解 HDCP 2.x，拦截并记录 4K Netflix 视频",
+      "summary": "安全研究员 Xusheng Li 利用 AI 从 303 款三星和 LG 等显示器的公开固件中提取了 12 个私钥，成功破解 HDCP 2.x 加密保护，实现 4K 视频内容的拦截与记录。",
+      "why_it_matters": "AI 代理攻破主流显示器硬件加密与数字版权保护（DRM），引发业界对硬件固件安全与内容分发协议漏洞的强烈关注。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "likely",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video",
+      "published_at": "2026-12-12T20:35:00+08:00",
+      "collected_at": "2026-12-12T23:34:52+08:00",
+      "importance": "high",
+      "tags": [
+        "AI代理",
+        "HDCP",
+        "硬件安全",
+        "显示器"
+      ]
+    },
     {
       "id": "furia-overcome-spirit-major-semi-20261212",
       "title": "PGL Major 新加坡站：FURIA 击败 Spirit 强势晋级半决赛",

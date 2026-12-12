@@ -1,7 +1,154 @@
 {
-  "updated_at": "2026-12-12T00:21:40+08:00",
+  "updated_at": "2026-12-12T23:34:52+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-12T23-34",
+      "generated_at": "2026-12-12T23:34:52+08:00",
+      "items": [
+        {
+          "id": "gpt-6-3-astra-launch-20261212",
+          "title": "OpenAI 正式发布全新旗舰模型 GPT-6.3 Astra",
+          "summary": "OpenAI 推出全新旗舰大模型 GPT-6.3 Astra，旨在应对用户最高难度的复杂工作任务，展现了其在模型性能上的持续迭代与突破。",
+          "why_it_matters": "OpenAI 迭代发布全新一代旗舰模型，标志着大模型在复杂任务处理能力上迈入新阶段。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "published_at": "2026-12-12T03:00:00+08:00",
+          "collected_at": "2026-12-12T23:34:52+08:00",
+          "importance": "high",
+          "tags": [
+            "OpenAI",
+            "GPT-6.3",
+            "大模型"
+          ]
+        },
+        {
+          "id": "ai-agent-cracks-hdmi-encryption-20261212",
+          "title": "【热议】AI 代理通过显示器固件提取私钥成功破解 HDCP 2.x，拦截并记录 4K Netflix 视频",
+          "summary": "安全研究员 Xusheng Li 利用 AI 从 303 款三星和 LG 等显示器的公开固件中提取了 12 个私钥，成功破解 HDCP 2.x 加密保护，实现 4K 视频内容的拦截与记录。",
+          "why_it_matters": "AI 代理攻破主流显示器硬件加密与数字版权保护（DRM），引发业界对硬件固件安全与内容分发协议漏洞的强烈关注。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "likely",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video",
+          "published_at": "2026-12-12T20:35:00+08:00",
+          "collected_at": "2026-12-12T23:34:52+08:00",
+          "importance": "high",
+          "tags": [
+            "AI代理",
+            "HDCP",
+            "硬件安全",
+            "显示器"
+          ]
+        },
+        {
+          "id": "mozilla-gpt-6-cyber-firefox-bugs-20261211",
+          "title": "Mozilla 借助 GPT-6 Cyber 在约三周内成功发现 146 个 Firefox 漏洞",
+          "summary": "Mozilla 官方透露，在利用 GPT-6 Cyber 进行约三周的测试期间，共发现了 146 个 Firefox 浏览器漏洞，工程团队在修复前对所有结果进行了严格审查。",
+          "why_it_matters": "",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "published_at": "2026-12-11T08:00:00+08:00",
+          "collected_at": "2026-12-12T23:34:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "Mozilla",
+            "Firefox",
+            "网络安全",
+            "OpenAI"
+          ]
+        },
+        {
+          "id": "thermal-grizzly-wireview-ii-phanteks-20261212",
+          "title": "Thermal Grizzly 联合 Phanteks 发布 WireView II 硬件监测器，为 16-pin 接口提供无源负载均衡",
+          "summary": "Thermal Grizzly 推出与 Phanteks 独家合作的 WireView II 监测配件，可实时读取 12V-2x6 接口六条 +12V 线路的电流、电压、温度及总功耗。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355741/thermal-grizzlys-wireview-ii-phanteks-edition-adds-passive-load-balancing-for-16-pin-connectors",
+          "published_at": "2026-12-12T07:58:09+08:00",
+          "collected_at": "2026-12-12T23:34:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "Thermal Grizzly",
+            "Phanteks",
+            "硬件周边"
+          ]
+        },
+        {
+          "id": "msi-rtx-5070-doctor-doom-20261212",
+          "title": "微星推出 RTX 5070 毁灭博士限定版显卡，呼应漫威新片上映",
+          "summary": "微星打造了漫威授权的 RTX 5070 12G 毁灭博士特别版（Doctor Doom Edition OC），将于 12 月 16 日率先在中国台湾地区发售。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday",
+          "published_at": "2026-12-12T09:17:55+08:00",
+          "collected_at": "2026-12-12T23:34:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "微星",
+            "RTX 5070",
+            "联名显卡",
+            "硬件"
+          ]
+        },
+        {
+          "id": "discord-rebuilt-rust-client-nitro-20261212",
+          "title": "Discord 使用 Rust 重构的全新客户端开启 Nitro 订阅用户抢先体验",
+          "summary": "代号 Discord Phoenix 的 Rust 重构版客户端正式面向桌面端和移动端的 Nitro 订阅用户开放抢先体验，覆盖 Windows、macOS、Linux、iOS 及 Android。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile",
+          "published_at": "2026-12-12T08:43:00+08:00",
+          "collected_at": "2026-12-12T23:34:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "Discord",
+            "Rust",
+            "客户端"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-12T00-21",
       "generated_at": "2026-12-12T00:21:40+08:00",
@@ -604,30 +751,6 @@
           ]
         },
         {
-          "id": "ai-20261208-gemini-interactions-preview",
-          "title": "Google Gemini 4 Interactions API 开放公测：支持对话中途热更新系统指令与工具集",
-          "summary": "Google 为 Gemini 4 系列开放 Interactions API 新特性公测，允许开发者在多轮对话中途动态更新 system instructions 与函数工具定义，且无需清空已有对话上下文缓存。",
-          "why_it_matters": "显著降低复杂 Agent 工作流在状态切换时的上下文重建延迟与 Token 缓存失效成本。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "Google Gemini / Korea IT Times",
-          "source_tier": "official",
-          "signal_score": 78,
-          "confidence": "confirmed",
-          "url": "https://ai.google.dev/gemini-api/docs",
-          "published_at": "2026-12-07T22:00:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "high",
-          "tags": [
-            "Gemini 4",
-            "Interactions API",
-            "Agent",
-            "缓存优化"
-          ]
-        },
-        {
           "id": "hw-20261208-hub-gpu-2027-warning",
           "title": "Hardware Unboxed 警示：若显存成本继续恶化，2027 年显卡或涨至首发价 2–2.5 倍",
           "summary": "12 月 7–8 日硬件评测机构 Hardware Unboxed 发布分析警告，受 GDDR7/GDDR6 显存成本数倍暴涨拖累，RTX 5070 海外现货已近 $900、RTX 5080 冲至 $1500–1900；若趋势延续，2027 年 RTX 5080 可能上探 $2000–2500。",
@@ -673,122 +796,6 @@
             "SSD",
             "价格松动",
             "装机策略"
-          ]
-        },
-        {
-          "id": "ai-20261208-deepseek-physical-ai",
-          "title": "DeepSeek 与月之暗面加码具身智能招聘，DeepSeek 同步发布前沿模型分级风控框架",
-          "summary": "12 月初国内头部模型团队 DeepSeek 与 Moonshot AI 密集扩招物理 AI（Physical AI）与机器人控制工程岗位，布局 3D 环境多模态交互；DeepSeek 同时明确了前沿模型发布前的分级风险评估与暂缓发布机制。",
-          "why_it_matters": "",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "行业动态 / ExplainX",
-          "source_tier": "media",
-          "signal_score": 61,
-          "confidence": "confirmed",
-          "url": "https://www.deepseek.com/",
-          "published_at": "2026-12-07T20:00:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "DeepSeek",
-            "月之暗面",
-            "具身智能",
-            "风控框架"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-07T23-00",
-      "generated_at": "2026-12-07T23:00:00+08:00",
-      "items": [
-        {
-          "id": "ai-20261207-openai-gpt5-o3-shutdown",
-          "title": "OpenAI API 将于 12 月 11 日正式停服 GPT-5 全系与 o3 系列，未迁移请求将返回 404",
-          "summary": "OpenAI 确认于 2026 年 12 月 11 日彻底关停 API 中的 gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro 及 o3/o3-pro 快照，届时调用相关模型 ID 将直接报 404 model_not_found 错误；官方要求开发者尽快切换至 GPT-6 系列（如 gpt-6.2-sol）。",
-          "why_it_matters": "距离硬停服仅剩 4 天，所有硬编码旧模型 ID 的线上服务与脚本需立即完成迁移以避免中断。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-incidents",
-          "subcategory_name": "大规模报错与故障",
-          "source_name": "OpenAI API Deprecations / MLQ.ai",
-          "url": "https://platform.openai.com/docs/deprecations",
-          "published_at": "2026-12-07T09:00:00+08:00",
-          "collected_at": "2026-12-07T23:00:00+08:00",
-          "importance": "high",
-          "tags": [
-            "OpenAI",
-            "API停服",
-            "GPT-5",
-            "o3",
-            "迁移"
-          ]
-        },
-        {
-          "id": "cs-20261207-singapore-major-bracket",
-          "title": "PGL Major Singapore 2026 八强对阵与赛程公布：FURIA、Spirit、Vitality 同处死亡半区",
-          "summary": "新加坡 Major 淘汰赛对阵正式敲定，将于 12 月 10–13 日在新加坡室内体育馆开战：12 月 10 日 G2 对阵黑马 NiP、3-0 晋级的 FUT 对阵 NAVI；12 月 11 日 Vitality 对阵 1win、FURIA 迎战 Spirit。",
-          "why_it_matters": "夺冠热门 FURIA、Spirit 与 Vitality 扎堆同一半区，下半区场场硬仗；NAVI 与 G2 在另一半区迎来冲击决赛良机。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "url": "https://www.hltv.org/news",
-          "published_at": "2026-12-07T02:00:00+08:00",
-          "collected_at": "2026-12-07T23:00:00+08:00",
-          "importance": "high",
-          "tags": [
-            "PGL Major",
-            "八强对阵",
-            "FURIA",
-            "Spirit",
-            "Vitality",
-            "NAVI"
-          ]
-        },
-        {
-          "id": "cs-20261207-deadlock-builds",
-          "title": "Deadlock 连续推送 Steam 后台构建（Build 27154818 / 27191891），聚焦网络层与客户端微调",
-          "summary": "Valve 于 12 月 4 日与 12 月 7 日连续向 Deadlock 推送客户端后台更新，主要涉及 networksystem.dll、引擎及内部 UI/动画二进制文件微调，暂无公开平衡性补丁说明。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "deadlock-updates",
-          "subcategory_name": "Deadlock 更新与爆料",
-          "source_name": "SteamDB / Deadlock",
-          "url": "https://steamdb.info/app/1422450/patchnotes/",
-          "published_at": "2026-12-07T16:00:00+08:00",
-          "collected_at": "2026-12-07T23:00:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "Deadlock",
-            "SteamDB",
-            "后台更新"
-          ]
-        },
-        {
-          "id": "hw-20261207-gpu-high-end-pullback",
-          "title": "高端显卡 12 月初现高位微调：RTX 5080/5090 较 10 月末峰值小幅回落，中端仍坚挺",
-          "summary": "12 月初国内渠道 RTX 5080/5090 在经历 10 月底暴涨峰值后出现小幅波动回调，但整体仍远高于首发 MSRP；RTX 5070 非公版维持 5200–8500 元区间，部分低价尾货 SSD 亦有零星松动，大厂正品价格依然坚挺。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "什么值得买 / 渠道行情追踪",
-          "url": "https://www.smzdm.com/",
-          "published_at": "2026-12-07T11:00:00+08:00",
-          "collected_at": "2026-12-07T23:00:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "RTX 5080",
-            "RTX 5090",
-            "RTX 5070",
-            "价格微调"
           ]
         }
       ]

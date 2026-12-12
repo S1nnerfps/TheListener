@@ -1,7 +1,13 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-12 00:21 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-12 23:34 (CST)。
 
+
+
+## 2026-12-12 23:34 同步归档（+2 条）
+
+- **[模型与发布]** **OpenAI 正式发布全新旗舰模型 GPT-6.3 Astra**（2026-12-12 · 官方 · S:85）— OpenAI 迭代发布全新一代旗舰模型，标志着大模型在复杂任务处理能力上迈入新阶段。 [OpenAI News](https://openai.com/index/introducing-gpt-6-3-astra)
+- **[存储 SSD/HDD]** **【热议】AI 代理通过显示器固件提取私钥成功破解 HDCP 2.x，拦截并记录 4K Netflix 视频**（2026-12-12 · 媒体 · S:75）— AI 代理攻破主流显示器硬件加密与数字版权保护（DRM），引发业界对硬件固件安全与内容分发协议漏洞的强烈关注。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video)
 
 ## 2026-12-12 00:21 同步归档（+5 条）
 
