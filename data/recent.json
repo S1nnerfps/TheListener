@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-12T23:34:52+08:00",
+  "updated_at": "2026-12-13T22:25:12+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-13T22-25",
+      "generated_at": "2026-12-13T22:25:12+08:00",
+      "items": [
+        {
+          "id": "openai-ligo-cryo-analysis-bench-20261210",
+          "title": "OpenAI 携手 Ligo Biosciences 发布 CryoAnalysisBench，GPT-6.2 展现分子结构重建能力",
+          "summary": "OpenAI 与 Ligo Biosciences 合作推出 CryoAnalysisBench 测试集，用于评估 AI 在 100 项冷冻电镜（cryo-EM）任务中的表现。结果显示，GPT-6.2 Astra 在部分较简单的分子结构重建上已达到专家级水准。",
+          "why_it_matters": "标志着前沿大模型在结构生物学与冷冻电镜分子解析领域取得实质性突破，拓展了AI在科学研究中的应用边界。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "published_at": "2026-12-10T16:00:00+08:00",
+          "collected_at": "2026-12-13T22:25:12+08:00",
+          "importance": "high",
+          "tags": [
+            "OpenAI",
+            "生物医药",
+            "GPT-6.2",
+            "分子结构"
+          ]
+        },
+        {
+          "id": "thermal-grizzly-wirebalance-12v-2x6-20261213",
+          "title": "Thermal Grizzly 发布 WireBalance 12V-2×6 专长电源线，以降低接口电流不平衡现象",
+          "summary": "针对 16-pin 接口发热隐患，Thermal Grizzly 推出长 75cm 的 WireBalance 12V-2x6 专用线缆，旨在通过优化多路 +12V 的电流分布来解决不平衡问题，并同步推出 WireInspector 线缆测试仪。",
+          "why_it_matters": "为高功耗显卡（如 RTX 50 系列）的 16-pin 供电接口安全提供了又一官方层面的硬件缓解方案。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/thermal-grizzly-launches-wirebalance-12v-2x6-cable-to-reduce-current-imbalance-unveils-wireinspector-cable-tester",
+          "published_at": "2026-12-13T20:49:25+08:00",
+          "collected_at": "2026-12-13T22:25:12+08:00",
+          "importance": "high",
+          "tags": [
+            "Thermal Grizzly",
+            "12V-2x6",
+            "线缆安全",
+            "硬件配件"
+          ]
+        },
+        {
+          "id": "gunnir-arc-pro-b70-mxm-gpu-20261212",
+          "title": "蓝戟推出 Intel Arc Pro B70 MXM 移动端显卡模组，进军迷你主机市场",
+          "summary": "蓝戟（GUNNIR）正式展示了基于 Intel 大核心 Battlemage 架构（Arc Pro B70）的 MXM 规范图形模块，专门面向高性能 Mini-PC 及移动端嵌入式计算场景。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/intels-big-battlemage-goes-mobile-gunnir-reveals-arc-pro-b70-mxm-form-factor-for-its-mini-pcs",
+          "published_at": "2026-12-12T22:15:02+08:00",
+          "collected_at": "2026-12-13T22:25:12+08:00",
+          "importance": "medium",
+          "tags": [
+            "Intel",
+            "Battlemage",
+            "蓝戟",
+            "MXM显卡"
+          ]
+        },
+        {
+          "id": "valves-original-portal-beta-leaks-20261213",
+          "title": "【爆料】Valve 2006 年原版《传送门》早期 Beta 构建及早期《半衰期 2》地图遭泄露",
+          "summary": "近 20 年前的 Valve 原始 Source 引擎开发资料遭遇外泄，其中包括完整的 2006 年《传送门》初期 Beta 构建版本以及早期《半衰期 2》的测试地图。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "rumor",
+          "signal_score": 60,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/valves-original-portal-beta-from-2006-reportedly-leaks-alongside-early-half-life-2-maps",
+          "published_at": "2026-12-13T22:08:08+08:00",
+          "collected_at": "2026-12-13T22:25:12+08:00",
+          "importance": "medium",
+          "tags": [
+            "Valve",
+            "传送门",
+            "源码泄露",
+            "游戏历史"
+          ]
+        },
+        {
+          "id": "intel-nova-lake-s-motherboard-ddr5-8000-20261213",
+          "title": "Intel Nova Lake-S 工业级主板曝光，确认支持 DDR5-8000 与 Q970 芯片组",
+          "summary": "凌华科技（ADLINK）在其产品页上曝光了首款基于 Intel Q970 芯片组的 Nova Lake-S 平台 Mini-ITX 工业主板，参数显示其原生支持高频 DDR5-8000 内存。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/intel-nova-lake-s-motherboard-confirms-ddr5-8000-support-and-q970-chipset",
+          "published_at": "2026-12-13T18:38:58+08:00",
+          "collected_at": "2026-12-13T22:25:12+08:00",
+          "importance": "medium",
+          "tags": [
+            "Intel",
+            "Nova Lake",
+            "DDR5-8000",
+            "主板"
+          ]
+        },
+        {
+          "id": "pgl-blast-2029-2030-calendars-20261213",
+          "title": "PGL 与 BLAST 公布 2029 及 2030 赛历，双方赛事将实现时间互不冲突",
+          "summary": "PGL 与 BLAST 联合发布了 2029 年和 2030 年的顶级电竞赛事日历，两家赛事主办方已达成协议避免赛期冲突，而 ESL 则将面临与这两大机构多场赛事撞期的局面。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46242/pgl-and-blast-set-for-no-clashes-as-2029-and-2030-event-calendars-revealed",
+          "published_at": "2026-12-13T18:54:00+08:00",
+          "collected_at": "2026-12-13T22:25:12+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "PGL",
+            "BLAST",
+            "电竞赛历"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-12T23-34",
       "generated_at": "2026-12-12T23:34:52+08:00",
@@ -668,134 +818,6 @@
             "G2",
             "NAVI",
             "Bo5"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-08T19-05",
-      "generated_at": "2026-12-08T19:05:00+08:00",
-      "items": [
-        {
-          "id": "ai-20261208-openai-poincare-paper",
-          "title": "OpenAI 发布 177 页数学论文宣称推翻平滑四维庞加莱猜想，引发 AI 证明可验证性热议",
-          "summary": "OpenAI 公布一份长达 177 页的数学研究论文，宣称其前沿模型在百年拓扑难题（平滑四维庞加莱猜想）上取得反例突破；数学界围绕超长 AI 生成证明的人工审核与可验证性展开激烈讨论。",
-          "why_it_matters": "若经数学界同行评审验证，将是 AI 在纯数学前沿领域最具里程碑意义的突破，同时倒逼形式化验证工具加速普及。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI / The Guardian",
-          "source_tier": "official",
-          "signal_score": 92,
-          "confidence": "confirmed",
-          "url": "https://www.theguardian.com/technology",
-          "published_at": "2026-12-08T08:00:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "high",
-          "tags": [
-            "OpenAI",
-            "数学突破",
-            "庞加莱猜想",
-            "前沿模型"
-          ]
-        },
-        {
-          "id": "cs-20261208-krl-falcons-overhaul",
-          "title": "【爆料】KRL 曝 Falcons 拟下放 kyousuke 与 karrigan，NiKo 将转型接任队内指挥",
-          "summary": "在新加坡 Major 止步 12–14 名后，法国知名爆料人 KRL 透露 Falcons 正筹备大幅重组，计划将 18 岁步枪手 kyousuke 与老将指挥 karrigan 移出首发，由 NiKo 接任 IGL；多家 CS 媒体与社区正跟进热议 2027 阵容重建。",
-          "why_it_matters": "一线豪门 Falcons 冬季转会期大地震前兆，若落地将直接牵动 2027 赛季顶级自由人与核心步枪手流向。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "KRL (X) / BO3.gg",
-          "source_tier": "tier1_insider",
-          "signal_score": 86,
-          "confidence": "likely",
-          "url": "https://x.com/KRL_STREAM",
-          "published_at": "2026-12-08T03:00:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "high",
-          "tags": [
-            "KRL爆料",
-            "Falcons",
-            "NiKo",
-            "kyousuke",
-            "karrigan",
-            "转会"
-          ]
-        },
-        {
-          "id": "cs-20261208-krl-navi-two-changes",
-          "title": "【爆料】KRL 称 NAVI 计划在新加坡 Major 后进行两处阵容调整",
-          "summary": "KRL 在直播中透露 NAVI 计划针对 2026 年起伏不定的战绩进行两名队员的阵容更换；结合队长 Aleksib 此前暗示当前阵容迎来“最后一舞”及 Draft5 曾披露 NAVI 关注巴西步枪手 insani，休赛期变阵预期显著升温。",
-          "why_it_matters": "顶级强队 NAVI 若在 Major 后双人换血，将成为冬季转会期最具影响力的连锁事件之一。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "KRL (X) / Draft5",
-          "source_tier": "tier1_insider",
-          "signal_score": 78,
-          "confidence": "likely",
-          "url": "https://bo3.gg/news",
-          "published_at": "2026-12-08T04:30:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "high",
-          "tags": [
-            "KRL爆料",
-            "NAVI",
-            "Aleksib",
-            "转会"
-          ]
-        },
-        {
-          "id": "hw-20261208-hub-gpu-2027-warning",
-          "title": "Hardware Unboxed 警示：若显存成本继续恶化，2027 年显卡或涨至首发价 2–2.5 倍",
-          "summary": "12 月 7–8 日硬件评测机构 Hardware Unboxed 发布分析警告，受 GDDR7/GDDR6 显存成本数倍暴涨拖累，RTX 5070 海外现货已近 $900、RTX 5080 冲至 $1500–1900；若趋势延续，2027 年 RTX 5080 可能上探 $2000–2500。",
-          "why_it_matters": "显存供应链压力正从短期缺货演变为中长期结构性高价，刚需装机需重新评估显卡预算上限。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "Hardware Unboxed / 游民硬件",
-          "source_tier": "media",
-          "signal_score": 77,
-          "confidence": "confirmed",
-          "url": "https://www.youtube.com/@Hardwareunboxed",
-          "published_at": "2026-12-08T10:00:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "high",
-          "tags": [
-            "RTX 5070",
-            "RTX 5080",
-            "显存涨价",
-            "Hardware Unboxed"
-          ]
-        },
-        {
-          "id": "hw-20261208-storage-ram-softening",
-          "title": "存储与内存现阶段性松动信号：部分渠道 16GB DDR5 回落至 880 元、1TB SSD 探至 600 元档",
-          "summary": "与持续狂飙的显卡形成分化，12 月上旬国内部分零售渠道 DDR5 内存与 NVMe SSD 报价率先出现筑顶松动：单条 16GB DDR5 回落至约 880 元，主流 1TB 高性能 SSD 浮动至约 600 元档，业内建议刚需装机可先锁存储再观望显卡。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-ram",
-          "subcategory_name": "内存 DDR4/5",
-          "source_name": "什么值得买 / 渠道报价追踪",
-          "source_tier": "media",
-          "signal_score": 71,
-          "confidence": "likely",
-          "url": "https://www.smzdm.com/fenlei/neicun/",
-          "published_at": "2026-12-08T14:00:00+08:00",
-          "collected_at": "2026-12-08T19:05:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "DDR5",
-            "SSD",
-            "价格松动",
-            "装机策略"
           ]
         }
       ]

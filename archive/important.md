@@ -1,8 +1,14 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-12 23:34 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-13 22:25 (CST)。
 
 
+
+
+## 2026-12-13 22:25 同步归档（+2 条）
+
+- **[模型与发布]** **OpenAI 携手 Ligo Biosciences 发布 CryoAnalysisBench，GPT-6.2 展现分子结构重建能力**（2026-12-10 · 官方 · S:75）— 标志着前沿大模型在结构生物学与冷冻电镜分子解析领域取得实质性突破，拓展了AI在科学研究中的应用边界。 [OpenAI News](https://openai.com/index/reconstructing-molecular-structures-with-ai)
+- **[显卡与二手]** **Thermal Grizzly 发布 WireBalance 12V-2×6 专长电源线，以降低接口电流不平衡现象**（2026-12-13 · 媒体 · S:72）— 为高功耗显卡（如 RTX 50 系列）的 16-pin 供电接口安全提供了又一官方层面的硬件缓解方案。 [VideoCardz](https://videocardz.com/newz/thermal-grizzly-launches-wirebalance-12v-2x6-cable-to-reduce-current-imbalance-unveils-wireinspector-cable-tester)
 
 ## 2026-12-12 23:34 同步归档（+2 条）
 

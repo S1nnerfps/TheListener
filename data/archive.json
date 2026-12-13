@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-12T23:34:52+08:00",
-  "total_archived": 32,
+  "updated_at": "2026-12-13T22:25:12+08:00",
+  "total_archived": 34,
   "items": [
+    {
+      "id": "openai-ligo-cryo-analysis-bench-20261210",
+      "title": "OpenAI 携手 Ligo Biosciences 发布 CryoAnalysisBench，GPT-6.2 展现分子结构重建能力",
+      "summary": "OpenAI 与 Ligo Biosciences 合作推出 CryoAnalysisBench 测试集，用于评估 AI 在 100 项冷冻电镜（cryo-EM）任务中的表现。结果显示，GPT-6.2 Astra 在部分较简单的分子结构重建上已达到专家级水准。",
+      "why_it_matters": "标志着前沿大模型在结构生物学与冷冻电镜分子解析领域取得实质性突破，拓展了AI在科学研究中的应用边界。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published_at": "2026-12-10T16:00:00+08:00",
+      "collected_at": "2026-12-13T22:25:12+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "生物医药",
+        "GPT-6.2",
+        "分子结构"
+      ]
+    },
+    {
+      "id": "thermal-grizzly-wirebalance-12v-2x6-20261213",
+      "title": "Thermal Grizzly 发布 WireBalance 12V-2×6 专长电源线，以降低接口电流不平衡现象",
+      "summary": "针对 16-pin 接口发热隐患，Thermal Grizzly 推出长 75cm 的 WireBalance 12V-2x6 专用线缆，旨在通过优化多路 +12V 的电流分布来解决不平衡问题，并同步推出 WireInspector 线缆测试仪。",
+      "why_it_matters": "为高功耗显卡（如 RTX 50 系列）的 16-pin 供电接口安全提供了又一官方层面的硬件缓解方案。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/thermal-grizzly-launches-wirebalance-12v-2x6-cable-to-reduce-current-imbalance-unveils-wireinspector-cable-tester",
+      "published_at": "2026-12-13T20:49:25+08:00",
+      "collected_at": "2026-12-13T22:25:12+08:00",
+      "importance": "high",
+      "tags": [
+        "Thermal Grizzly",
+        "12V-2x6",
+        "线缆安全",
+        "硬件配件"
+      ]
+    },
     {
       "id": "gpt-6-3-astra-launch-20261212",
       "title": "OpenAI 正式发布全新旗舰模型 GPT-6.3 Astra",
