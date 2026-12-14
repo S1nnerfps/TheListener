@@ -1,7 +1,181 @@
 {
-  "updated_at": "2026-12-13T22:25:12+08:00",
+  "updated_at": "2026-12-14T23:36:24+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-14T23-36",
+      "generated_at": "2026-12-14T23:36:24+08:00",
+      "items": [
+        {
+          "id": "samsung-hbm4e-mass-production-20261214",
+          "title": "三星计划于 2027 年 3 月提前量产 HBM4E 内存，巩固 AI 算力供应链优势",
+          "summary": "在向客户送样并完成测试性生产后，三星决定将 HBM4E 高带宽内存的大规模量产时间提前至 2027 年 3 月，旨在抢占下一代 AI 芯片的高端内存市场份额。",
+          "why_it_matters": "HBM4E 量产提速将直接缓解未来大模型对极高显存带宽的迫切需求，对英伟达、AMD 下一代 AI 硬件的交付节奏具有决定性影响。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule",
+          "published_at": "2026-12-14T21:15:20+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "high",
+          "tags": [
+            "三星",
+            "HBM4E",
+            "内存",
+            "AI硬件"
+          ]
+        },
+        {
+          "id": "seagate-hdd-sold-out-2027-20261214",
+          "title": "希捷高管透露 2027 全年 HDD 产能已全部售罄，并暗示存在涨价空间",
+          "summary": "希捷 CFO 在全球技术会议上表示，由于传统与云端数据存储对机械硬盘（HDD）的需求依旧强劲，公司 2027 年的整体产能已经完全被预订一空，并释放了进一步上调价格的信号。",
+          "why_it_matters": "存储市场结构性吃紧正在从高带宽内存向传统大容量机械硬盘蔓延，数据中心与企业级存储成本面临全面上涨压力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355785/seagate-sold-out-its-2027-hdd-production-sees-room-for-higher-prices",
+          "published_at": "2026-12-14T15:54:53+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "high",
+          "tags": [
+            "希捷",
+            "HDD",
+            "机械硬盘",
+            "供应链"
+          ]
+        },
+        {
+          "id": "furia-navi-singapore-major-viewership-20261214",
+          "title": "PGL 新加坡 Major 决赛观赛热度跻身 CS 历史前三，FalleN 赛后展望未来",
+          "summary": "随着 FURIA 在决赛中 3-1 击败 NAVI 夺得 PGL 新加坡 Major 冠军，四张地图的激烈对决将赛事的巅峰观赛人数推至 CS 历史观赛榜第三位；传奇老将 FalleN 也在赛后表达了对团队凝聚力的珍视。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history",
+          "published_at": "2026-12-14T02:06:00+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "PGL Major",
+            "FURIA",
+            "NAVI"
+          ]
+        },
+        {
+          "id": "asus-rog-ces-2027-tease-20261214",
+          "title": "华硕官宣 CES 2027“Explore the ROG Lab”虚拟发布会，预告次世代显卡",
+          "summary": "华硕正式宣布将于 2027 年 1 月 5 日举办 CES 2027 ROG 专属线上发布活动，并在预热中确认将在展会上推出“下一代图形卡”产品。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/asus-confirms-next-generation-graphics-cards-for-ces-2027-rog-event",
+          "published_at": "2026-12-14T20:33:14+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "medium",
+          "tags": [
+            "华硕",
+            "ROG",
+            "CES 2027",
+            "显卡"
+          ]
+        },
+        {
+          "id": "sapphire-japan-radeon-price-warning-20261214",
+          "title": "蓝宝石日本分公司发布警示：建议玩家购买 Radeon 显卡切勿持币观望",
+          "summary": "蓝宝石日本官方账号在社交平台发文暗示，受全球供应链及成本波动影响，Radeon 系列显卡价格短期内不仅不会下降，反而面临进一步上涨的风险，建议有需求的消费者尽早入手。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355791/sapphire-japan-hints-radeon-prices-may-keep-rising-advises-not-to-wait",
+          "published_at": "2026-12-14T22:42:16+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "medium",
+          "tags": [
+            "蓝宝石",
+            "AMD",
+            "Radeon",
+            "显卡行情"
+          ]
+        },
+        {
+          "id": "intel-arrow-lake-sales-jump-20261214",
+          "title": "亚马逊数据显示：英特尔 Arrow Lake 系列处理器 11 月销量暴增近 6 倍",
+          "summary": "根据美国亚马逊平台的统计数据，英特尔当前一代 Arrow Lake 及其 Refresh 桌面处理器在 11 月份迎来显著增长，月销量从 10 月的 950 单元跃升至 6450 单元。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355786/intel-arrow-lake-sales-jump-578-9-in-november-shows-amazon-data",
+          "published_at": "2026-12-14T18:12:21+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "medium",
+          "tags": [
+            "英特尔",
+            "Arrow Lake",
+            "CPU",
+            "销量"
+          ]
+        },
+        {
+          "id": "palit-nvidia-rtx-spark-mini-pc-20261214",
+          "title": "同德（Palit）发布首款搭载 NVIDIA RTX Spark 核心的迷你主机",
+          "summary": "同德推出其首款迷你主机产品，搭载 NVIDIA RTX Spark N1X 超级芯片，集成大容量统一内存，旨在为主流开发者、创作者及 AI 爱好者提供紧凑的高性能计算方案。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/355794/palit-announces-its-first-mini-pc-powered-by-nvidia-rtx-spark",
+          "published_at": "2026-12-14T22:52:36+08:00",
+          "collected_at": "2026-12-14T23:36:24+08:00",
+          "importance": "medium",
+          "tags": [
+            "同德",
+            "NVIDIA",
+            "迷你主机",
+            "RTX Spark"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-13T22-25",
       "generated_at": "2026-12-13T22:25:12+08:00",
@@ -691,133 +865,6 @@
             "MiniMax",
             "MFlashKV",
             "AI推理"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-09T21-10",
-      "generated_at": "2026-12-09T21:10:00+08:00",
-      "items": [
-        {
-          "id": "ai-20261209-deepseek-opensource-shift",
-          "title": "DeepSeek 释放开源策略转向信号：前沿高风险模型或暂停公开发布权重，改走受控 API",
-          "summary": "DeepSeek 公布最新分级安全风险框架（覆盖网络攻击、生化威胁与失控风险），明确表态达到或超越全球前沿水平的下一代模型需经过严格内部安全评估，必要时将暂缓开源下载并转向受控 API 服务。",
-          "why_it_matters": "开源权重阵营最大标杆释放收紧信号，可能重塑 2027 年开源与闭源大模型的竞争格局与本地部署生态。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "DeepSeek / Dealroom",
-          "source_tier": "official",
-          "signal_score": 88,
-          "confidence": "confirmed",
-          "url": "https://www.deepseek.com/news",
-          "published_at": "2026-12-09T10:00:00+08:00",
-          "collected_at": "2026-12-09T21:10:00+08:00",
-          "importance": "high",
-          "tags": [
-            "DeepSeek",
-            "开源策略",
-            "安全框架",
-            "API"
-          ]
-        },
-        {
-          "id": "ai-20261209-anthropic-pacing-pqc",
-          "title": "Anthropic CEO 宣布放缓前沿模型预训练节奏以强化安全对齐，美 NSA 联合四大厂预警加密风险",
-          "summary": "在 NSA 与 OpenAI、Anthropic、Google、Amazon 联合发布 RSA/椭圆曲线加密威胁预警后，Anthropic CEO Dario Amodei 公开表示将刻意将前沿模型预训练周期推迟数周，优先完成安全对齐与攻防评估。",
-          "why_it_matters": "头部实验室首次明确以延迟发布周期换取安全缓冲，短期内旗舰模型迭代窗口或出现阶段性拉长。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "Anthropic / The Guardian / Fortune",
-          "source_tier": "official",
-          "signal_score": 80,
-          "confidence": "confirmed",
-          "url": "https://www.anthropic.com/research",
-          "published_at": "2026-12-09T07:30:00+08:00",
-          "collected_at": "2026-12-09T21:10:00+08:00",
-          "importance": "high",
-          "tags": [
-            "Anthropic",
-            "安全对齐",
-            "NSA",
-            "PQC"
-          ]
-        },
-        {
-          "id": "hw-20261209-gpu-divergence-rx9070",
-          "title": "12 月 9 日显卡行情分化加剧：RTX 5080 高配单日回调 1–2 千元，RX 9070 探至 4300–5500 元档",
-          "summary": "最新渠道报价显示 RTX 5080 高配非公在冲高后出现单日 1000–2000 元松动（现货回落至 13,800–16,000 元），RTX 5070 主流仍坚挺在 6,999–7,899 元；同期 AMD RX 9070 探至 4,300–5,500 元、RX 9070 XT 活动价下探 5,100–5,600 元，性价比优势进一步拉大。",
-          "why_it_matters": "A 卡 RX 9070/9070 XT 终端价率先松动至 4–5 千元档，成为当前游戏装机最具性价比的显卡拐点选择。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "什么值得买 / ZOL / 36氪",
-          "source_tier": "media",
-          "signal_score": 79,
-          "confidence": "confirmed",
-          "url": "https://diy.zol.com.cn/",
-          "published_at": "2026-12-09T11:30:00+08:00",
-          "collected_at": "2026-12-09T21:10:00+08:00",
-          "importance": "high",
-          "tags": [
-            "RTX 5080",
-            "RTX 5070",
-            "RX 9070",
-            "RX 9070 XT"
-          ]
-        },
-        {
-          "id": "hw-20261209-ddr5-nand-spot-dip",
-          "title": "上游 DDR5 颗粒现货周跌 5%–6.6%，NAND 闪存连周阴跌，SSD 率先转入买方市场",
-          "summary": "最新半导体现货追踪显示，DDR5 颗粒现货已连续微跌 5%–6.6%（主流 32GB DDR5-6000 套条回落至 2,000–3,000 元档）；NAND 闪存“涨不动”特征更明显，主流 1TB PCIe 4.0 SSD 稳在 700–900 元、2TB 在 1,400–1,600 元，渠道开始去库存让利。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-ram",
-          "subcategory_name": "内存 DDR4/5",
-          "source_name": "闪存市场 / TrendForce",
-          "source_tier": "media",
-          "signal_score": 70,
-          "confidence": "confirmed",
-          "url": "https://www.chinaflashmarket.com/",
-          "published_at": "2026-12-09T14:00:00+08:00",
-          "collected_at": "2026-12-09T21:10:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "DDR5",
-            "NAND",
-            "SSD降价",
-            "闪存市场"
-          ]
-        },
-        {
-          "id": "cs-20261209-singapore-major-eve",
-          "title": "PGL Major Singapore 2026 淘汰赛明日开战：八强完成休整，Bo5 总决赛 12 月 13 日打响",
-          "summary": "经过 12 月 8–9 日两日休整备战，新加坡 Major 淘汰赛将于明日（12 月 10 日）在新加坡室内体育馆正式开打，首日对阵为 G2 vs NiP 与 FUT vs NAVI，本届总决赛将采用 Bo5 赛制决出年度冠军。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/events",
-          "published_at": "2026-12-09T16:00:00+08:00",
-          "collected_at": "2026-12-09T21:10:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "PGL Major",
-            "淘汰赛",
-            "G2",
-            "NAVI",
-            "Bo5"
           ]
         }
       ]

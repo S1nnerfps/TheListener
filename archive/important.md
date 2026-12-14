@@ -1,9 +1,15 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-13 22:25 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-14 23:36 (CST)。
 
 
 
+
+
+## 2026-12-14 23:36 同步归档（+2 条）
+
+- **[显卡与二手]** **三星计划于 2027 年 3 月提前量产 HBM4E 内存，巩固 AI 算力供应链优势**（2026-12-14 · 媒体 · S:75）— HBM4E 量产提速将直接缓解未来大模型对极高显存带宽的迫切需求，对英伟达、AMD 下一代 AI 硬件的交付节奏具有决定性影响。 [TechPowerUp](https://www.techpowerup.com/355790/samsung-to-start-hbm4e-mass-production-in-march-2027-months-ahead-of-schedule)
+- **[显卡与二手]** **希捷高管透露 2027 全年 HDD 产能已全部售罄，并暗示存在涨价空间**（2026-12-14 · 媒体 · S:72）— 存储市场结构性吃紧正在从高带宽内存向传统大容量机械硬盘蔓延，数据中心与企业级存储成本面临全面上涨压力。 [TechPowerUp](https://www.techpowerup.com/355785/seagate-sold-out-its-2027-hdd-production-sees-room-for-higher-prices)
 
 ## 2026-12-13 22:25 同步归档（+2 条）
 
