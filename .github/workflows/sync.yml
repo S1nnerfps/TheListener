@@ -1,9 +1,7 @@
 name: The Listener Cloud Sync
 
 on:
-  schedule:
-    # 09:17 / 12:17 / 15:17 / 18:17 / 21:17 Asia/Shanghai (UTC+8, off-peak minute to avoid top-of-hour congestion)
-    - cron: "17 1,4,7,10,13 * * *"
+  # Triggered on exact schedule (09:00 / 12:00 / 15:00 / 18:00 / 21:00 CST) via external cron-job.org
   workflow_dispatch:
 
 permissions:
