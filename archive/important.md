@@ -1,10 +1,15 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-14 23:36 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-22 11:25 (CST)。
 
+## 2026-12-22 11:25 同步归档（+6 条）
 
-
-
+- **[CS 职业赛场]** **【爆料】HLTV：NAVI 正与 FaZe 深入谈判引进 Twistzz 担任指挥，同时关注巴西新星 insani**（2026-12-18 · 媒体 · 高可信 · S:88）— NAVI 若同时拿下 Twistzz 与 insani，将成为 2027 赛季最具震撼力的一线豪门重建。[HLTV](https://www.hltv.org/news?q=twistzz-navi)
+- **[模型与发布]** **OpenAI 扩大桌面实时视频操控功能 Skydive 推送，并推进 GPT-6.3 Astra 24 小时持久模式**（2026-12-20 · 官方 · S:86）— 桌面端 Computer Use 从截图轮询迈入实时视频流交互。[OpenAI](https://openai.com/news/#skydive-gpt63)
+- **[CS 职业赛场]** **【爆料】OverDrive 曝 Falcons 拟签下 FaZe 步枪手 frozen，Spirit 拟召回 syph0 替换 zont1x**（2026-12-20 · 知名爆料 · 高可信 · S:84）— FaZe、Falcons 与 Spirit 三大一线队均面临核心阵容变动。[OverDrive (X)](https://x.com/ABOverDrive)
+- **[模型与发布]** **Google 推出高并发轻量模型 Gemini Helium（\$1.50/\$7.50 百万 Token），并全球扩展 Agent 标签页**（2026-12-20 · 官方 · S:82）— 为多 Agent 并行编排提供高性价比 1M 上下文执行底座。[Google AI](https://blog.google/technology/ai/#gemini-helium)
+- **[模型与发布]** **美国四州联合起诉 OpenAI、Anthropic 与 Google，直指自主 Agent 缺乏网络安全护栏**（2026-12-19 · 媒体 · S:80）— 首个针对自主 Agent 网络安全风险的多州联合诉讼。[CyberScoop](https://cyberscoop.com/)
+- **[显卡与二手]** **传 NVIDIA 削减 Q4 至明年初 20%–30% 显卡供应：RTX 5080 稳居 1.35–1.6 万，RX 9070 XT 促销下探 5299 元档**（2026-12-21 · 媒体 · S:76）— N 卡高溢价短期难解，刚需游戏装机优先关注促销档 RX 9070 XT。[什么值得买](https://www.smzdm.com/fenlei/xianka/)
 
 ## 2026-12-14 23:36 同步归档（+2 条）
 

@@ -1,7 +1,15 @@
 name: The Listener Cloud Sync
 
 on:
-  # Triggered on exact schedule (09:00 / 12:00 / 15:00 / 18:00 / 21:00 CST) via external cron-job.org
+  schedule:
+    # 5 independent off-peak crons (UTC -> Asia/Shanghai ~08:47 / 11:47 / 14:47 / 17:47 / 20:47)
+    # Slightly ahead of the hour to offset GitHub Actions queue latency
+    - cron: "47 0 * * *"
+    - cron: "47 3 * * *"
+    - cron: "47 6 * * *"
+    - cron: "47 9 * * *"
+    - cron: "47 12 * * *"
+  # Also supports exact external trigger (e.g. cron-job.org) or manual Run workflow
   workflow_dispatch:
 
 permissions:
