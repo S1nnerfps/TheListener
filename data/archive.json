@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-22T22:39:00+08:00",
-  "total_archived": 50,
+  "updated_at": "2026-12-23T01:14:51+08:00",
+  "total_archived": 52,
   "items": [
+    {
+      "id": "match-act-asml-china-risk-20261223",
+      "title": "美国国会通过 MATCH Act，ASML 在华销售与技术服务面临合规与生存风险",
+      "summary": "美国国会全票通过《多边技术硬件出口管制对齐法案》（MATCH Act），待总统签字后正式生效。该法案进一步收紧多边硬件出口管制，直接将 ASML 在中国的销售与售后服务置于极高合规风险之中。",
+      "why_it_matters": "该法案将对全球半导体设备供应链及 ASML 在华核心业务产生深远影响，极大地改变半导体地缘政治格局。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk",
+      "published_at": "2026-12-23T00:45:06+08:00",
+      "collected_at": "2026-12-23T01:14:51+08:00",
+      "importance": "high",
+      "tags": [
+        "ASML",
+        "半导体",
+        "供应链",
+        "美国政策"
+      ]
+    },
+    {
+      "id": "gpuscope-exploit-gpu-spying-20261223",
+      "title": "新型“GPUScope”攻击曝光：利用 GPU 延迟模式跨浏览器标签页窃取网页与视频隐私",
+      "summary": "安全研究人员披露一种名为 GPUScope 的新型漏洞，攻击者可利用 JavaScript 观察 GPU 任务完成延迟，结合机器学习以高达 90% 的准确率推断出受害者在 Chrome 或 Firefox 其他标签页中浏览的具体网站甚至精准 YouTube 视频。",
+      "why_it_matters": "该漏洞揭示了现代浏览器与 GPU 硬件共享架构中潜在的严重侧信道安全隐患。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
+      "published_at": "2026-12-23T00:46:09+08:00",
+      "collected_at": "2026-12-23T01:14:51+08:00",
+      "importance": "high",
+      "tags": [
+        "网络安全",
+        "GPU漏洞",
+        "侧信道攻击",
+        "浏览器隐私"
+      ]
+    },
     {
       "id": "intel-crescent-island-gpus-order-20261222",
       "title": "传中国头部云厂商向英特尔订购价值 200 亿美元的“Crescent Island”GPU",

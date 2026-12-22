@@ -1,8 +1,14 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-22 22:39 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 01:14 (CST)。
 
 
+
+
+## 2026-12-23 01:14 同步归档（+2 条）
+
+- **[显卡与二手]** **美国国会通过 MATCH Act，ASML 在华销售与技术服务面临合规与生存风险**（2026-12-23 · 媒体 · S:85）— 该法案将对全球半导体设备供应链及 ASML 在华核心业务产生深远影响，极大地改变半导体地缘政治格局。 [TechPowerUp](https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk)
+- **[存储 SSD/HDD]** **新型“GPUScope”攻击曝光：利用 GPU 延迟模式跨浏览器标签页窃取网页与视频隐私**（2026-12-23 · 媒体 · S:75）— 该漏洞揭示了现代浏览器与 GPU 硬件共享架构中潜在的严重侧信道安全隐患。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning)
 
 ## 2026-12-22 22:39 同步归档（+4 条）
 
