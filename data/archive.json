@@ -1,7 +1,99 @@
 {
-  "updated_at": "2026-12-22T18:49:39+08:00",
-  "total_archived": 46,
+  "updated_at": "2026-12-22T22:39:00+08:00",
+  "total_archived": 50,
   "items": [
+    {
+      "id": "intel-crescent-island-gpus-order-20261222",
+      "title": "传中国头部云厂商向英特尔订购价值 200 亿美元的“Crescent Island”GPU",
+      "summary": "据报道，字节跳动、阿里巴巴和腾讯等中国大厂已向英特尔下达总计 200 万张、总价值高达 200 亿美元的最新“Crescent Island”GPU 订单。",
+      "why_it_matters": "标志着英特尔在高端 AI 加速芯片市场上获得超大规模巨额订单，对算力格局产生深远影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "likely",
+      "url": "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion",
+      "published_at": "2026-12-22T16:40:57+08:00",
+      "collected_at": "2026-12-22T22:39:00+08:00",
+      "importance": "high",
+      "tags": [
+        "Intel",
+        "GPU",
+        "AI算力"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-20261221",
+      "title": "OpenAI 发布全新网络安全模型 GPT-6.2 Cyber 与 Daybreak 预览平台",
+      "summary": "OpenAI 推出专注于漏洞研究和二进制逆向工程的最新网络安全大模型 GPT-6.2 Cyber，并率先通过 Daybreak Red 平台向早期用户开放。",
+      "why_it_matters": "展示了 AI 在专业二进制漏洞挖掘与网络安全攻防自动化领域的重大突破。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 82,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published_at": "2026-12-21T08:00:00+08:00",
+      "collected_at": "2026-12-22T22:39:00+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "网络安全",
+        "GPT-6"
+      ]
+    },
+    {
+      "id": "amd-epyc-9006-sp8-production-20261222",
+      "title": "AMD EPYC 9006“SP8”服务器处理器进入量产，将于 2027 上半年出货",
+      "summary": "AMD 宣布其领先的 128 核旗舰 SKU 服务器 CPU 已正式准备就绪并投入量产，相关生态平台预计于 2027 年上半年开始出货。",
+      "why_it_matters": "进一步巩固了 AMD 在数据中心和服务器处理器市场的强劲竞争力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027",
+      "published_at": "2026-12-22T19:04:33+08:00",
+      "collected_at": "2026-12-22T22:39:00+08:00",
+      "importance": "high",
+      "tags": [
+        "AMD",
+        "EPYC",
+        "服务器"
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-physics-20261221",
+      "title": "OpenAI 预印本显示 GPT-Ada 助力物理学家攻克数十年难题",
+      "summary": "两篇最新物理学预印本显示，GPT-Ada 成功协助研究人员对加速宇宙进行建模，并向实时模拟标准模型迈出了关键一步。",
+      "why_it_matters": "高信号分核心动态，建议重点关注后续进展。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 70,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T14:00:00+08:00",
+      "collected_at": "2026-12-22T22:39:00+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "科研应用",
+        "物理学"
+      ]
+    },
     {
       "id": "openai-gpt-live-1-2-20261218",
       "title": "OpenAI 发布支持全双工视频的 GPT-Live-1.2",

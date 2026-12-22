@@ -1,7 +1,151 @@
 {
-  "updated_at": "2026-12-22T18:49:39+08:00",
+  "updated_at": "2026-12-22T22:39:00+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-22T22-39",
+      "generated_at": "2026-12-22T22:39:00+08:00",
+      "items": [
+        {
+          "id": "intel-crescent-island-gpus-order-20261222",
+          "title": "传中国头部云厂商向英特尔订购价值 200 亿美元的“Crescent Island”GPU",
+          "summary": "据报道，字节跳动、阿里巴巴和腾讯等中国大厂已向英特尔下达总计 200 万张、总价值高达 200 亿美元的最新“Crescent Island”GPU 订单。",
+          "why_it_matters": "标志着英特尔在高端 AI 加速芯片市场上获得超大规模巨额订单，对算力格局产生深远影响。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion",
+          "published_at": "2026-12-22T16:40:57+08:00",
+          "collected_at": "2026-12-22T22:39:00+08:00",
+          "importance": "high",
+          "tags": [
+            "Intel",
+            "GPU",
+            "AI算力"
+          ]
+        },
+        {
+          "id": "openai-gpt-6-2-cyber-20261221",
+          "title": "OpenAI 发布全新网络安全模型 GPT-6.2 Cyber 与 Daybreak 预览平台",
+          "summary": "OpenAI 推出专注于漏洞研究和二进制逆向工程的最新网络安全大模型 GPT-6.2 Cyber，并率先通过 Daybreak Red 平台向早期用户开放。",
+          "why_it_matters": "展示了 AI 在专业二进制漏洞挖掘与网络安全攻防自动化领域的重大突破。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 82,
+          "confidence": "confirmed",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "published_at": "2026-12-21T08:00:00+08:00",
+          "collected_at": "2026-12-22T22:39:00+08:00",
+          "importance": "high",
+          "tags": [
+            "OpenAI",
+            "网络安全",
+            "GPT-6"
+          ]
+        },
+        {
+          "id": "amd-epyc-9006-sp8-production-20261222",
+          "title": "AMD EPYC 9006“SP8”服务器处理器进入量产，将于 2027 上半年出货",
+          "summary": "AMD 宣布其领先的 128 核旗舰 SKU 服务器 CPU 已正式准备就绪并投入量产，相关生态平台预计于 2027 年上半年开始出货。",
+          "why_it_matters": "进一步巩固了 AMD 在数据中心和服务器处理器市场的强劲竞争力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027",
+          "published_at": "2026-12-22T19:04:33+08:00",
+          "collected_at": "2026-12-22T22:39:00+08:00",
+          "importance": "high",
+          "tags": [
+            "AMD",
+            "EPYC",
+            "服务器"
+          ]
+        },
+        {
+          "id": "openai-gpt-ada-physics-20261221",
+          "title": "OpenAI 预印本显示 GPT-Ada 助力物理学家攻克数十年难题",
+          "summary": "两篇最新物理学预印本显示，GPT-Ada 成功协助研究人员对加速宇宙进行建模，并向实时模拟标准模型迈出了关键一步。",
+          "why_it_matters": "高信号分核心动态，建议重点关注后续进展。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 70,
+          "confidence": "confirmed",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "published_at": "2026-12-21T14:00:00+08:00",
+          "collected_at": "2026-12-22T22:39:00+08:00",
+          "importance": "high",
+          "tags": [
+            "OpenAI",
+            "科研应用",
+            "物理学"
+          ]
+        },
+        {
+          "id": "samsung-exynos-2700-soc-20261222",
+          "title": "三星正式发布 Exynos 2700 移动芯片，首发 Xclipse 970 图形架构",
+          "summary": "三星推出了新一代移动 SoC Exynos 2700，带来高达 33% 的性能提升，但官方新闻稿中未提及外界传闻的 AMD RDNA5 合作细节。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/samsung-announces-exynos-2700-mobile-soc-makes-no-mention-of-amd-rdna5-graphics",
+          "published_at": "2026-12-22T18:47:05+08:00",
+          "collected_at": "2026-12-22T22:39:00+08:00",
+          "importance": "medium",
+          "tags": [
+            "三星",
+            "Exynos",
+            "移动芯片"
+          ]
+        },
+        {
+          "id": "staehr-departs-astralis-20261222",
+          "title": "【爆料】Staehr 将离开 Astralis，其最后一战锁定 PGL 布加勒斯特",
+          "summary": "据 HLTV 报道，丹麦选手 Staehr 即将告别 Astralis 战队，并将在即将到来的 PGL 布加勒斯特赛事中完成其在队伍的最后一次亮相。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "likely",
+          "url": "https://www.hltv.org/news/46298/staehr-departs-astralis",
+          "published_at": "2026-12-22T22:21:00+08:00",
+          "collected_at": "2026-12-22T22:39:00+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "Astralis",
+            "转会"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-22T18-49",
       "generated_at": "2026-12-22T18:49:39+08:00",

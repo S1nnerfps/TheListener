@@ -1,7 +1,15 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-22 18:49 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-22 22:39 (CST)。
 
+
+
+## 2026-12-22 22:39 同步归档（+4 条）
+
+- **[显卡与二手]** **传中国头部云厂商向英特尔订购价值 200 亿美元的“Crescent Island”GPU**（2026-12-22 · 媒体 · S:85）— 标志着英特尔在高端 AI 加速芯片市场上获得超大规模巨额订单，对算力格局产生深远影响。 [TechPowerUp](https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion)
+- **[模型与发布]** **OpenAI 发布全新网络安全模型 GPT-6.2 Cyber 与 Daybreak 预览平台**（2026-12-21 · 官方 · S:82）— 展示了 AI 在专业二进制漏洞挖掘与网络安全攻防自动化领域的重大突破。 [OpenAI News](https://openai.com/index/introducing-gpt-6-2-cyber)
+- **[显卡与二手]** **AMD EPYC 9006“SP8”服务器处理器进入量产，将于 2027 上半年出货**（2026-12-22 · 媒体 · S:75）— 进一步巩固了 AMD 在数据中心和服务器处理器市场的强劲竞争力。 [TechPowerUp](https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027)
+- **[模型与发布]** **OpenAI 预印本显示 GPT-Ada 助力物理学家攻克数十年难题**（2026-12-21 · 官方 · S:70）— 高信号分核心动态，建议重点关注后续进展。 [OpenAI News](https://openai.com/index/gpt-ada-physics)
 
 ## 2026-12-22 18:49 同步归档（+4 条）
 
