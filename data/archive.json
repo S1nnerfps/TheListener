@@ -1,7 +1,100 @@
 {
-  "updated_at": "2026-12-22T11:25:00+08:00",
-  "total_archived": 42,
+  "updated_at": "2026-12-22T18:49:39+08:00",
+  "total_archived": 46,
   "items": [
+    {
+      "id": "openai-gpt-live-1-2-20261218",
+      "title": "OpenAI 发布支持全双工视频的 GPT-Live-1.2",
+      "summary": "GPT-Live-1.2 正式登陆 ChatGPT 及 OpenAI API，带来完整实时的全双工视频交互能力，可在倾听和实时回应的同时“看到”用户分享的画面。",
+      "why_it_matters": "大幅提升了多模态大模型的实时互动与环境感知上限，逼近真正意义上的自然交互。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 82,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T16:00:00+08:00",
+      "collected_at": "2026-12-22T18:49:39+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "GPT-Live",
+        "全双工视频"
+      ]
+    },
+    {
+      "id": "openai-voyager-release-20261221",
+      "title": "OpenAI 推出全新 Voyager 项目，赋能企业与研究者攻克 AI 长期难题",
+      "summary": "OpenAI 发布全新项目 Voyager，旨在为企业与研究人员提供突破性的 AI 能力访问权限，以解决行业长久以来的技术顽疾并实现前所未有的成果。",
+      "why_it_matters": "标志着 OpenAI 在面向企业级复杂问题解决与深层技术落地方面迈出了重要一步。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T22:00:00+08:00",
+      "collected_at": "2026-12-22T18:49:39+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "Voyager",
+        "AI能力"
+      ]
+    },
+    {
+      "id": "asus-rog-oled-ces-2027-20261222",
+      "title": "华硕官宣 CES 2027 五款 ROG OLED 游戏显示器阵容：最高达 750Hz 与 1800 尼特",
+      "summary": "华硕 ROG 正式确认了将在 CES 2027 上展出的五款全新 OLED 游戏显示器，主打三模 RGB QD-OLED、最高 750Hz 超高刷新率及 1800 尼特峰值亮度。",
+      "why_it_matters": "引领了下一代高端电竞显示器的性能天花板和技术风向标。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
+      "published_at": "2026-12-22T16:11:40+08:00",
+      "collected_at": "2026-12-22T18:49:39+08:00",
+      "importance": "high",
+      "tags": [
+        "华硕",
+        "ROG",
+        "OLED显示器",
+        "CES2027"
+      ]
+    },
+    {
+      "id": "linux-7-4-release-amd-hdmi-20261221",
+      "title": "Linux 7.4 正式发布：默认启用 AMD Radeon HDMI 2.1 支持",
+      "summary": "Linux 7.4 作为 2026 年最后一次重大内核更新正式推出。新版本默认开启了 AMD Radeon 的 HDMI 2.1 FRL 支持，用户无需再手动启用。",
+      "why_it_matters": "彻底解决了长期以来 Linux 桌面端 AMD 显卡用户使用 HDMI 2.1 高刷显示器的痛点。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 70,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default",
+      "published_at": "2026-12-21T22:01:05+08:00",
+      "collected_at": "2026-12-22T18:49:39+08:00",
+      "importance": "high",
+      "tags": [
+        "Linux",
+        "AMD",
+        "HDMI 2.1"
+      ]
+    },
     {
       "id": "cs-20261218-twistzz-navi-igl",
       "title": "【爆料】HLTV：NAVI 正与 FaZe 深入谈判引进 Twistzz 担任指挥，同时关注巴西新星 insani",

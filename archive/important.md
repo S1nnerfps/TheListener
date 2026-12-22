@@ -1,6 +1,14 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-22 11:25 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-22 18:49 (CST)。
+
+
+## 2026-12-22 18:49 同步归档（+4 条）
+
+- **[模型与发布]** **OpenAI 发布支持全双工视频的 GPT-Live-1.2**（2026-12-18 · 官方 · S:82）— 大幅提升了多模态大模型的实时互动与环境感知上限，逼近真正意义上的自然交互。 [OpenAI News](https://openai.com/index/introducing-gpt-live-1-2)
+- **[模型与发布]** **OpenAI 推出全新 Voyager 项目，赋能企业与研究者攻克 AI 长期难题**（2026-12-21 · 官方 · S:75）— 标志着 OpenAI 在面向企业级复杂问题解决与深层技术落地方面迈出了重要一步。 [OpenAI News](https://openai.com/index/voyager)
+- **[显卡与二手]** **华硕官宣 CES 2027 五款 ROG OLED 游戏显示器阵容：最高达 750Hz 与 1800 尼特**（2026-12-22 · 媒体 · S:72）— 引领了下一代高端电竞显示器的性能天花板和技术风向标。 [VideoCardz](https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits)
+- **[显卡与二手]** **Linux 7.4 正式发布：默认启用 AMD Radeon HDMI 2.1 支持**（2026-12-21 · 媒体 · S:70）— 彻底解决了长期以来 Linux 桌面端 AMD 显卡用户使用 HDMI 2.1 高刷显示器的痛点。 [VideoCardz](https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default)
 
 ## 2026-12-22 11:25 同步归档（+6 条）
 
