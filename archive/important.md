@@ -1,9 +1,15 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 01:14 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 03:38 (CST)。
 
 
 
+
+
+## 2026-12-23 03:38 同步归档（+2 条）
+
+- **[模型与发布]** **OpenAI 推出面向金融服务的全新 ChatGPT 升级，搭载 GPT-6.3 Astra 引擎**（2026-12-23 · 官方 · S:75）— 标志着 OpenAI 垂直大模型在金融核心业务场景的深度落地与商用迭代。 [OpenAI News](https://openai.com/index/chatgpt-financial-services-updates)
+- **[存储 SSD/HDD]** **群联为主流 E28 及 E37T PCIe 5.0 SSD 控制器引入 NSA 级后量子密码学**（2026-12-22 · 媒体 · S:72）— 消费级存储控制器迈入后量子安全时代的重要技术节点。 [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start)
 
 ## 2026-12-23 01:14 同步归档（+2 条）
 

@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-23T01:14:51+08:00",
-  "total_archived": 52,
+  "updated_at": "2026-12-23T03:38:52+08:00",
+  "total_archived": 54,
   "items": [
+    {
+      "id": "openai-financial-services-updates-20261223",
+      "title": "OpenAI 推出面向金融服务的全新 ChatGPT 升级，搭载 GPT-6.3 Astra 引擎",
+      "summary": "OpenAI 推出了专为金融服务优化的全新 ChatGPT，深度集成 GPT-6.3 Astra 模型，大幅增强了金融推理与搜索能力，并引入公司筛查与扩展金融数据工具。",
+      "why_it_matters": "标志着 OpenAI 垂直大模型在金融核心业务场景的深度落地与商用迭代。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-23T03:00:00+08:00",
+      "collected_at": "2026-12-23T03:38:52+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "金融科技",
+        "GPT-6.3"
+      ]
+    },
+    {
+      "id": "phison-post-quantum-ssd-controllers-20261222",
+      "title": "群联为主流 E28 及 E37T PCIe 5.0 SSD 控制器引入 NSA 级后量子密码学",
+      "summary": "群联宣布在其量产的主流 E28 和 E37T PCIe 5.0 固态硬盘控制器中，率先集成国家安全局（NSA）级别的后量子密码学技术，防范未来量子计算攻击。",
+      "why_it_matters": "消费级存储控制器迈入后量子安全时代的重要技术节点。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+      "published_at": "2026-12-22T22:40:00+08:00",
+      "collected_at": "2026-12-23T03:38:52+08:00",
+      "importance": "high",
+      "tags": [
+        "群联",
+        "SSD",
+        "后量子加密",
+        "PCIe 5.0"
+      ]
+    },
     {
       "id": "match-act-asml-china-risk-20261223",
       "title": "美国国会通过 MATCH Act，ASML 在华销售与技术服务面临合规与生存风险",
