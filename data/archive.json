@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-24T00:52:55+08:00",
-  "total_archived": 64,
+  "updated_at": "2026-12-24T03:19:23+08:00",
+  "total_archived": 65,
   "items": [
+    {
+      "id": "nvidia-app-overlay-ssd-bug-20261224",
+      "title": "Nvidia App 截图重灾区：Overlay 缓存 Bug 导致单次截图引发数万次写入、七周吞噬 7TB SSD 寿命",
+      "summary": "用户反馈 Nvidia App 的游戏内悬浮窗（Overlay）存在严重 Bug，在截取单张图片后会不断对一个 5.3MB 的文件进行约 3 万次重复索引，导致部分用户的 Windows 在短短七周内记录了近 7TB 的垃圾写入量。",
+      "why_it_matters": "该 Bug 对用户的高性能固态硬盘（SSD）寿命构成严重威胁，建议玩家密切关注英伟达后续驱动与 App 更新修复。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "published_at": "2026-12-24T01:00:00+08:00",
+      "collected_at": "2026-12-24T03:19:23+08:00",
+      "importance": "high",
+      "tags": [
+        "Nvidia",
+        "SSD",
+        "Bug",
+        "硬件"
+      ]
+    },
     {
       "id": "chinese-firms-nvidia-chips-filings-20261224",
       "title": "财报公开文件披露：2023 至 2026 年间中国企业签署超 5.12 亿美元受限英伟达芯片大单",

@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 00:52 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 03:19 (CST)。
 
 
 
@@ -9,6 +9,11 @@
 
 
 
+
+
+## 2026-12-24 03:19 同步归档（+1 条）
+
+- **[存储 SSD/HDD]** **Nvidia App 截图重灾区：Overlay 缓存 Bug 导致单次截图引发数万次写入、七周吞噬 7TB SSD 寿命**（2026-12-24 · 媒体 · S:75）— 该 Bug 对用户的高性能固态硬盘（SSD）寿命构成严重威胁，建议玩家密切关注英伟达后续驱动与 App 更新修复。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks)
 
 ## 2026-12-24 00:52 同步归档（+4 条）
 
