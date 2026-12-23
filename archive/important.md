@@ -1,11 +1,17 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 14:34 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 18:56 (CST)。
 
 
 
 
 
+
+
+## 2026-12-23 18:56 同步归档（+2 条）
+
+- **[显卡与二手]** **三星与SK海力士将最大内存长协合同期限延长至七年**（2026-12-23 · 媒体 · S:75）— 全球主要内存厂商延长长协期限，释放出对未来几年高端存储供需及价格走势的重要风向信号。 [TechPowerUp](https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years)
+- **[显卡与二手]** **三星显示器发布 5200 尼特 QD-OLED 电视面板及首款 83 英寸型号**（2026-12-23 · 媒体 · S:72）— 高亮度与更大尺寸的 QD-OLED 面板发布将进一步推动高端电视市场的画质与规格竞争。 [VideoCardz](https://videocardz.com/newz/samsung-display-announces-5200-nit-qd-oled-tv-panels-and-its-first-83-inch-model)
 
 ## 2026-12-23 14:34 同步归档（+2 条）
 

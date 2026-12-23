@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-23T14:34:29+08:00",
-  "total_archived": 56,
+  "updated_at": "2026-12-23T18:56:49+08:00",
+  "total_archived": 58,
   "items": [
+    {
+      "id": "samsung-sk-hynix-extend-memory-contracts-20261223",
+      "title": "三星与SK海力士将最大内存长协合同期限延长至七年",
+      "summary": "存储巨头三星和SK海力士已将客户长期协议（LTA）的最大合同期限从以往的五年延长至七年。此举反映出行业对长期产能规划和供应链稳定的新调整。",
+      "why_it_matters": "全球主要内存厂商延长长协期限，释放出对未来几年高端存储供需及价格走势的重要风向信号。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
+      "published_at": "2026-12-23T17:57:02+08:00",
+      "collected_at": "2026-12-23T18:56:49+08:00",
+      "importance": "high",
+      "tags": [
+        "三星",
+        "SK海力士",
+        "内存",
+        "供应链"
+      ]
+    },
+    {
+      "id": "samsung-display-5200-nit-qd-oled-20261223",
+      "title": "三星显示器发布 5200 尼特 QD-OLED 电视面板及首款 83 英寸型号",
+      "summary": "三星显示器在 CES 2027 前夕公布了新一代 QD-OLED 电视面板阵容，峰值亮度宣称高达 5200 尼特，并首次引入 83 英寸大屏规格。",
+      "why_it_matters": "高亮度与更大尺寸的 QD-OLED 面板发布将进一步推动高端电视市场的画质与规格竞争。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/samsung-display-announces-5200-nit-qd-oled-tv-panels-and-its-first-83-inch-model",
+      "published_at": "2026-12-23T15:45:12+08:00",
+      "collected_at": "2026-12-23T18:56:49+08:00",
+      "importance": "high",
+      "tags": [
+        "三星显示",
+        "QD-OLED",
+        "CES 2027",
+        "面板"
+      ]
+    },
     {
       "id": "sony-negative-latency-controller-20261223",
       "title": "索尼曝光全新“负延迟”手柄专利：借助 AI 与磁传感器预测玩家输入",
