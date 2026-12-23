@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 22:23 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 00:52 (CST)。
 
 
 
@@ -8,6 +8,14 @@
 
 
 
+
+
+## 2026-12-24 00:52 同步归档（+4 条）
+
+- **[存储 SSD/HDD]** **财报公开文件披露：2023 至 2026 年间中国企业签署超 5.12 亿美元受限英伟达芯片大单**（2026-12-24 · 媒体 · S:85）— 揭示了在严苛地缘政治与出口限制下，市场对高端 AI 算力的强劲韧性与持续追踪轨迹。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls)
+- **[存储 SSD/HDD]** **行业预测：定制 AI 芯片有望于 2027 年在销量上超越传统 GPU**（2026-12-23 · 媒体 · S:82）— 预示着全球 AI 硬件市场将从单一 GPU 垄断向多元化定制硅片（ASIC）时代加速过渡。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom)
+- **[存储 SSD/HDD]** **安全机构报告：发现针对美国半导体与政府机构的 Agentic AI 自动化黑客攻击行为**（2026-12-23 · 媒体 · S:78）— 标志着网络攻防正式进入高智能、自动化且以 Agent 为核心的新阶段，半导体供应链安全面临严峻挑战。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-ga)
+- **[模型与发布]** **基准测试显示 GPT-6.3 Astra 助力 Hebbia 以减少 40% 的步骤精准获取结果**（2026-12-21 · 官方 · S:75）— 标志着新一代 GPT 模型在垂直金融数据分析与多步推理场景中的落地性能取得实质性跃升。 [OpenAI News](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
 
 ## 2026-12-23 22:23 同步归档（+2 条）
 

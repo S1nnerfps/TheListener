@@ -1,7 +1,99 @@
 {
-  "updated_at": "2026-12-23T22:23:27+08:00",
-  "total_archived": 60,
+  "updated_at": "2026-12-24T00:52:55+08:00",
+  "total_archived": 64,
   "items": [
+    {
+      "id": "chinese-firms-nvidia-chips-filings-20261224",
+      "title": "财报公开文件披露：2023 至 2026 年间中国企业签署超 5.12 亿美元受限英伟达芯片大单",
+      "summary": "通过对公开股票交易所文件的深度调查显示，尽管受到严格的出口管制，中国企业在过去几年中依然通过各类公开渠道签署了数亿美元的受限英伟达 AI 芯片采购协议。",
+      "why_it_matters": "揭示了在严苛地缘政治与出口限制下，市场对高端 AI 算力的强劲韧性与持续追踪轨迹。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+      "published_at": "2026-12-24T00:40:00+08:00",
+      "collected_at": "2026-12-24T00:52:55+08:00",
+      "importance": "high",
+      "tags": [
+        "NVIDIA",
+        "AI芯片",
+        "供应链"
+      ]
+    },
+    {
+      "id": "custom-ai-chips-outsell-gpus-2027-20261223",
+      "title": "行业预测：定制 AI 芯片有望于 2027 年在销量上超越传统 GPU",
+      "summary": "随着各大云厂商与超大规模数据中心加速自研 ASIC 硅片，AI  агенты 与定制芯片的崛起正对英伟达 CUDA 生态构成潜在分流风险，重塑高性能计算市场格局。",
+      "why_it_matters": "预示着全球 AI 硬件市场将从单一 GPU 垄断向多元化定制硅片（ASIC）时代加速过渡。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 82,
+      "confidence": "likely",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "published_at": "2026-12-23T23:00:00+08:00",
+      "collected_at": "2026-12-24T00:52:55+08:00",
+      "importance": "high",
+      "tags": [
+        "AI芯片",
+        "GPU",
+        "定制硬件"
+      ]
+    },
+    {
+      "id": "china-aligned-agentic-ai-attacks-20261223",
+      "title": "安全机构报告：发现针对美国半导体与政府机构的 Agentic AI 自动化黑客攻击行为",
+      "summary": "身份和访问管理公司 Okta 检测到新型由代理式 AI 驱动的网络攻击模式，攻击者利用渗透测试工具针对美国芯片制造商及公共机构的弱安全策略进行自动化利用。",
+      "why_it_matters": "标志着网络攻防正式进入高智能、自动化且以 Agent 为核心的新阶段，半导体供应链安全面临严峻挑战。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-ga",
+      "published_at": "2026-12-23T21:30:00+08:00",
+      "collected_at": "2026-12-24T00:52:55+08:00",
+      "importance": "high",
+      "tags": [
+        "网络安全",
+        "Agentic AI",
+        "半导体安全"
+      ]
+    },
+    {
+      "id": "hebbia-gpt-63-boost-20261221",
+      "title": "基准测试显示 GPT-6.3 Astra 助力 Hebbia 以减少 40% 的步骤精准获取结果",
+      "summary": "金融分析平台 Hebbia 整合 GPT-6.3 Astra 引擎后，处理复杂财务数据流的效率显著提升，大幅缩减了交易团队核对数字的步骤与时间。",
+      "why_it_matters": "标志着新一代 GPT 模型在垂直金融数据分析与多步推理场景中的落地性能取得实质性跃升。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "OpenAI News",
+      "source_tier": "official",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published_at": "2026-12-21T08:00:00+08:00",
+      "collected_at": "2026-12-24T00:52:55+08:00",
+      "importance": "high",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "金融AI"
+      ]
+    },
     {
       "id": "kioxia-jaxa-space-ssd-2026-12-23",
       "title": "铠侠获得 JAXA 资助，开发可在轨道上以 150°C 高温实现自愈的航天级 SSD",
