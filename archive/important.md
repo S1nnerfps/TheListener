@@ -1,12 +1,18 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 18:56 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 22:23 (CST)。
 
 
 
 
 
 
+
+
+## 2026-12-23 22:23 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **铠侠获得 JAXA 资助，开发可在轨道上以 150°C 高温实现自愈的航天级 SSD**（2026-12-23 · 媒体 · S:75）— 标志着消费级及企业级存储技术向极端太空环境应用迈出创新一步，具备极高的技术前瞻性。 [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience)
+- **[存储 SSD/HDD]** **趋势科技预测 2027 年 NAND 闪存轻度过剩并改善 DRAM 供应，美国对华合规限制挤压云厂商收入**（2026-12-23 · 媒体 · S:72）— 直接影响全球存储芯片市场走向及各大云服务商的资本开支规划。 [Tom's Hardware](https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans)
 
 ## 2026-12-23 18:56 同步归档（+2 条）
 

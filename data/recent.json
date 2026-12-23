@@ -1,7 +1,225 @@
 {
-  "updated_at": "2026-12-23T18:56:49+08:00",
+  "updated_at": "2026-12-23T22:23:27+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-23T22-23",
+      "generated_at": "2026-12-23T22:23:27+08:00",
+      "items": [
+        {
+          "id": "kioxia-jaxa-space-ssd-2026-12-23",
+          "title": "铠侠获得 JAXA 资助，开发可在轨道上以 150°C 高温实现自愈的航天级 SSD",
+          "summary": "铠侠赢得日本宇宙航空研究开发机构（JAXA）资金支持，正开发利用近地轨道高温来恢复闪存磨损的专用 SSD 固件，以应对轨道数据中心与宇宙射线的挑战。",
+          "why_it_matters": "标志着消费级及企业级存储技术向极端太空环境应用迈出创新一步，具备极高的技术前瞻性。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+          "published_at": "2026-12-23T21:00:00+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "high",
+          "tags": [
+            "铠侠",
+            "SSD",
+            "JAXA",
+            "航天存储"
+          ]
+        },
+        {
+          "id": "trendforce-nand-dram-forecast-2027-2026-12-23",
+          "title": "趋势科技预测 2027 年 NAND 闪存轻度过剩并改善 DRAM 供应，美国对华合规限制挤压云厂商收入",
+          "summary": "分析机构 TrendForce 指出，由于美商务部对中国 AI 实验室远程访问美国加速器的限制打击了服务器需求，2027 年 NAND 与 DRAM 价格或将面临下行调整。",
+          "why_it_matters": "直接影响全球存储芯片市场走向及各大云服务商的资本开支规划。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+          "published_at": "2026-12-23T20:30:00+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "high",
+          "tags": [
+            "TrendForce",
+            "DRAM",
+            "NAND",
+            "存储行情"
+          ]
+        },
+        {
+          "id": "google-vrooom-vulkan-driver-2026-12-23",
+          "title": "谷歌开源 VROOOM：基于 Rust 编写、无需 GPU 加速的 CPU 端 Vulkan 1.4 驱动",
+          "summary": "谷歌正式发布 VROOOM（Vulkan Rust Out-of-Order Machine）源码，作为 Mesa Lavapipe 的 Rust 替代方案，提供纯 CPU 运行的 Vulkan 1.4 驱动支持。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/google-open-sources-vrooom-a-cpu-based-vulkan-1-4-driver-written-in-rust",
+          "published_at": "2026-12-23T20:43:22+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "谷歌",
+            "Vulkan",
+            "Rust",
+            "开源驱动"
+          ]
+        },
+        {
+          "id": "steamos-310-nvidia-support-2026-12-23",
+          "title": "SteamOS 3.10 预览版大幅改善英伟达显卡支持，实现近乎稳定的免折腾运行",
+          "summary": "Valve 推出的 SteamOS 3.10.2 预览更新为英伟达 GPU 提供了近乎稳定的开箱即用支持，虽仍需特定的安装步骤，但标志着 SteamOS 跨硬件生态的重要进展。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 66,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+          "published_at": "2026-12-23T21:18:13+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "Valve",
+            "SteamOS",
+            "Nvidia",
+            "Linux"
+          ]
+        },
+        {
+          "id": "openai-safety-cases-update-2026-12-22",
+          "title": "OpenAI 公布安全案例（Safety Cases）框架更新，规范大模型训练暂停标准",
+          "summary": "OpenAI 详细介绍了其如何利用安全案例来决定何时开始或暂停模型训练，并解释了各跨职能团队评估模型对齐、遏制及监控机制的具体方法。",
+          "why_it_matters": "",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "OpenAI News",
+          "source_tier": "official",
+          "signal_score": 64,
+          "confidence": "confirmed",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published_at": "2026-12-22T20:00:00+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "OpenAI",
+            "AI安全",
+            "模型对齐"
+          ]
+        },
+        {
+          "id": "longsys-lpdimm-laptop-ram-2026-12-23",
+          "title": "江波龙推出采用可插拔模组形态的 LPDIMM 内存，但无法直接兼容现有笔记本插槽",
+          "summary": "江波龙近期发布将 LPDDR5/5x 内存颗粒整合至可插拔模组的 LPDIMM 形态，虽然带来了理论上的可升级性，但由于规格限制暂无法兼容现有笔记本平台。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356062/lpdimm-looks-like-laptop-ram-but-wont-work-in-existing-platforms",
+          "published_at": "2026-12-23T08:47:18+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "江波龙",
+            "LPDIMM",
+            "内存创新"
+          ]
+        },
+        {
+          "id": "samsung-semiconductor-bonus-h2-2026-2026-12-23",
+          "title": "三星半导体员工 2026 下半年将获得高达 100% 基本工资的绩效奖金",
+          "summary": "得益于半导体业务复苏，三星电子计划向半导体部门员工发放最高相当于 100% 基本工资的 H2 绩效奖金，以平衡此前其他部门薪酬引发的内部生产力问题。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "published_at": "2026-12-23T22:00:00+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "三星",
+            "半导体",
+            "员工奖金"
+          ]
+        },
+        {
+          "id": "asrock-b760-ddr4-lga1700-2026-12-23",
+          "title": "华擎发布两款全新 B760 主板，在 LGA1700 平台上继续保留 DDR4 内存支持",
+          "summary": "面对即将到来的新一代平台交替，华擎逆势推出两款支持 DDR4 的 B760 主板，为 LGA1700 用户提供更具性价比的过渡升级选择。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700",
+          "published_at": "2026-12-23T07:58:00+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "华擎",
+            "B760",
+            "DDR4",
+            "主板"
+          ]
+        },
+        {
+          "id": "hltv-0samas-departs-jijiehao-2026-12-23",
+          "title": "0SAMAS 宣布正式离队，结束近两年的 JiJieHao 战队生涯",
+          "summary": "反恐精英职业选手 0SAMAS 在效力 JiJieHao 近两年后选择离队，目前正在寻找新的职业发展机遇。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 50,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
+          "published_at": "2026-12-23T19:32:00+08:00",
+          "collected_at": "2026-12-23T22:23:27+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "JiJieHao",
+            "转会动态"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-23T18-56",
       "generated_at": "2026-12-23T18:56:49+08:00",
@@ -1035,31 +1253,6 @@
       "run_id": "2026-12-22T11-25",
       "generated_at": "2026-12-22T11:25:00+08:00",
       "items": [
-        {
-          "id": "cs-20261218-twistzz-navi-igl",
-          "title": "【爆料】HLTV：NAVI 正与 FaZe 深入谈判引进 Twistzz 担任指挥，同时关注巴西新星 insani",
-          "summary": "据 HLTV 报道，Natus Vincere 正在冬季转会期与 FaZe Clan 积极谈判引进 Twistzz 并由其接任队内指挥（IGL）；同时 Draft5 与 Dust2 Brasil 披露 18 岁巴西步枪手 insani 合约到期离队 MIBR，同样进入 NAVI 引援视野。",
-          "why_it_matters": "NAVI 若同时拿下 Twistzz 与 insani，将成为 2027 赛季最具震撼力的一线豪门重建。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV / Draft5",
-          "source_tier": "media",
-          "signal_score": 88,
-          "confidence": "likely",
-          "url": "https://www.hltv.org/news?q=twistzz-navi",
-          "published_at": "2026-12-18T22:00:00+08:00",
-          "collected_at": "2026-12-22T11:25:00+08:00",
-          "importance": "high",
-          "tags": [
-            "Twistzz",
-            "NAVI",
-            "FaZe",
-            "insani",
-            "转会爆料"
-          ]
-        },
         {
           "id": "ai-20261220-openai-skydive-gpt63",
           "title": "OpenAI 扩大桌面实时视频操控功能 Skydive 推送，并推进 GPT-6.3 Astra 24 小时持久模式",

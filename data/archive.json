@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-23T18:56:49+08:00",
-  "total_archived": 58,
+  "updated_at": "2026-12-23T22:23:27+08:00",
+  "total_archived": 60,
   "items": [
+    {
+      "id": "kioxia-jaxa-space-ssd-2026-12-23",
+      "title": "铠侠获得 JAXA 资助，开发可在轨道上以 150°C 高温实现自愈的航天级 SSD",
+      "summary": "铠侠赢得日本宇宙航空研究开发机构（JAXA）资金支持，正开发利用近地轨道高温来恢复闪存磨损的专用 SSD 固件，以应对轨道数据中心与宇宙射线的挑战。",
+      "why_it_matters": "标志着消费级及企业级存储技术向极端太空环境应用迈出创新一步，具备极高的技术前瞻性。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+      "published_at": "2026-12-23T21:00:00+08:00",
+      "collected_at": "2026-12-23T22:23:27+08:00",
+      "importance": "high",
+      "tags": [
+        "铠侠",
+        "SSD",
+        "JAXA",
+        "航天存储"
+      ]
+    },
+    {
+      "id": "trendforce-nand-dram-forecast-2027-2026-12-23",
+      "title": "趋势科技预测 2027 年 NAND 闪存轻度过剩并改善 DRAM 供应，美国对华合规限制挤压云厂商收入",
+      "summary": "分析机构 TrendForce 指出，由于美商务部对中国 AI 实验室远程访问美国加速器的限制打击了服务器需求，2027 年 NAND 与 DRAM 价格或将面临下行调整。",
+      "why_it_matters": "直接影响全球存储芯片市场走向及各大云服务商的资本开支规划。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "published_at": "2026-12-23T20:30:00+08:00",
+      "collected_at": "2026-12-23T22:23:27+08:00",
+      "importance": "high",
+      "tags": [
+        "TrendForce",
+        "DRAM",
+        "NAND",
+        "存储行情"
+      ]
+    },
     {
       "id": "samsung-sk-hynix-extend-memory-contracts-20261223",
       "title": "三星与SK海力士将最大内存长协合同期限延长至七年",
