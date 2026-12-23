@@ -1,10 +1,16 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 03:38 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-23 14:34 (CST)。
 
 
 
 
+
+
+## 2026-12-23 14:34 同步归档（+2 条）
+
+- **[显卡与二手]** **索尼曝光全新“负延迟”手柄专利：借助 AI 与磁传感器预测玩家输入**（2026-12-23 · 媒体 · S:75）— 索尼通过 AI 预测机制尝试攻克传统输入延迟瓶颈，有望重塑下一代游戏外设的交互体验。 [VideoCardz](https://videocardz.com/newz/sony-explores-negative-latency-controller-technology-using-ai-and-magnetic-sensors-to-predict-user-input)
+- **[存储 SSD/HDD]** **美国加州破获 800 万美元高额硬件盗窃团伙，15 名嫌疑人遭起诉**（2026-12-23 · 媒体 · S:72）— 罕见的大规模高端硬件供应链盗窃案被破获，凸显了当前高价值 AI 与游戏 GPU 的黑市高风险性。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed)
 
 ## 2026-12-23 03:38 同步归档（+2 条）
 

@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-23T03:38:52+08:00",
-  "total_archived": 54,
+  "updated_at": "2026-12-23T14:34:29+08:00",
+  "total_archived": 56,
   "items": [
+    {
+      "id": "sony-negative-latency-controller-20261223",
+      "title": "索尼曝光全新“负延迟”手柄专利：借助 AI 与磁传感器预测玩家输入",
+      "summary": "索尼互动娱乐公开了一项新专利，计划通过 AI 技术和磁传感器在按键完全按下前预测用户输入，从而大幅减少游戏延迟。该技术旨在为未来的游戏控制器带来更极致的响应速度。",
+      "why_it_matters": "索尼通过 AI 预测机制尝试攻克传统输入延迟瓶颈，有望重塑下一代游戏外设的交互体验。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/sony-explores-negative-latency-controller-technology-using-ai-and-magnetic-sensors-to-predict-user-input",
+      "published_at": "2026-12-23T01:47:09+08:00",
+      "collected_at": "2026-12-23T14:34:29+08:00",
+      "importance": "high",
+      "tags": [
+        "索尼",
+        "手柄",
+        "AI",
+        "专利"
+      ]
+    },
+    {
+      "id": "california-computer-theft-ring-busted-20261223",
+      "title": "美国加州破获 800 万美元高额硬件盗窃团伙，15 名嫌疑人遭起诉",
+      "summary": "加州执法部门成功捣毁一个针对计算机硬件仓库和货车的特大盗窃团伙，涉案金额超过 800 万美元，主要涉及高端 GPU 等配件。目前已有 15 名嫌疑人因涉嫌串谋等罪名遭到起诉。",
+      "why_it_matters": "罕见的大规模高端硬件供应链盗窃案被破获，凸显了当前高价值 AI 与游戏 GPU 的黑市高风险性。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+      "published_at": "2026-12-23T04:24:05+08:00",
+      "collected_at": "2026-12-23T14:34:29+08:00",
+      "importance": "high",
+      "tags": [
+        "GPU",
+        "供应链",
+        "安全",
+        "硬件"
+      ]
+    },
     {
       "id": "openai-financial-services-updates-20261223",
       "title": "OpenAI 推出面向金融服务的全新 ChatGPT 升级，搭载 GPT-6.3 Astra 引擎",
