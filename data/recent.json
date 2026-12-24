@@ -1,7 +1,197 @@
 {
-  "updated_at": "2026-12-24T22:24:28+08:00",
+  "updated_at": "2026-12-25T00:52:15+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-25T00-52",
+      "generated_at": "2026-12-25T00:52:15+08:00",
+      "items": [
+        {
+          "id": "china-chipmaking-equipment-imports-record-20261225",
+          "title": "中国前 11 个月半导体设备进口额创下 315 亿美元历史新高",
+          "summary": "尽管面临持续收紧的出口管制与供应限制，中国本土半导体制造商在今年前11个月仍大量囤货，推动芯片制造设备进口总额达到创纪录的315亿美元。",
+          "why_it_matters": "反映了中国半导体产业链在面对严峻外部封锁时，极力加速晶圆厂产能建设与设备储备的宏观趋势。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools",
+          "published_at": "2026-12-25T00:53:39+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "high",
+          "tags": [
+            "半导体",
+            "供应链",
+            "中国芯片"
+          ]
+        },
+        {
+          "id": "pentagon-bans-chinese-3d-printers-20261224",
+          "title": "五角大楼正式下令禁止美军采购多款中国主流 3D 打印机",
+          "summary": "根据2026财年国防授权法案（NDAA）第849条，五角大楼发布备忘录，明确无限期禁止美军购买包括拓竹科技（Bambu Lab）、创想三维（Creality）和纵维立方（Elegoo）在内的流行中国品牌3D打印机。",
+          "why_it_matters": "标志着美国军方供应链对中国消费级及工业级硬件的排查和地缘政治审查进一步延伸至3D打印制造领域。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "official",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+          "published_at": "2026-12-24T23:20:00+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "high",
+          "tags": [
+            "3D打印",
+            "国防安全",
+            "供应链"
+          ]
+        },
+        {
+          "id": "amds-bulldozer-gcc-ai-boost-20261224",
+          "title": "AI 助力 GCC 编译器优化，使问世十余年的 AMD 推土机架构 CPU 获得高达 6.5 倍性能提升",
+          "summary": "得益于开发者利用AI在GCC编译器中挖掘并修复的4处历史遗漏优化，AMD多年前老旧的Piledriver与Excavator等推土机家族CPU在特定任务中迎来了最高6.5倍的惊人性能飞跃。",
+          "why_it_matters": "展示了AI工具在挖掘陈年老架构代码潜力、改进开源编译器层面的巨大应用价值。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 70,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
+          "published_at": "2026-12-24T23:22:55+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "high",
+          "tags": [
+            "AMD",
+            "编译器",
+            "性能优化"
+          ]
+        },
+        {
+          "id": "googlebook-os-panther-lake-mini-pc-20261225",
+          "title": "【爆料】Chromium 仓库泄露显示：搭载英特尔 Panther Lake 的 Googlebook OS 迷你主机正在开发中",
+          "summary": "外媒在 Chromium 开发代码库中发现了代号为“Lime”的新设备引用，表明谷歌的轻量化桌面操作系统 Googlebook OS 有望从笔记本拓展至桌面级迷你主机产品线。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "rumor",
+          "signal_score": 62,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/googlebook-os-mini-pc-with-intel-panther-lake-spotted",
+          "published_at": "2026-12-25T00:43:38+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "谷歌",
+            "迷你主机",
+            "Panther Lake"
+          ]
+        },
+        {
+          "id": "minix-panther-lake-mini-pc-20261224",
+          "title": "MINIX 发布售价 2499 美元的 Panther Lake 迷你工作站：配备 64GB 内存与 3.8 英寸副屏",
+          "summary": "MINIX 推出了搭载英特尔 Panther Lake 平台与 Arc B390 核显的 EU738-AI Ultra 迷你工作站，机身集成了一块3.8英寸的小型状态显示屏。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "official",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/minix-launches-2499-panther-lake-mini-pc-with-64gb-ram-and-a-3-8-inch-display",
+          "published_at": "2026-12-24T22:59:56+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "MINIX",
+            "迷你主机",
+            "Panther Lake"
+          ]
+        },
+        {
+          "id": "tiny-tsundere-ai-casio-calculator-20261224",
+          "title": "开发者将 15.5 万参数的“傲娇”AI 聊天机器人成功移植至卡西欧图形计算器",
+          "summary": "一名开发者从零训练了一个 155,472 参数的4-bit微型“傲娇”聊天机器人，并将其完美运行在卡西欧 fx-9750GIII 图形计算器上，以每秒约1个Token的速率输出带有嘲讽意味的回复。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+          "published_at": "2026-12-24T21:20:00+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "边缘AI",
+            "计算器",
+            "极客硬件"
+          ]
+        },
+        {
+          "id": "tyloo-bench-jee-20261224",
+          "title": "TYLOO 俱乐部官宣：主力狙击手 Jee 正式离队并进入替补席",
+          "summary": "中国 CS 战队 TYLOO 在休赛期继续进行阵容调整，官方宣布将队伍的明星狙击手 Jee（jee）下放至替补席，引发社区对新赛季阵容走向的猜测。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 56,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
+          "published_at": "2026-12-24T18:04:00+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS",
+            "TYLOO",
+            "转会"
+          ]
+        },
+        {
+          "id": "crowxis-intel-arc-a380-lowprofile-20261224",
+          "title": "Crowxis 推出单槽半高设计英特尔 Arc A380 独立显卡",
+          "summary": "前身为 Kuroutoshikou 的硬件厂商 Crowxis 在 Alchemist 发布四年后，依然推出了一款基于英特尔 Arc A380 GPU 的单槽 Low-Profile 低功耗半高显卡。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/crowxis-launches-single-slot-low-profile-intel-arc-a380-graphics-card-in-late-2026",
+          "published_at": "2026-12-24T23:51:30+08:00",
+          "collected_at": "2026-12-25T00:52:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "英特尔",
+            "Arc A380",
+            "显卡"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-24T22-24",
       "generated_at": "2026-12-24T22:24:28+08:00",

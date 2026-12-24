@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 22:24 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 00:52 (CST)。
 
 
 
@@ -13,6 +13,13 @@
 
 
 
+
+
+## 2026-12-25 00:52 同步归档（+3 条）
+
+- **[存储 SSD/HDD]** **中国前 11 个月半导体设备进口额创下 315 亿美元历史新高**（2026-12-25 · 媒体 · S:75）— 反映了中国半导体产业链在面对严峻外部封锁时，极力加速晶圆厂产能建设与设备储备的宏观趋势。 [TechPowerUp](https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools)
+- **[存储 SSD/HDD]** **五角大楼正式下令禁止美军采购多款中国主流 3D 打印机**（2026-12-24 · 官方 · S:72）— 标志着美国军方供应链对中国消费级及工业级硬件的排查和地缘政治审查进一步延伸至3D打印制造领域。 [Tom's Hardware](https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver)
+- **[存储 SSD/HDD]** **AI 助力 GCC 编译器优化，使问世十余年的 AMD 推土机架构 CPU 获得高达 6.5 倍性能提升**（2026-12-24 · 媒体 · S:70）— 展示了AI工具在挖掘陈年老架构代码潜力、改进开源编译器层面的巨大应用价值。 [TechPowerUp](https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains)
 
 ## 2026-12-24 22:24 同步归档（+3 条）
 
