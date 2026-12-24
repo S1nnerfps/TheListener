@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-25T00:52:15+08:00",
-  "total_archived": 75,
+  "updated_at": "2026-12-25T03:15:20+08:00",
+  "total_archived": 77,
   "items": [
+    {
+      "id": "windows-11-native-nvme-support-20261225",
+      "title": "微软确认将为 Windows 11 引入原生 NVMe 存储栈，显著提升性能并降低 CPU 占用",
+      "summary": "继去年在 Windows Server 中推出后，微软确认正将原生 NVMe 驱动引入 Windows 11。早期测试显示该驱动能大幅提升 SSD 读写性能并降低 CPU 开销，预计于 2027 年初正式推送。",
+      "why_it_matters": "底层存储栈的革新将直接释放高速 PCIe 5.0 SSD 的全部潜力，是多年来 Windows 存储架构的重要升级。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "published_at": "2026-12-25T00:43:48+08:00",
+      "collected_at": "2026-12-25T03:15:20+08:00",
+      "importance": "high",
+      "tags": [
+        "微软",
+        "Windows 11",
+        "NVMe",
+        "SSD"
+      ]
+    },
+    {
+      "id": "europes-largest-supercomputer-jupiter-down-20261225",
+      "title": "欧盟最大超算 JUPITER 再次发生故障，2026 年累计停机时间已达六周",
+      "summary": "欧盟最强大的百亿亿次超级计算机 JUPITER 近期再度陷入宕机状态。根据于利希超级计算中心的状态页面显示，其在 2026 年的累计停机时间已逼近六周，引发业界对超算稳定性的担忧。",
+      "why_it_matters": "作为欧洲算力核心的旗舰超算频繁宕机，对依赖其开展的大规模科研项目造成了严重延误。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks",
+      "published_at": "2026-12-25T01:32:11+08:00",
+      "collected_at": "2026-12-25T03:15:20+08:00",
+      "importance": "high",
+      "tags": [
+        "超算",
+        "JUPITER",
+        "欧洲",
+        "高性能计算"
+      ]
+    },
     {
       "id": "china-chipmaking-equipment-imports-record-20261225",
       "title": "中国前 11 个月半导体设备进口额创下 315 亿美元历史新高",

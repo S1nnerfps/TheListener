@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 00:52 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 03:15 (CST)。
 
 
 
@@ -14,6 +14,12 @@
 
 
 
+
+
+## 2026-12-25 03:15 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **微软确认将为 Windows 11 引入原生 NVMe 存储栈，显著提升性能并降低 CPU 占用**（2026-12-25 · 媒体 · S:75）— 底层存储栈的革新将直接释放高速 PCIe 5.0 SSD 的全部潜力，是多年来 Windows 存储架构的重要升级。 [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
+- **[显卡与二手]** **欧盟最大超算 JUPITER 再次发生故障，2026 年累计停机时间已达六周**（2026-12-25 · 媒体 · S:72）— 作为欧洲算力核心的旗舰超算频繁宕机，对依赖其开展的大规模科研项目造成了严重延误。 [TechPowerUp](https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks)
 
 ## 2026-12-25 00:52 同步归档（+3 条）
 
