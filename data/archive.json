@@ -1,7 +1,32 @@
 {
-  "updated_at": "2026-12-24T14:45:07+08:00",
-  "total_archived": 68,
+  "updated_at": "2026-12-24T18:56:55+08:00",
+  "total_archived": 69,
   "items": [
+    {
+      "id": "asus-zenbook-s16-medusa-point-2026-12-24",
+      "title": "阿塞拜疆零售商泄露：华硕 Zenbook S 16 将搭载 AMD 锐龙 9 “Medusa Point” 10 核处理器",
+      "summary": "一家阿塞拜疆零售商提前上架了未发布的华硕 Zenbook S 16 笔记本，曝光其将采用 AMD 下一代 Zen 6 架构的“Medusa Point”10 核处理器平台。",
+      "why_it_matters": "提前曝光了 AMD 下一代 Zen 6 移动端“Medusa Point”平台及终端型号，备受市场关注。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "likely",
+      "url": "https://videocardz.com/newz/asus-zenbook-s-16-with-amd-ryzen-9-medusa-point-10-core-cpu-appears-in-retail-leak",
+      "published_at": "2026-12-24T16:12:33+08:00",
+      "collected_at": "2026-12-24T18:56:55+08:00",
+      "importance": "high",
+      "tags": [
+        "华硕",
+        "AMD",
+        "Zen 6",
+        "Medusa Point",
+        "笔记本"
+      ]
+    },
     {
       "id": "openai-surprising-agent-behavior-20261223",
       "title": "OpenAI 深入研究多 AI Agent 团队中的意外社交与创造性行为",

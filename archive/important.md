@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 14:45 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 18:56 (CST)。
 
 
 
@@ -11,6 +11,11 @@
 
 
 
+
+
+## 2026-12-24 18:56 同步归档（+1 条）
+
+- **[显卡与二手]** **阿塞拜疆零售商泄露：华硕 Zenbook S 16 将搭载 AMD 锐龙 9 “Medusa Point” 10 核处理器**（2026-12-24 · 媒体 · S:75）— 提前曝光了 AMD 下一代 Zen 6 移动端“Medusa Point”平台及终端型号，备受市场关注。 [VideoCardz](https://videocardz.com/newz/asus-zenbook-s-16-with-amd-ryzen-9-medusa-point-10-core-cpu-appears-in-retail-leak)
 
 ## 2026-12-24 14:45 同步归档（+3 条）
 
