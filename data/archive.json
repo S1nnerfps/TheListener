@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-24T18:56:55+08:00",
-  "total_archived": 69,
+  "updated_at": "2026-12-24T22:24:28+08:00",
+  "total_archived": 72,
   "items": [
+    {
+      "id": "samsung-sk-hynix-dram-iedm-2026-12-24",
+      "title": "三星与 SK 海力士在 IEDM 2026 展示突破性下一代 DRAM 技术",
+      "summary": "三星成功展示了 16 层垂直堆叠 DRAM 单元，而 SK 海力士则推出了无电容（Capacitor-less）DRAM 单元设计，为解决传统内存扩展极限开辟了全新路径。",
+      "why_it_matters": "两大存储巨头的新技术展示标志着未来超高密度、低功耗内存架构的重要技术演进方向。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "published_at": "2026-12-24T22:20:00+08:00",
+      "collected_at": "2026-12-24T22:24:28+08:00",
+      "importance": "high",
+      "tags": [
+        "三星",
+        "SK海力士",
+        "DRAM",
+        "内存技术"
+      ]
+    },
+    {
+      "id": "microsoft-native-nvme-driver-2026-12-24",
+      "title": "微软确认将在 Windows 11 消费版中引入原生 NVMe 存储栈",
+      "summary": "微软计划将此前仅限 Windows Server 的原生 NVMe 存储架构引入消费级 Windows 11，以优化存储性能并降低延迟。",
+      "why_it_matters": "底层存储栈的革新将进一步提升 Windows 11 在高端 NVMe SSD 上的性能表现与多任务吞吐效率。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11",
+      "published_at": "2026-12-24T22:15:58+08:00",
+      "collected_at": "2026-12-24T22:24:28+08:00",
+      "importance": "high",
+      "tags": [
+        "微软",
+        "Windows 11",
+        "NVMe",
+        "存储"
+      ]
+    },
+    {
+      "id": "nvidia-servers-smuggled-china-2026-12-24",
+      "title": "行业报告称部分被申报“火灾损毁”的英伟达 AI 服务器完好流入中国市场",
+      "summary": "黑市走私手段持续翻新，有调查显示部分原本标记为“在火灾中销毁”的英伟达高性能 AI 服务器，实际上完好无损地运抵中国，引发对出口管制漏洞的担忧。",
+      "why_it_matters": "走私手段的不断演变凸显了美国出口管制政策在执行层面的严峻漏洞与监管挑战。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "published_at": "2026-12-24T19:00:00+08:00",
+      "collected_at": "2026-12-24T22:24:28+08:00",
+      "importance": "high",
+      "tags": [
+        "英伟达",
+        "AI服务器",
+        "出口管制",
+        "走私"
+      ]
+    },
     {
       "id": "asus-zenbook-s16-medusa-point-2026-12-24",
       "title": "阿塞拜疆零售商泄露：华硕 Zenbook S 16 将搭载 AMD 锐龙 9 “Medusa Point” 10 核处理器",

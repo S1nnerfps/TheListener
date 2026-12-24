@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 18:56 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-24 22:24 (CST)。
 
 
 
@@ -12,6 +12,13 @@
 
 
 
+
+
+## 2026-12-24 22:24 同步归档（+3 条）
+
+- **[存储 SSD/HDD]** **三星与 SK 海力士在 IEDM 2026 展示突破性下一代 DRAM 技术**（2026-12-24 · 媒体 · S:78）— 两大存储巨头的新技术展示标志着未来超高密度、低功耗内存架构的重要技术演进方向。 [Tom's Hardware](https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other)
+- **[显卡与二手]** **微软确认将在 Windows 11 消费版中引入原生 NVMe 存储栈**（2026-12-24 · 媒体 · S:75）— 底层存储栈的革新将进一步提升 Windows 11 在高端 NVMe SSD 上的性能表现与多任务吞吐效率。 [VideoCardz](https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11)
+- **[存储 SSD/HDD]** **行业报告称部分被申报“火灾损毁”的英伟达 AI 服务器完好流入中国市场**（2026-12-24 · 媒体 · S:72）— 走私手段的不断演变凸显了美国出口管制政策在执行层面的严峻漏洞与监管挑战。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls)
 
 ## 2026-12-24 18:56 同步归档（+1 条）
 
