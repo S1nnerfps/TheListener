@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-25T22:19:48+08:00",
-  "total_archived": 82,
+  "updated_at": "2026-12-26T00:51:43+08:00",
+  "total_archived": 83,
   "items": [
+    {
+      "id": "windows-11-native-nvme-support-2026-12-25",
+      "title": "微软计划于 2027 年初为 Windows 11 引入原生 NVMe 存储栈",
+      "summary": "继 Windows Server 2025 之后，微软正准备将原生 NVMe SSD 驱动支持引入常规 Windows 11 构建版本中，以解决长期存在的存储性能与兼容性痛点。",
+      "why_it_matters": "原生 NVMe 存储栈的引入有望显著降低系统开销并压榨出固态硬盘的最大并发性能。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027",
+      "published_at": "2026-12-25T02:16:34+08:00",
+      "collected_at": "2026-12-26T00:51:43+08:00",
+      "importance": "high",
+      "tags": [
+        "微软",
+        "Windows 11",
+        "NVMe",
+        "固态硬盘"
+      ]
+    },
     {
       "id": "trump-ai-chip-export-bill-2026-12-25",
       "title": "美国总统特朗普将签署严厉的AI芯片及工具出口法案",
