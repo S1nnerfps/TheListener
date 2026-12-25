@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 03:15 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 14:59 (CST)。
 
 
 
@@ -15,6 +15,12 @@
 
 
 
+
+
+## 2026-12-25 14:59 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **AI 科技巨头寻求长达 7 年的长期内存供应协议以锁定产能**（2026-12-25 · 媒体 · S:78）— AI 数据中心对上游存储的疯狂吞噬已向全行业蔓延，长期长单将深刻改变未来数年 DRAM/NAND 市场格局。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-sec)
+- **[存储 SSD/HDD]** **受美国最新出口管制影响，英伟达 AI 芯片二手市场遭遇滞销与价格过剩**（2026-12-25 · 媒体 · S:75）— 地缘政治与出口管制直接扭曲了二手 AI 服务器流通市场，凸显了半导体供应链的脆弱性。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers)
 
 ## 2026-12-25 03:15 同步归档（+2 条）
 

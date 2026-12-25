@@ -1,7 +1,205 @@
 {
-  "updated_at": "2026-12-25T03:15:20+08:00",
+  "updated_at": "2026-12-25T14:59:54+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-25T14-59",
+      "generated_at": "2026-12-25T14:59:54+08:00",
+      "items": [
+        {
+          "id": "ai-companies-seek-7-year-memory-supply-20261225",
+          "title": "AI 科技巨头寻求长达 7 年的长期内存供应协议以锁定产能",
+          "summary": "为避免数据中心项目因闪存短缺而延误，AI 厂商正纷纷与供应链厂商签订长达数年的长期供货合同，移动与汽车行业客户也随之效仿抢占产能。",
+          "why_it_matters": "AI 数据中心对上游存储的疯狂吞噬已向全行业蔓延，长期长单将深刻改变未来数年 DRAM/NAND 市场格局。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 78,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-sec",
+          "published_at": "2026-12-25T05:00:00+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "high",
+          "tags": [
+            "内存",
+            "DRAM",
+            "AI",
+            "供应链"
+          ]
+        },
+        {
+          "id": "nvidia-ai-chips-used-market-glut-20261225",
+          "title": "受美国最新出口管制影响，英伟达 AI 芯片二手市场遭遇滞销与价格过剩",
+          "summary": "由于华盛顿收紧 AI 芯片出口新规，原本活跃的二手服务器转售与经纪商网络突然面临高库存压力，多地买家需求疲软导致市场震荡。",
+          "why_it_matters": "地缘政治与出口管制直接扭曲了二手 AI 服务器流通市场，凸显了半导体供应链的脆弱性。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "published_at": "2026-12-25T05:30:00+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "high",
+          "tags": [
+            "英伟达",
+            "AI芯片",
+            "半导体",
+            "供应链"
+          ]
+        },
+        {
+          "id": "brand-new-android-handhelds-reused-flash-20261225",
+          "title": "多款全新安卓掌机被曝搭载磨损率高达 60% 的二手闪存芯片",
+          "summary": "检测工具 FlashScope 发现部分 Anbernic 和 Mangmi 推出的全新掌机内部搭载了生产于 2021-2022 年的三星 UFS 芯片，存在采用回收旧闪存的嫌疑。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 63,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+          "published_at": "2026-12-25T04:00:00+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "掌机",
+            "闪存",
+            "供应链",
+            "安卓"
+          ]
+        },
+        {
+          "id": "modder-gets-6x-fsr-frame-gen-rx6000-20261225",
+          "title": "大神通过自制 Mod 实现 AMD 锐龙与老旧 RX 6000 显卡运行 6x FSR 帧生成",
+          "summary": "通过名为 NoExcuse-FG 的高级 Mod，发布多年的 Radeon RX 6800 等显卡成功运行了高达 6 倍的 FSR 帧生成技术，进一步扩展了 AMD 老旧硬件的性能潜力。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus",
+          "published_at": "2026-12-25T09:17:14+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "FSR",
+            "显卡",
+            "Mod"
+          ]
+        },
+        {
+          "id": "google-desktop-googlebook-chromium-20261225",
+          "title": "【爆料】Chromium 源码泄露显示谷歌正在开发首款桌面端 Googlebook 迷你主机",
+          "summary": "海外科技媒体在 Chromium 代码库中发现代号“Lime”的新设备，开发者将其明确标注为“桌面/迷你PC变体”，预示着谷歌正将 Googlebook 生态扩展至桌面形态。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "rumor",
+          "signal_score": 60,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook",
+          "published_at": "2026-12-25T07:33:48+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "谷歌",
+            "Googlebook",
+            "迷你主机",
+            "爆料"
+          ]
+        },
+        {
+          "id": "gigabyte-z990-stealth-duo-x-ice-ces-2027-20261225",
+          "title": "技嘉官宣 Z990 Stealth Duo X Ice 白色背插主板，亮相 CES 2027 前瞻",
+          "summary": "技嘉在 X 平台发布预热短片，展示了采用纯白涂装并带有全背插接口设计的 Z990 Stealth Duo X Ice 主板，顺应当前极简桌面理线潮流。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
+          "published_at": "2026-12-25T07:58:26+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "技嘉",
+            "主板",
+            "CES 2027",
+            "背插"
+          ]
+        },
+        {
+          "id": "crowxis-single-slot-arc-a380-20261225",
+          "title": "Crowxis 发布超薄单槽半高设计英特尔 Arc A380 独立显卡",
+          "summary": "针对紧凑型迷你 PC 打造，该 Arc A380 显卡厚度仅 18mm、长 146mm、重 192g，且无需额外供电，为小主机用户提供了独特的独显选择。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 56,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
+          "published_at": "2026-12-25T06:43:53+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "英特尔",
+            "Arc A380",
+            "显卡",
+            "ITX"
+          ]
+        },
+        {
+          "id": "asus-vivobook-s14-fanless-ces-2027-20261225",
+          "title": "华硕 CES 2027 预热暗示新款 Vivobook S14 笔记本将取消风扇设计",
+          "summary": "华硕发布的 18 秒预热视频中，散热风扇被一块纤薄的金色散热板取代，暗示其下一代 Vivobook S14 笔记本有望迈向无风扇被动散热方案。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan",
+          "published_at": "2026-12-25T07:07:34+08:00",
+          "collected_at": "2026-12-25T14:59:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "华硕",
+            "笔记本",
+            "CES 2027",
+            "无风扇"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-25T03-15",
       "generated_at": "2026-12-25T03:15:20+08:00",
@@ -2516,30 +2714,6 @@
       "generated_at": "2026-12-22T11:25:00+08:00",
       "items": [
         {
-          "id": "ai-20261220-openai-skydive-gpt63",
-          "title": "OpenAI 扩大桌面实时视频操控功能 Skydive 推送，并推进 GPT-6.3 Astra 24 小时持久模式",
-          "summary": "OpenAI 面向 Pro 与 Business 用户持续扩大 ChatGPT 桌面端 Skydive 功能权限，通过实时视频流（非静态截图）直接操控 macOS/Windows 执行语音或文字指令；同期 GPT-6.3 Astra 推出直连音视频输入与 24 小时持久编码/分析模式。",
-          "why_it_matters": "桌面端 Computer Use 从截图轮询迈入实时视频流交互，长时自主编程与办公自动化体验再上台阶。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI / 行业追踪",
-          "source_tier": "official",
-          "signal_score": 86,
-          "confidence": "confirmed",
-          "url": "https://openai.com/news/#skydive-gpt63",
-          "published_at": "2026-12-20T09:00:00+08:00",
-          "collected_at": "2026-12-22T11:25:00+08:00",
-          "importance": "high",
-          "tags": [
-            "OpenAI",
-            "Skydive",
-            "GPT-6.3",
-            "Computer Use"
-          ]
-        },
-        {
           "id": "cs-20261220-overdrive-falcons-frozen-spirit",
           "title": "【爆料】OverDrive 曝 Falcons 拟签下 FaZe 步枪手 frozen，Spirit 拟召回 syph0 替换 zont1x",
           "summary": "在 Falcons 下放 karrigan 与 kyousuke 并由 NiKo 转任 IGL 后，知名爆料人 OverDrive 透露 Falcons 预计从 FaZe 引进 frozen 补强首发；此外 harumi 与 Professeur 称 Team Spirit 倾向从 Nemiga 租借召回 syph0 顶替 zont1x。",
@@ -2562,30 +2736,6 @@
             "frozen",
             "Spirit",
             "转会爆料"
-          ]
-        },
-        {
-          "id": "ai-20261220-google-gemini-helium",
-          "title": "Google 推出高并发轻量模型 Gemini Helium（$1.50/$7.50 百万 Token），并全球扩展 Agent 标签页",
-          "summary": "Google 发布面向高吞吐与并行子 Agent 场景的轻量模型 Gemini Helium，拥有 1M 上下文窗口，标准定价 $1.50/百万输入、$7.50/百万输出；同时在全球范围扩展全新 Gemini 专属 Agent 标签页界面。",
-          "why_it_matters": "为多 Agent 并行编排提供高性价比 1M 上下文选项，适合作为高频自动化任务的执行底座。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "Google AI / 行业追踪",
-          "source_tier": "official",
-          "signal_score": 82,
-          "confidence": "confirmed",
-          "url": "https://blog.google/technology/ai/#gemini-helium",
-          "published_at": "2026-12-20T14:00:00+08:00",
-          "collected_at": "2026-12-22T11:25:00+08:00",
-          "importance": "high",
-          "tags": [
-            "Google",
-            "Gemini Helium",
-            "多Agent",
-            "API定价"
           ]
         },
         {

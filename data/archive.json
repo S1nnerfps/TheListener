@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-25T03:15:20+08:00",
-  "total_archived": 77,
+  "updated_at": "2026-12-25T14:59:54+08:00",
+  "total_archived": 79,
   "items": [
+    {
+      "id": "ai-companies-seek-7-year-memory-supply-20261225",
+      "title": "AI 科技巨头寻求长达 7 年的长期内存供应协议以锁定产能",
+      "summary": "为避免数据中心项目因闪存短缺而延误，AI 厂商正纷纷与供应链厂商签订长达数年的长期供货合同，移动与汽车行业客户也随之效仿抢占产能。",
+      "why_it_matters": "AI 数据中心对上游存储的疯狂吞噬已向全行业蔓延，长期长单将深刻改变未来数年 DRAM/NAND 市场格局。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-sec",
+      "published_at": "2026-12-25T05:00:00+08:00",
+      "collected_at": "2026-12-25T14:59:54+08:00",
+      "importance": "high",
+      "tags": [
+        "内存",
+        "DRAM",
+        "AI",
+        "供应链"
+      ]
+    },
+    {
+      "id": "nvidia-ai-chips-used-market-glut-20261225",
+      "title": "受美国最新出口管制影响，英伟达 AI 芯片二手市场遭遇滞销与价格过剩",
+      "summary": "由于华盛顿收紧 AI 芯片出口新规，原本活跃的二手服务器转售与经纪商网络突然面临高库存压力，多地买家需求疲软导致市场震荡。",
+      "why_it_matters": "地缘政治与出口管制直接扭曲了二手 AI 服务器流通市场，凸显了半导体供应链的脆弱性。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "published_at": "2026-12-25T05:30:00+08:00",
+      "collected_at": "2026-12-25T14:59:54+08:00",
+      "importance": "high",
+      "tags": [
+        "英伟达",
+        "AI芯片",
+        "半导体",
+        "供应链"
+      ]
+    },
     {
       "id": "windows-11-native-nvme-support-20261225",
       "title": "微软确认将为 Windows 11 引入原生 NVMe 存储栈，显著提升性能并降低 CPU 占用",
