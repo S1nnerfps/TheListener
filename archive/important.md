@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 00:51 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 03:01 (CST)。
 
 
 
@@ -19,6 +19,11 @@
 
 
 
+
+
+## 2026-12-26 03:01 同步归档（+1 条）
+
+- **[显卡与二手]** **极客大神将 Xbox Series S 改造成便携掌机，配备 7 英寸 AMOLED 屏与双 NVMe 固态**（2026-12-26 · 媒体 · S:75）— 展示了极限硬件 DIY 与跨界整合的顶尖实力，为掌机玩家和硬核极客提供了极具想象力的硬件改装案例。 [VideoCardz](https://videocardz.com/newz/modder-turns-xbox-series-s-into-gaming-handheld-with-7-inch-amoled-screen-and-dual-nvme-ssds)
 
 ## 2026-12-26 00:51 同步归档（+1 条）
 

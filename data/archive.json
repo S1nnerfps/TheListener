@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-26T00:51:43+08:00",
-  "total_archived": 83,
+  "updated_at": "2026-12-26T03:01:42+08:00",
+  "total_archived": 84,
   "items": [
+    {
+      "id": "modder-turns-xbox-series-s-into-handheld-20261226",
+      "title": "极客大神将 Xbox Series S 改造成便携掌机，配备 7 英寸 AMOLED 屏与双 NVMe 固态",
+      "summary": "知名硬件玩家成功将微软次世代主机 Xbox Series S 原生改造成一台带有 7 英寸 AMOLED 屏幕及双 NVMe SSD 的高性能游戏掌机，实现游戏原生运行。",
+      "why_it_matters": "展示了极限硬件 DIY 与跨界整合的顶尖实力，为掌机玩家和硬核极客提供了极具想象力的硬件改装案例。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/modder-turns-xbox-series-s-into-gaming-handheld-with-7-inch-amoled-screen-and-dual-nvme-ssds",
+      "published_at": "2026-12-26T01:15:54+08:00",
+      "collected_at": "2026-12-26T03:01:42+08:00",
+      "importance": "high",
+      "tags": [
+        "硬件改装",
+        "Xbox",
+        "掌机",
+        "DIY"
+      ]
+    },
     {
       "id": "windows-11-native-nvme-support-2026-12-25",
       "title": "微软计划于 2027 年初为 Windows 11 引入原生 NVMe 存储栈",
