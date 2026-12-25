@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-25T14:59:54+08:00",
-  "total_archived": 79,
+  "updated_at": "2026-12-25T19:07:36+08:00",
+  "total_archived": 80,
   "items": [
+    {
+      "id": "tcl-sqd-mini-led-ces-2027-1225",
+      "title": "TCL 官宣将在 CES 2027 展出全球首款 SQD-Mini LED 显示器",
+      "summary": "TCL 宣布把超级量子点（SQD）技术引入显示器领域，并确认将在 CES 2027 上带来全球首款 SQD-Mini LED 显示器，进一步提升桌面显示画质。",
+      "why_it_matters": "标志着超级量子点与 Mini LED 技术的深度融合正式向桌面显示器市场推进，将显著提升高端显示器的色彩表现力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
+      "published_at": "2026-12-25T17:38:50+08:00",
+      "collected_at": "2026-12-25T19:07:36+08:00",
+      "importance": "high",
+      "tags": [
+        "TCL",
+        "CES 2027",
+        "Mini LED",
+        "显示器"
+      ]
+    },
     {
       "id": "ai-companies-seek-7-year-memory-supply-20261225",
       "title": "AI 科技巨头寻求长达 7 年的长期内存供应协议以锁定产能",

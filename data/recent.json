@@ -1,7 +1,155 @@
 {
-  "updated_at": "2026-12-25T14:59:54+08:00",
+  "updated_at": "2026-12-25T19:07:36+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-25T19-07",
+      "generated_at": "2026-12-25T19:07:36+08:00",
+      "items": [
+        {
+          "id": "tcl-sqd-mini-led-ces-2027-1225",
+          "title": "TCL 官宣将在 CES 2027 展出全球首款 SQD-Mini LED 显示器",
+          "summary": "TCL 宣布把超级量子点（SQD）技术引入显示器领域，并确认将在 CES 2027 上带来全球首款 SQD-Mini LED 显示器，进一步提升桌面显示画质。",
+          "why_it_matters": "标志着超级量子点与 Mini LED 技术的深度融合正式向桌面显示器市场推进，将显著提升高端显示器的色彩表现力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
+          "published_at": "2026-12-25T17:38:50+08:00",
+          "collected_at": "2026-12-25T19:07:36+08:00",
+          "importance": "high",
+          "tags": [
+            "TCL",
+            "CES 2027",
+            "Mini LED",
+            "显示器"
+          ]
+        },
+        {
+          "id": "xerox-shares-rocket-ai-cybersecurity-1225",
+          "title": "120年老牌企业施乐股价飙升110%，投资者押注纸质文件可防范 AI 时代网络攻击",
+          "summary": "面对 AI 驱动的高级网络攻击风险，投资者纷纷将离线纸质档案及 500 年微缩胶片作为数字安全的对冲手段，推动施乐（Xerox）股价单日暴涨 110%。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+          "published_at": "2026-12-24T23:50:00+08:00",
+          "collected_at": "2026-12-25T19:07:36+08:00",
+          "importance": "medium",
+          "tags": [
+            "施乐",
+            "网络安全",
+            "AI",
+            "离线存储"
+          ]
+        },
+        {
+          "id": "mpkbk-announces-four-lans-spring-2027-1225",
+          "title": "赛事方 MPKBK 公布 2027 春季四场线下 LAN 赛程，总决赛奖金高达 10 万美元",
+          "summary": "赛事组织者 MPKBK 官宣了 2027 年春季的四项线下赛事计划，其中包含一站奖金达 10 万美元的巅峰场馆总决赛，并将首次把比赛带到明斯克。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-spring-2027-including-100000-arena-final",
+          "published_at": "2026-12-25T03:30:00+08:00",
+          "collected_at": "2026-12-25T19:07:36+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS电竞",
+            "LAN赛",
+            "赛事新闻"
+          ]
+        },
+        {
+          "id": "game-boy-mp3-cartridge-1225",
+          "title": "开发者推出全新 Game Boy 专用卡带，让1989年经典掌机变身 MP3 播放器",
+          "summary": "日本开发者 nanu 推出一款名为“anyway”的 Game Boy 专用音乐卡带（售价约91美元），成功让这台发布于1989年的传奇掌机摇身一变成为便携 MP3 播放器。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/new-game-boy-cartridge-turns-nintendos-1989-handheld-into-a-mp3-music-player",
+          "published_at": "2026-12-25T18:44:21+08:00",
+          "collected_at": "2026-12-25T19:07:36+08:00",
+          "importance": "medium",
+          "tags": [
+            "Game Boy",
+            "复古硬件",
+            "DIY",
+            "MP3"
+          ]
+        },
+        {
+          "id": "official-huasopeek-joins-legacy-1225",
+          "title": "官方：选手 HUASOPEEK 正式加入 Legacy 战队",
+          "summary": "巴西电竞俱乐部 Legacy 官方宣布新步枪手 HUASOPEEK 正式加盟，完成阵容补强。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 50,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
+          "published_at": "2026-12-24T23:34:00+08:00",
+          "collected_at": "2026-12-25T19:07:36+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS电竞",
+            "转会",
+            "Legacy"
+          ]
+        },
+        {
+          "id": "used-gtx-1650-double-sided-tape-1225",
+          "title": "玩家拆解二手微星 GTX 1650 显卡，赫然发现显存上仅用双面胶“散热”",
+          "summary": "有海外 Redditor 玩家在对二手微星 GeForce GTX 1650 Ventus 进行重新涂抹硅脂时，震惊地发现其显存上贴着的并非导热垫，而是残旧导热垫上的双面胶条。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 48,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+          "published_at": "2026-12-25T04:30:00+08:00",
+          "collected_at": "2026-12-25T19:07:36+08:00",
+          "importance": "medium",
+          "tags": [
+            "显卡",
+            "二手市场",
+            "硬件翻车",
+            "散热"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-25T14-59",
       "generated_at": "2026-12-25T14:59:54+08:00",
@@ -2713,31 +2861,6 @@
       "run_id": "2026-12-22T11-25",
       "generated_at": "2026-12-22T11:25:00+08:00",
       "items": [
-        {
-          "id": "cs-20261220-overdrive-falcons-frozen-spirit",
-          "title": "【爆料】OverDrive 曝 Falcons 拟签下 FaZe 步枪手 frozen，Spirit 拟召回 syph0 替换 zont1x",
-          "summary": "在 Falcons 下放 karrigan 与 kyousuke 并由 NiKo 转任 IGL 后，知名爆料人 OverDrive 透露 Falcons 预计从 FaZe 引进 frozen 补强首发；此外 harumi 与 Professeur 称 Team Spirit 倾向从 Nemiga 租借召回 syph0 顶替 zont1x。",
-          "why_it_matters": "多方顶级爆料人交叉印证冬季转会潮进入深水区，FaZe、Falcons 与 Spirit 三大一线队均面临核心变动。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "OverDrive (X) / Escorenews",
-          "source_tier": "tier1_insider",
-          "signal_score": 84,
-          "confidence": "likely",
-          "url": "https://x.com/ABOverDrive",
-          "published_at": "2026-12-20T18:00:00+08:00",
-          "collected_at": "2026-12-22T11:25:00+08:00",
-          "importance": "high",
-          "tags": [
-            "OverDrive",
-            "Falcons",
-            "frozen",
-            "Spirit",
-            "转会爆料"
-          ]
-        },
         {
           "id": "hw-20261221-gpu-supply-cut-divergence",
           "title": "传 NVIDIA 削减 Q4 至明年初 20%–30% 显卡供应：RTX 5080 稳居 1.35–1.6 万，RX 9070 XT 促销下探 5299 元档",
