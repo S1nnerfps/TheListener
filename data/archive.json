@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-25T19:07:36+08:00",
-  "total_archived": 80,
+  "updated_at": "2026-12-25T22:19:48+08:00",
+  "total_archived": 82,
   "items": [
+    {
+      "id": "trump-ai-chip-export-bill-2026-12-25",
+      "title": "美国总统特朗普将签署严厉的AI芯片及工具出口法案",
+      "summary": "尽管面临经济警告且业内指出该法案可能重创美国经济并引发中国坚决反制，特朗普仍表态将签署该项 sweeping 的AI芯片和工具出口限制法案。",
+      "why_it_matters": "地缘政治与出口管制的进一步加码将直接影响全球半导体供应链格局及相关科技巨头的海外市场布局。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "published_at": "2026-12-25T20:37:27+08:00",
+      "collected_at": "2026-12-25T22:19:48+08:00",
+      "importance": "high",
+      "tags": [
+        "AI芯片",
+        "出口管制",
+        "半导体政策"
+      ]
+    },
+    {
+      "id": "cerebras-ai-chip-lawsuit-2026-12-25",
+      "title": "诉讼称全球最大AI芯片制造商 Cerebras 芯片老化速度远超预期",
+      "summary": "一项最新集体诉讼指控，Cerebras的晶圆级AI芯片在实际运行中的磨损速度远快于其在IPO招股书中的披露，其实际寿命估计仅为1.5至2.5年。",
+      "why_it_matters": "大尺寸晶圆级AI硬件的可靠性与寿命问题遭到质疑，可能对巨额资本投入的数据中心基础设施带来潜在风险。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "published_at": "2026-12-25T20:30:00+08:00",
+      "collected_at": "2026-12-25T22:19:48+08:00",
+      "importance": "high",
+      "tags": [
+        "Cerebras",
+        "AI芯片",
+        "硬件寿命",
+        "诉讼"
+      ]
+    },
     {
       "id": "tcl-sqd-mini-led-ces-2027-1225",
       "title": "TCL 官宣将在 CES 2027 展出全球首款 SQD-Mini LED 显示器",

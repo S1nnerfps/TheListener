@@ -1,7 +1,179 @@
 {
-  "updated_at": "2026-12-25T19:07:36+08:00",
+  "updated_at": "2026-12-25T22:19:48+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-25T22-19",
+      "generated_at": "2026-12-25T22:19:48+08:00",
+      "items": [
+        {
+          "id": "trump-ai-chip-export-bill-2026-12-25",
+          "title": "美国总统特朗普将签署严厉的AI芯片及工具出口法案",
+          "summary": "尽管面临经济警告且业内指出该法案可能重创美国经济并引发中国坚决反制，特朗普仍表态将签署该项 sweeping 的AI芯片和工具出口限制法案。",
+          "why_it_matters": "地缘政治与出口管制的进一步加码将直接影响全球半导体供应链格局及相关科技巨头的海外市场布局。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+          "published_at": "2026-12-25T20:37:27+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "high",
+          "tags": [
+            "AI芯片",
+            "出口管制",
+            "半导体政策"
+          ]
+        },
+        {
+          "id": "cerebras-ai-chip-lawsuit-2026-12-25",
+          "title": "诉讼称全球最大AI芯片制造商 Cerebras 芯片老化速度远超预期",
+          "summary": "一项最新集体诉讼指控，Cerebras的晶圆级AI芯片在实际运行中的磨损速度远快于其在IPO招股书中的披露，其实际寿命估计仅为1.5至2.5年。",
+          "why_it_matters": "大尺寸晶圆级AI硬件的可靠性与寿命问题遭到质疑，可能对巨额资本投入的数据中心基础设施带来潜在风险。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 78,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+          "published_at": "2026-12-25T20:30:00+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "high",
+          "tags": [
+            "Cerebras",
+            "AI芯片",
+            "硬件寿命",
+            "诉讼"
+          ]
+        },
+        {
+          "id": "amd-zen-linux-memory-optimization-2026-12-25",
+          "title": "Linux内核删除67行冗余代码，使AMD Zen 1至Zen 4架构CPU内存操作性能提升达8%",
+          "summary": "即将推出的Linux 7.5内核将包含一项重要补丁，通过优化某些内存管理操作，在未增加新代码的情况下显著提升AMD Zen处理器的运行效率。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+          "published_at": "2026-12-25T19:44:57+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "Linux",
+            "CPU优化",
+            "内核"
+          ]
+        },
+        {
+          "id": "microsoft-paywalls-notepad-paint-ai-2026-12-25",
+          "title": "微软将 Windows 记事本七大AI工具及画图AI图像生成功能纳入 M365 付费订阅",
+          "summary": "微软调整软件策略，Windows 11中的记事本AI辅助工具和画图（Paint）的Image Creator开始强制要求订阅Microsoft 365才能使用。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+          "published_at": "2026-12-25T19:30:00+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "medium",
+          "tags": [
+            "微软",
+            "Windows 11",
+            "AI订阅",
+            "记事本"
+          ]
+        },
+        {
+          "id": "minisforum-ai-accelerator-card-2026-12-25",
+          "title": "铭凡（MINISFORUM）预热单槽设计搭载 96GB 内存的 AI 6000 加速卡",
+          "summary": "继曝光基于 AMD Medusa 和 Intel Nova Lake-H 的迷你主机后，铭凡正进一步开发面向边缘端与AI计算的单槽大容量AI加速卡新品。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/minisforum-teases-single-slot-ai-6000-accelerator-with-96gb-memory",
+          "published_at": "2026-12-25T21:30:28+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "medium",
+          "tags": [
+            "铭凡",
+            "AI加速卡",
+            "硬件预热"
+          ]
+        },
+        {
+          "id": "gmktec-ces-2027-mini-pc-2026-12-25",
+          "title": "GMKtec 官宣 CES 2027 展品阵容：将预览新一代 AMD 迷你主机及旗舰 NEO-X6",
+          "summary": "GMKtec 更新其 CES 2027 展前页面，确认将展示搭载 Ryzen AI Max 388 的 NEO-X3 以及全新游戏旗舰迷你主机 NEO-X6。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/gmktec-confirms-ryzen-ai-max-388-powered-neo-x3-teases-next-gen-amd-mini-pcs-and-neo-x6-gaming-flagship",
+          "published_at": "2026-12-25T20:46:24+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "medium",
+          "tags": [
+            "GMKtec",
+            "迷你主机",
+            "CES 2027",
+            "AMD"
+          ]
+        },
+        {
+          "id": "radeon-vii-factory-plastic-flaw-2026-12-25",
+          "title": "玩家拆解二手 Radeon VII 赫然发现工厂遗留塑料薄膜贴在导热垫上达七年之久",
+          "summary": "有Reddit网友在拆解一块带有完整AMD保修贴纸的二手Radeon VII显卡时，意外发现其VRM导热垫上贴着带有“REMOVE”字样的原厂保护膜。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+          "published_at": "2026-12-25T20:00:00+08:00",
+          "collected_at": "2026-12-25T22:19:48+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "Radeon VII",
+            "显卡趣闻",
+            "硬件翻车"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-25T19-07",
       "generated_at": "2026-12-25T19:07:36+08:00",

@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 19:07 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-25 22:19 (CST)。
 
 
 
@@ -17,6 +17,12 @@
 
 
 
+
+
+## 2026-12-25 22:19 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **美国总统特朗普将签署严厉的AI芯片及工具出口法案**（2026-12-25 · 媒体 · S:85）— 地缘政治与出口管制的进一步加码将直接影响全球半导体供应链格局及相关科技巨头的海外市场布局。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures)
+- **[存储 SSD/HDD]** **诉讼称全球最大AI芯片制造商 Cerebras 芯片老化速度远超预期**（2026-12-25 · 媒体 · S:78）— 大尺寸晶圆级AI硬件的可靠性与寿命问题遭到质疑，可能对巨额资本投入的数据中心基础设施带来潜在风险。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus)
 
 ## 2026-12-25 19:07 同步归档（+1 条）
 
