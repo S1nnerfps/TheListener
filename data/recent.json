@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-26T14:42:07+08:00",
+  "updated_at": "2026-12-26T18:38:53+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-26T18-38",
+      "generated_at": "2026-12-26T18:38:53+08:00",
+      "items": [
+        {
+          "id": "modder-steam-playstation-portal-20261226",
+          "title": "索尼 PlayStation Portal 成功运行 Steam 串流并实现Root权限",
+          "summary": "开发者 scanf 成功在索尼 PlayStation Portal 掌机上实现了 Steam 游戏串流，并在两天后进一步宣布取得了该设备的 root 权限，突破了原厂的系统限制。",
+          "why_it_matters": "开源越狱方案的出现大幅拓展了这款官方限制串流设备的实用场景与可玩性。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
+          "published_at": "2026-12-26T09:12:32+08:00",
+          "collected_at": "2026-12-26T18:38:53+08:00",
+          "importance": "high",
+          "tags": [
+            "PlayStation Portal",
+            "越狱",
+            "Steam",
+            "掌机"
+          ]
+        },
+        {
+          "id": "intel-meta-linux-amd-patch-20261226",
+          "title": "英特尔与 Meta 工程师合作通过 Linux 内核补丁提速旧款 AMD CPU",
+          "summary": "来自 Meta 的 Kiryl Shutsemau 编写并合入了 Linux 核心补丁，在 Intel 工程师 Dave Hansen 的建议下，成功为主流及旧款 AMD CPU 带来了小幅性能提升。",
+          "why_it_matters": "跨厂商大厂工程师的合作优化证明了开源社区在基础性能榨取方面的巨大潜力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 70,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
+          "published_at": "2026-12-26T07:04:27+08:00",
+          "collected_at": "2026-12-26T18:38:53+08:00",
+          "importance": "high",
+          "tags": [
+            "Linux",
+            "AMD",
+            "CPU",
+            "性能优化"
+          ]
+        },
+        {
+          "id": "hlv-top-20-xertion-20261226",
+          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：xertioN 位列第 18 位",
+          "summary": "HLTV 2026 年度选手排行榜继续推进，效力于 MOUZ 等战队的以色列步枪手 xertioN 在转型游戏内指挥（IGL）的情况下依然保持个人竞技水平，连续第三年入选 TOP 20。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46312/top-20-players-of-2026-xertion-18",
+          "published_at": "2026-12-26T00:00:00+08:00",
+          "collected_at": "2026-12-26T18:38:53+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "HLTV",
+            "TOP20",
+            "xertioN"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-26T14-42",
       "generated_at": "2026-12-26T14:42:07+08:00",
@@ -3193,29 +3271,6 @@
           ]
         },
         {
-          "id": "heroic-win-draculan-season-8-20261221",
-          "title": "HEROIC 夺得 DraculaN 第 8 赛季冠军，Snappi 执教首冠收官全年",
-          "summary": "在 Snappi 的指挥下，HEROIC 在 DraculaN 第 8 赛季决赛中夺魁，拿到了他们今年的首座冠军奖杯，为 2026 赛季画上圆满句号。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 60,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46294/heroic-win-draculan-season-8",
-          "published_at": "2026-12-21T18:15:00+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "HEROIC",
-            "赛事冠军"
-          ]
-        },
-        {
           "id": "hooxi-departs-astralis-20261221",
           "title": "【爆料】HooXi 正式离队 Astralis，恢复自由身",
           "summary": "在 Astralis 替补席度过两个月后，指挥 HooXi 现已正式与俱乐部解约，成为自由身选手寻求新下家。",
@@ -3266,29 +3321,6 @@
             "karrigan",
             "Falcons",
             "HLTV专访"
-          ]
-        },
-        {
-          "id": "gacha-20261221-genshin-73-events",
-          "title": "《原神》7.3 上线首周：冰神安娜丝塔夏与达妮卡 UP 进行中，月底解锁「风之歌与花之名」活动送新双手剑",
-          "summary": "7.3「她所眷爱的世界」已于 12 月 16 日上线，当前上半卡池为安娜丝塔夏与达妮卡（附限定武器银昼/春潮），同步实装新周本嵌合海盘兽；12 月底将陆续解锁限时活动「风之歌与花之名」，可免费获取活动双手剑「炎烈狮牙」。",
-          "why_it_matters": "",
-          "category_id": "gacha",
-          "category_name": "二游情报",
-          "subcategory_id": "genshin",
-          "subcategory_name": "原神",
-          "source_name": "米游社 / HoYoLAB",
-          "source_tier": "official",
-          "signal_score": 66,
-          "confidence": "confirmed",
-          "url": "https://www.miyoushe.com/ys/#73-events",
-          "published_at": "2026-12-21T15:00:00+08:00",
-          "collected_at": "2026-12-22T11:25:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "原神7.3",
-            "安娜丝塔夏",
-            "活动福利"
           ]
         }
       ]

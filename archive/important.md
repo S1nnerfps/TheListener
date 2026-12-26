@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 03:01 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 18:38 (CST)。
 
 
 
@@ -20,6 +20,12 @@
 
 
 
+
+
+## 2026-12-26 18:38 同步归档（+2 条）
+
+- **[显卡与二手]** **索尼 PlayStation Portal 成功运行 Steam 串流并实现Root权限**（2026-12-26 · 媒体 · S:72）— 开源越狱方案的出现大幅拓展了这款官方限制串流设备的实用场景与可玩性。 [TechPowerUp](https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal)
+- **[显卡与二手]** **英特尔与 Meta 工程师合作通过 Linux 内核补丁提速旧款 AMD CPU**（2026-12-26 · 媒体 · S:70）— 跨厂商大厂工程师的合作优化证明了开源社区在基础性能榨取方面的巨大潜力。 [TechPowerUp](https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux)
 
 ## 2026-12-26 03:01 同步归档（+1 条）
 

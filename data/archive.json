@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-26T03:01:42+08:00",
-  "total_archived": 84,
+  "updated_at": "2026-12-26T18:38:53+08:00",
+  "total_archived": 86,
   "items": [
+    {
+      "id": "modder-steam-playstation-portal-20261226",
+      "title": "索尼 PlayStation Portal 成功运行 Steam 串流并实现Root权限",
+      "summary": "开发者 scanf 成功在索尼 PlayStation Portal 掌机上实现了 Steam 游戏串流，并在两天后进一步宣布取得了该设备的 root 权限，突破了原厂的系统限制。",
+      "why_it_matters": "开源越狱方案的出现大幅拓展了这款官方限制串流设备的实用场景与可玩性。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
+      "published_at": "2026-12-26T09:12:32+08:00",
+      "collected_at": "2026-12-26T18:38:53+08:00",
+      "importance": "high",
+      "tags": [
+        "PlayStation Portal",
+        "越狱",
+        "Steam",
+        "掌机"
+      ]
+    },
+    {
+      "id": "intel-meta-linux-amd-patch-20261226",
+      "title": "英特尔与 Meta 工程师合作通过 Linux 内核补丁提速旧款 AMD CPU",
+      "summary": "来自 Meta 的 Kiryl Shutsemau 编写并合入了 Linux 核心补丁，在 Intel 工程师 Dave Hansen 的建议下，成功为主流及旧款 AMD CPU 带来了小幅性能提升。",
+      "why_it_matters": "跨厂商大厂工程师的合作优化证明了开源社区在基础性能榨取方面的巨大潜力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 70,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
+      "published_at": "2026-12-26T07:04:27+08:00",
+      "collected_at": "2026-12-26T18:38:53+08:00",
+      "importance": "high",
+      "tags": [
+        "Linux",
+        "AMD",
+        "CPU",
+        "性能优化"
+      ]
+    },
     {
       "id": "modder-turns-xbox-series-s-into-handheld-20261226",
       "title": "极客大神将 Xbox Series S 改造成便携掌机，配备 7 英寸 AMOLED 屏与双 NVMe 固态",
