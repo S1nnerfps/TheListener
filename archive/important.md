@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 18:38 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 21:45 (CST)。
 
 
 
@@ -21,6 +21,12 @@
 
 
 
+
+
+## 2026-12-26 21:45 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **中国工信部标准化稀土违规处罚：超配额超30%面临停产及10倍罚款**（2026-12-26 · 媒体 · S:85）— 作为全球芯片和高科技制造的关键上游原材料，此举将对全球半导体供应链及地缘政治博弈产生深远影响。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply)
+- **[显卡与二手]** **索尼 PlayStation 5 最新系统固件已被宣告越狱**（2026-12-26 · 媒体 · S:75）— 标志着索尼现阶段主流的 PS5 固件防御全面告破，将进一步推动自制系统与相关研究的发展。 [VideoCardz](https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken)
 
 ## 2026-12-26 18:38 同步归档（+2 条）
 

@@ -1,7 +1,203 @@
 {
-  "updated_at": "2026-12-26T18:38:53+08:00",
+  "updated_at": "2026-12-26T21:45:03+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-26T21-45",
+      "generated_at": "2026-12-26T21:45:03+08:00",
+      "items": [
+        {
+          "id": "china-rare-earth-quota-penalties-2026-12-26",
+          "title": "中国工信部标准化稀土违规处罚：超配额超30%面临停产及10倍罚款",
+          "summary": "面对美国芯片出口管制与可能的贸易摩擦，中国工信部进一步严格并标准化稀土配额管理，严厉打击场外违规供应链。",
+          "why_it_matters": "作为全球芯片和高科技制造的关键上游原材料，此举将对全球半导体供应链及地缘政治博弈产生深远影响。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+          "published_at": "2026-12-26T21:30:00+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "high",
+          "tags": [
+            "稀土",
+            "半导体",
+            "供应链",
+            "政策"
+          ]
+        },
+        {
+          "id": "ps5-latest-firmware-jailbroken-2026-12-26",
+          "title": "索尼 PlayStation 5 最新系统固件已被宣告越狱",
+          "summary": "PS5 黑客与开发者社区近日宣布，越狱方案已正式支持全部 14.xx 系列固件版本，其中包括索尼此前推送的最新 14.42 更新。",
+          "why_it_matters": "标志着索尼现阶段主流的 PS5 固件防御全面告破，将进一步推动自制系统与相关研究的发展。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
+          "published_at": "2026-12-26T18:52:39+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "high",
+          "tags": [
+            "PlayStation 5",
+            "越狱",
+            "固件安全"
+          ]
+        },
+        {
+          "id": "linux-kernel-zen-cpu-memory-optimization-2026-12-26",
+          "title": "Linux 内核移除 67 行冗余代码，大幅提升多代 AMD Ryzen 内存操作性能",
+          "summary": "Linux 7.5 更新通过精简代码减少了旧款 AMD CPU 在执行 Safe RET 时的性能开销，使 Zen 1 至 Zen 4 架构处理器的内存操作效率获得显著提升。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/multiple-amd-ryzen-generations-get-faster-memory-operations-by-removing-67-lines-of-linux-code",
+          "published_at": "2026-12-26T16:58:11+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "Linux",
+            "AMD",
+            "CPU",
+            "性能优化"
+          ]
+        },
+        {
+          "id": "mpkbk-spring-2027-lans-announcement-2026-12-26",
+          "title": "赛事方 MPKBK 公布 2027 春季四场线下 LAN 赛事安排",
+          "summary": "赛事组织方 MPKBK 正式公布了 2027 年春季的四场线下 LAN 赛程，其中包括总决赛奖金高达 10 万美元的巅峰对决，并首次将明斯克纳入巡回站点。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
+          "published_at": "2026-12-25T03:30:00+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS电竞",
+            "LAN赛事",
+            "MPKBK"
+          ]
+        },
+        {
+          "id": "nvidia-engineer-rejects-open-iov-driver-2026-12-26",
+          "title": "英伟达工程师公开拒绝开源 Linux 内核 GPU 共享驱动，痛斥其为“大模型胡言乱语”",
+          "summary": "针对 Open-IOV 社区提交的 GeForce 卡内核级 GPU 共享驱动提案，维护人员 Alexandre Courbot 直接予以拒绝，并指出邮件内容毫无逻辑、属于 AI 生成的垃圾文本。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 64,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+          "published_at": "2026-12-26T20:15:00+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "NVIDIA",
+            "Linux",
+            "驱动",
+            "开源社区"
+          ]
+        },
+        {
+          "id": "tcl-sqd-mini-led-monitor-ces-2027-2026-12-26",
+          "title": "TCL 官宣将于 1 月 CES 2027 展出全球首款 SQD-Mini LED 显示器",
+          "summary": "TCL 公布了 CES 2027 展品阵容，其中包含号称全球首款采用 SQD-Mini LED 技术的显示器产品，具体规格参数将在展会期间正式揭晓。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
+          "published_at": "2026-12-26T06:30:43+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "TCL",
+            "Mini LED",
+            "显示器",
+            "CES 2027"
+          ]
+        },
+        {
+          "id": "game-boy-mp3-player-kickstarter-2026-12-26",
+          "title": "【热议】开发者推出 Game Boy 专用 MP3 音乐播放器卡带登陆 Kickstarter",
+          "summary": "这款售价 99 美元的“Anyway”卡带能将老牌 1989 年掌机变身随身听，内置 3.5mm 耳机孔、microSD 卡槽、专辑封面显示及节奏匹配小游戏。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "likely",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+          "published_at": "2026-12-26T20:40:00+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "Game Boy",
+            "复古硬件",
+            "Kickstarter",
+            "MP3"
+          ]
+        },
+        {
+          "id": "snapmaker-3d-printer-doom3-2026-12-26",
+          "title": "玩出新花样：极客将 Snapmaker 3D 打印机改装流畅运行《毁灭战士 3》",
+          "summary": "开发者通过固件修改，利用 3D 打印机内置的 ARM Mali-G52 GPU 与 480x320 触控屏成功以 30 FPS 运行《毁灭战士 3》，甚至支持通过 USB 连接手柄游玩《雷神之锤 3》和《暗黑破坏神》。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-con",
+          "published_at": "2026-12-26T19:00:00+08:00",
+          "collected_at": "2026-12-26T21:45:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "3D打印机",
+            "硬件整活",
+            "Doom 3",
+            "极客改装"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-26T18-38",
       "generated_at": "2026-12-26T18:38:53+08:00",
@@ -3292,35 +3488,6 @@
             "HooXi",
             "Astralis",
             "转会"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-22T11-25",
-      "generated_at": "2026-12-22T11:25:00+08:00",
-      "items": [
-        {
-          "id": "cs-20261221-karrigan-hltv-interview",
-          "title": "被 Falcons 下放后首访：36 岁老将 karrigan 向 HLTV 表态仍强烈渴望继续征战一线赛场",
-          "summary": "12 月 21 日 karrigan 在离开 Falcons 首发后首次接受 HLTV 专访，复盘新加坡 Major 期间的磨合困境，并明确否认退役传闻，表示仍有强烈意愿继续作为选手征战顶级赛场。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV / BO3.gg",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news?q=karrigan-interview",
-          "published_at": "2026-12-21T20:00:00+08:00",
-          "collected_at": "2026-12-22T11:25:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "karrigan",
-            "Falcons",
-            "HLTV专访"
           ]
         }
       ]

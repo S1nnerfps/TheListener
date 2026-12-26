@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-26T18:38:53+08:00",
-  "total_archived": 86,
+  "updated_at": "2026-12-26T21:45:03+08:00",
+  "total_archived": 88,
   "items": [
+    {
+      "id": "china-rare-earth-quota-penalties-2026-12-26",
+      "title": "中国工信部标准化稀土违规处罚：超配额超30%面临停产及10倍罚款",
+      "summary": "面对美国芯片出口管制与可能的贸易摩擦，中国工信部进一步严格并标准化稀土配额管理，严厉打击场外违规供应链。",
+      "why_it_matters": "作为全球芯片和高科技制造的关键上游原材料，此举将对全球半导体供应链及地缘政治博弈产生深远影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+      "published_at": "2026-12-26T21:30:00+08:00",
+      "collected_at": "2026-12-26T21:45:03+08:00",
+      "importance": "high",
+      "tags": [
+        "稀土",
+        "半导体",
+        "供应链",
+        "政策"
+      ]
+    },
+    {
+      "id": "ps5-latest-firmware-jailbroken-2026-12-26",
+      "title": "索尼 PlayStation 5 最新系统固件已被宣告越狱",
+      "summary": "PS5 黑客与开发者社区近日宣布，越狱方案已正式支持全部 14.xx 系列固件版本，其中包括索尼此前推送的最新 14.42 更新。",
+      "why_it_matters": "标志着索尼现阶段主流的 PS5 固件防御全面告破，将进一步推动自制系统与相关研究的发展。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
+      "published_at": "2026-12-26T18:52:39+08:00",
+      "collected_at": "2026-12-26T21:45:03+08:00",
+      "importance": "high",
+      "tags": [
+        "PlayStation 5",
+        "越狱",
+        "固件安全"
+      ]
+    },
     {
       "id": "modder-steam-playstation-portal-20261226",
       "title": "索尼 PlayStation Portal 成功运行 Steam 串流并实现Root权限",
