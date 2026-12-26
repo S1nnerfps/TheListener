@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 21:45 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 23:54 (CST)。
 
 
 
@@ -22,6 +22,13 @@
 
 
 
+
+
+## 2026-12-26 23:54 同步归档（+3 条）
+
+- **[存储 SSD/HDD]** **三星 32 寸 Odyssey G8 4K 240Hz QD-OLED 游戏显示器大降价：立减 420 美元史低售 679 美元**（2026-12-26 · 媒体 · S:75）— 高端旗舰 OLED 价格显著杀入 700 美元档，对追求高刷与顶级画质的 PC 玩家极具价格诱惑。 [Tom's Hardware](https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price)
+- **[显卡与二手]** **索尼 PlayStation Portal 在最新越狱固件下成功运行 Steam Link 串流**（2026-12-26 · 媒体 · S:72）— 标志着索尼官方限定用途的封闭式掌机在被破解后，展现出强大的第三方跨平台游戏扩展潜力。 [VideoCardz](https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware)
+- **[模型与发布]** **AI 创业公司将 264 亿参数推理模型极致压缩至 4.8GB 文件**（2026-12-26 · 媒体 · S:70）— 大语言模型端侧轻量化压缩技术迎来突破，显著降低了运行大参数推理模型的硬件门槛。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops)
 
 ## 2026-12-26 21:45 同步归档（+2 条）
 

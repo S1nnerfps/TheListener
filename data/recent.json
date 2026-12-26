@@ -1,7 +1,174 @@
 {
-  "updated_at": "2026-12-26T21:45:03+08:00",
+  "updated_at": "2026-12-26T23:54:43+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-26T23-54",
+      "generated_at": "2026-12-26T23:54:43+08:00",
+      "items": [
+        {
+          "id": "samsung-odyssey-g8-sale-20261226",
+          "title": "三星 32 寸 Odyssey G8 4K 240Hz QD-OLED 游戏显示器大降价：立减 420 美元史低售 679 美元",
+          "summary": "三星热门的高端 32 英寸 Odyssey G8 OLED 游戏显示器迎来 38% 的罕见大幅折扣，现价仅需 679.99 美元，成为追求极高性能与画质玩家的绝佳升级时机。",
+          "why_it_matters": "高端旗舰 OLED 价格显著杀入 700 美元档，对追求高刷与顶级画质的 PC 玩家极具价格诱惑。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+          "published_at": "2026-12-26T23:30:00+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "high",
+          "tags": [
+            "三星",
+            "OLED显示器",
+            "降价促销"
+          ]
+        },
+        {
+          "id": "playstation-portal-steam-link-20261226",
+          "title": "索尼 PlayStation Portal 在最新越狱固件下成功运行 Steam Link 串流",
+          "summary": "在近期曝光的越狱方案与 qLiteOut 类似项目的推动下，索尼掌机 PlayStation Portal 成功在最新固件上运行 Steam Link，为其扩展至 PC 游戏串流生态打开了大门。",
+          "why_it_matters": "标志着索尼官方限定用途的封闭式掌机在被破解后，展现出强大的第三方跨平台游戏扩展潜力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
+          "published_at": "2026-12-26T23:18:11+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "high",
+          "tags": [
+            "PlayStation Portal",
+            "越狱",
+            "Steam Link"
+          ]
+        },
+        {
+          "id": "fermion-neutrino-2-ai-model-20261226",
+          "title": "AI 创业公司将 264 亿参数推理模型极致压缩至 4.8GB 文件",
+          "summary": "Fermion Research 推出的 Neutrino-2 模型成功将 Inkling 2 Mini 压缩至 4.8GB，使其能够在无风扇的 MacBook Air 及 8GB 显存英伟达 GPU 上流畅运行。",
+          "why_it_matters": "大语言模型端侧轻量化压缩技术迎来突破，显著降低了运行大参数推理模型的硬件门槛。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 70,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "published_at": "2026-12-26T22:00:00+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "high",
+          "tags": [
+            "大模型压缩",
+            "端侧AI",
+            "推理模型"
+          ]
+        },
+        {
+          "id": "macos-on-raspberry-pi-5-20261226",
+          "title": "极客开源项目实现 macOS 27 在树莓派 5 上通过单命令原生运行",
+          "summary": "开源工具 Project Malum 和 Pectin 借助定制的 Metal 图形驱动程序与 kernelcache 翻译技术，让树莓派 5 等设备无需模拟即可直接安装和运行 macOS 27.2.1。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+          "published_at": "2026-12-26T22:30:00+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "medium",
+          "tags": [
+            "树莓派5",
+            "macOS",
+            "开源极客"
+          ]
+        },
+        {
+          "id": "ps5-windows-11-geekbench-20261226",
+          "title": "PlayStation 5 硬件运行 Windows 11 在 Geekbench 7 Vulkan 测试中比肩 RTX 4060",
+          "summary": "随着 PSWloader 等项目的推进，在 Windows 11 下运行的 PS5 硬件展现出强劲性能，其实际图形测试表现与主流的 GeForce RTX 4060 显卡不相上下。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/playstation-5-hardware-running-windows-11-matches-geforce-rtx-4060-in-geekbench-7-vulkan-test",
+          "published_at": "2026-12-26T21:45:45+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "medium",
+          "tags": [
+            "PS5",
+            "Windows 11",
+            "性能测试"
+          ]
+        },
+        {
+          "id": "hlvt-top-20-xertion-20261226",
+          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：xertioN 荣膺第 18 位",
+          "summary": "HLTV 正式揭晓 2026 年度最佳选手排名的第 18 位获得者——以色列步枪手 xertioN 在兼任队内指挥（IGL）的同时保持了极高的个人稳定性，连续第三年入选该榜单。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46313/top-20-players-of-2026-xertion-18",
+          "published_at": "2026-12-26T00:00:00+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "HLTV",
+            "电竞选手"
+          ]
+        },
+        {
+          "id": "thermalright-gpu-bracket-lcd-20261226",
+          "title": "利民推出自带 4.58 英寸 LCD 屏的显卡防下垂支架",
+          "summary": "硬件厂商利民（Thermalright）推出了一款名为 GPU Bracket LCD 4.58 的创新显卡支架，不仅具备基础支撑功能，还额外内嵌了一块 4.58 英寸的显示屏幕。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not",
+          "published_at": "2026-12-26T07:38:42+08:00",
+          "collected_at": "2026-12-26T23:54:43+08:00",
+          "importance": "medium",
+          "tags": [
+            "利民",
+            "显卡支架",
+            "硬件配件"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-26T21-45",
       "generated_at": "2026-12-26T21:45:03+08:00",
@@ -3350,29 +3517,6 @@
       "generated_at": "2026-12-22T18:49:39+08:00",
       "items": [
         {
-          "id": "openai-voyager-release-20261221",
-          "title": "OpenAI 推出全新 Voyager 项目，赋能企业与研究者攻克 AI 长期难题",
-          "summary": "OpenAI 发布全新项目 Voyager，旨在为企业与研究人员提供突破性的 AI 能力访问权限，以解决行业长久以来的技术顽疾并实现前所未有的成果。",
-          "why_it_matters": "标志着 OpenAI 在面向企业级复杂问题解决与深层技术落地方面迈出了重要一步。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI News",
-          "source_tier": "official",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://openai.com/index/voyager",
-          "published_at": "2026-12-21T22:00:00+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "high",
-          "tags": [
-            "OpenAI",
-            "Voyager",
-            "AI能力"
-          ]
-        },
-        {
           "id": "asus-rog-oled-ces-2027-20261222",
           "title": "华硕官宣 CES 2027 五款 ROG OLED 游戏显示器阵容：最高达 750Hz 与 1800 尼特",
           "summary": "华硕 ROG 正式确认了将在 CES 2027 上展出的五款全新 OLED 游戏显示器，主打三模 RGB QD-OLED、最高 750Hz 超高刷新率及 1800 尼特峰值亮度。",
@@ -3394,29 +3538,6 @@
             "ROG",
             "OLED显示器",
             "CES2027"
-          ]
-        },
-        {
-          "id": "linux-7-4-release-amd-hdmi-20261221",
-          "title": "Linux 7.4 正式发布：默认启用 AMD Radeon HDMI 2.1 支持",
-          "summary": "Linux 7.4 作为 2026 年最后一次重大内核更新正式推出。新版本默认开启了 AMD Radeon 的 HDMI 2.1 FRL 支持，用户无需再手动启用。",
-          "why_it_matters": "彻底解决了长期以来 Linux 桌面端 AMD 显卡用户使用 HDMI 2.1 高刷显示器的痛点。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 70,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/linux-7-4-officially-released-with-amd-radeon-hdmi-2-1-support-enabled-by-default",
-          "published_at": "2026-12-21T22:01:05+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "high",
-          "tags": [
-            "Linux",
-            "AMD",
-            "HDMI 2.1"
           ]
         },
         {
@@ -3464,30 +3585,6 @@
             "STALKER",
             "光线追踪",
             "DLSS"
-          ]
-        },
-        {
-          "id": "hooxi-departs-astralis-20261221",
-          "title": "【爆料】HooXi 正式离队 Astralis，恢复自由身",
-          "summary": "在 Astralis 替补席度过两个月后，指挥 HooXi 现已正式与俱乐部解约，成为自由身选手寻求新下家。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "likely",
-          "url": "https://www.hltv.org/news/46295/hooxi-departs-astralis",
-          "published_at": "2026-12-21T21:48:00+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "HooXi",
-            "Astralis",
-            "转会"
           ]
         }
       ]

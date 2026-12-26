@@ -1,7 +1,76 @@
 {
-  "updated_at": "2026-12-26T21:45:03+08:00",
-  "total_archived": 88,
+  "updated_at": "2026-12-26T23:54:43+08:00",
+  "total_archived": 91,
   "items": [
+    {
+      "id": "samsung-odyssey-g8-sale-20261226",
+      "title": "三星 32 寸 Odyssey G8 4K 240Hz QD-OLED 游戏显示器大降价：立减 420 美元史低售 679 美元",
+      "summary": "三星热门的高端 32 英寸 Odyssey G8 OLED 游戏显示器迎来 38% 的罕见大幅折扣，现价仅需 679.99 美元，成为追求极高性能与画质玩家的绝佳升级时机。",
+      "why_it_matters": "高端旗舰 OLED 价格显著杀入 700 美元档，对追求高刷与顶级画质的 PC 玩家极具价格诱惑。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+      "published_at": "2026-12-26T23:30:00+08:00",
+      "collected_at": "2026-12-26T23:54:43+08:00",
+      "importance": "high",
+      "tags": [
+        "三星",
+        "OLED显示器",
+        "降价促销"
+      ]
+    },
+    {
+      "id": "playstation-portal-steam-link-20261226",
+      "title": "索尼 PlayStation Portal 在最新越狱固件下成功运行 Steam Link 串流",
+      "summary": "在近期曝光的越狱方案与 qLiteOut 类似项目的推动下，索尼掌机 PlayStation Portal 成功在最新固件上运行 Steam Link，为其扩展至 PC 游戏串流生态打开了大门。",
+      "why_it_matters": "标志着索尼官方限定用途的封闭式掌机在被破解后，展现出强大的第三方跨平台游戏扩展潜力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
+      "published_at": "2026-12-26T23:18:11+08:00",
+      "collected_at": "2026-12-26T23:54:43+08:00",
+      "importance": "high",
+      "tags": [
+        "PlayStation Portal",
+        "越狱",
+        "Steam Link"
+      ]
+    },
+    {
+      "id": "fermion-neutrino-2-ai-model-20261226",
+      "title": "AI 创业公司将 264 亿参数推理模型极致压缩至 4.8GB 文件",
+      "summary": "Fermion Research 推出的 Neutrino-2 模型成功将 Inkling 2 Mini 压缩至 4.8GB，使其能够在无风扇的 MacBook Air 及 8GB 显存英伟达 GPU 上流畅运行。",
+      "why_it_matters": "大语言模型端侧轻量化压缩技术迎来突破，显著降低了运行大参数推理模型的硬件门槛。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 70,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "published_at": "2026-12-26T22:00:00+08:00",
+      "collected_at": "2026-12-26T23:54:43+08:00",
+      "importance": "high",
+      "tags": [
+        "大模型压缩",
+        "端侧AI",
+        "推理模型"
+      ]
+    },
     {
       "id": "china-rare-earth-quota-penalties-2026-12-26",
       "title": "中国工信部标准化稀土违规处罚：超配额超30%面临停产及10倍罚款",
