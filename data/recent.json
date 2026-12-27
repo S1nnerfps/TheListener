@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-27T21:59:47+08:00",
+  "updated_at": "2026-12-28T00:38:16+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-28T00-38",
+      "generated_at": "2026-12-28T00:38:16+08:00",
+      "items": [
+        {
+          "id": "nvidia-frontier-model-strategy-20261227",
+          "title": "传英伟达计划转型为前沿 AI 模型公司并直接出租算力硬件",
+          "summary": "最新报道显示，英伟达未来计划涉足前沿 AI 模型领域，通过直接出租自研 AI 硬件及长期监控芯片来获取巨额经常性收入，此举或将使其与现有的顶级云厂商及客户形成直接竞争。",
+          "why_it_matters": "英伟达若正式下场做前沿大模型并切入算力租赁市场，将彻底颠覆现有的 AI 行业生态与云计算竞争格局。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "likely",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "published_at": "2026-12-27T22:00:00+08:00",
+          "collected_at": "2026-12-28T00:38:16+08:00",
+          "importance": "high",
+          "tags": [
+            "英伟达",
+            "AI模型",
+            "算力租赁",
+            "行业变局"
+          ]
+        },
+        {
+          "id": "asus-server-motherboard-copper-cables-20261227",
+          "title": "华硕推出全新服务器主板：彻底取消板载 PCIe 插槽，全面改用铜缆直连",
+          "summary": "华硕发布面向下一代 AMD EPYC 平台的服务器主板，创新性地通过 MCIO 和 MXIO 铜缆连接器直接路由 192 条 PCIe 6.0 通道，完全抛弃了传统的板载 PCIe 插槽设计。",
+          "why_it_matters": "标志着高密度服务器在应对极高 PCIe 信号传输带宽时，正加速转向更稳定高效的铜缆直连（Coaxial/Copper）方案。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 78,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+          "published_at": "2026-12-27T23:20:00+08:00",
+          "collected_at": "2026-12-28T00:38:16+08:00",
+          "importance": "high",
+          "tags": [
+            "华硕",
+            "服务器主板",
+            "PCIe 6.0",
+            "铜缆直连"
+          ]
+        },
+        {
+          "id": "wicadia-hltv-top20-20261227",
+          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：Wicadia 荣膺第 16 位",
+          "summary": "凭借全年稳健的赛场发挥以及四次夺得 EVP 奖项的出色表现，Wicadia 职业生涯首次成功入选 HLTV 年度前二十名选手榜单。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
+          "published_at": "2026-12-28T00:00:00+08:00",
+          "collected_at": "2026-12-28T00:38:16+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "HLTV",
+            "TOP 20",
+            "Wicadia"
+          ]
+        },
+        {
+          "id": "ps5-homebrew-displayport-usb-c-20261227",
+          "title": "【热议】PS5 自制固件实现通过前置 USB-C 端口原生输出 DisplayPort 信号",
+          "summary": "极客通过 PS5 自制固件成功解锁了前置 USB-C 端口的 DisplayPort 握手限制，允许用户连接除 VR 头显之外的各种自定义显示适配器和第三方设备。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "community_hot",
+          "signal_score": 62,
+          "confidence": "likely",
+          "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+          "published_at": "2026-12-27T23:40:00+08:00",
+          "collected_at": "2026-12-28T00:38:16+08:00",
+          "importance": "medium",
+          "tags": [
+            "PS5",
+            "自制固件",
+            "USB-C",
+            "DisplayPort"
+          ]
+        },
+        {
+          "id": "xbox-series-s-pocket-handheld-gta-vi-20261227",
+          "title": "【热议】极客成功将 Xbox Series S 浓缩改造为可流畅运行 GTA VI 的口袋掌机",
+          "summary": "国外硬件爱好者的最新整活项目：将 Xbox Series S 核心硬件成功塞进了一台配备 7 英寸 1080P AMOLED 屏幕和双 NVMe SSD 的便携掌机壳体中。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "community_hot",
+          "signal_score": 60,
+          "confidence": "likely",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+          "published_at": "2026-12-27T23:00:00+08:00",
+          "collected_at": "2026-12-28T00:38:16+08:00",
+          "importance": "medium",
+          "tags": [
+            "Xbox Series S",
+            "掌机改装",
+            "整活",
+            "GTA VI"
+          ]
+        },
+        {
+          "id": "windows-31-source-code-leak-20261227",
+          "title": "【爆料】34 年前微软 Windows 3.1 源代码意外泄露，内含趣味彩蛋与名人八卦",
+          "summary": "尘封 34 年的 Windows 3.1 源代码在网络流出，代码注释中不仅包含早期开发者写下的各类笑话，还夹杂了关于比尔·盖茨、加布·纽威尔（Gaben）以及唐纳德·特朗普的早期八卦内容。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "rumor",
+          "signal_score": 58,
+          "confidence": "unconfirmed",
+          "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+          "published_at": "2026-12-27T22:35:00+08:00",
+          "collected_at": "2026-12-28T00:38:16+08:00",
+          "importance": "medium",
+          "tags": [
+            "Windows 3.1",
+            "源代码泄露",
+            "微软",
+            "彩蛋"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-27T21-59",
       "generated_at": "2026-12-27T21:59:47+08:00",
@@ -3422,30 +3572,6 @@
           ]
         },
         {
-          "id": "asrock-b760-ddr4-pcie5-motherboards-20261223",
-          "title": "华擎发布两款兼顾 DDR4 内存与 PCIe 5.0 的 B760 主板",
-          "summary": "尽管 LGA1700 平台已近生命周期尾声，华擎仍逆势推出两款支持 DDR4 内存同时带有 PCIe 5.0 显卡插槽的 B760 主板，为主流预算用户提供高性价比过渡方案。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 52,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/asrock-launches-asrock-b760-motherboards-with-ddr4-and-pcie-5-0-support",
-          "published_at": "2026-12-23T00:12:26+08:00",
-          "collected_at": "2026-12-23T14:34:29+08:00",
-          "importance": "medium",
-          "tags": [
-            "华擎",
-            "主板",
-            "DDR4",
-            "PCIe 5.0"
-          ]
-        },
-        {
           "id": "hltv-short-news-week-49-20261223",
           "title": "HLTV 发布第 49 周反恐精英短讯汇总",
           "summary": "HLTV 官方带来了反恐精英电竞圈的最新一周精选简讯，涵盖多支战队的人员微调、赛事传闻及选手动态。",
@@ -3496,30 +3622,6 @@
             "OpenAI",
             "金融科技",
             "GPT-6.3"
-          ]
-        },
-        {
-          "id": "phison-post-quantum-ssd-controllers-20261222",
-          "title": "群联为主流 E28 及 E37T PCIe 5.0 SSD 控制器引入 NSA 级后量子密码学",
-          "summary": "群联宣布在其量产的主流 E28 和 E37T PCIe 5.0 固态硬盘控制器中，率先集成国家安全局（NSA）级别的后量子密码学技术，防范未来量子计算攻击。",
-          "why_it_matters": "消费级存储控制器迈入后量子安全时代的重要技术节点。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 72,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
-          "published_at": "2026-12-22T22:40:00+08:00",
-          "collected_at": "2026-12-23T03:38:52+08:00",
-          "importance": "high",
-          "tags": [
-            "群联",
-            "SSD",
-            "后量子加密",
-            "PCIe 5.0"
           ]
         },
         {
@@ -3621,108 +3723,6 @@
             "GPU漏洞",
             "侧信道攻击",
             "浏览器隐私"
-          ]
-        },
-        {
-          "id": "linux-7-5-usb-performance-fix-20261222",
-          "title": "Linux 7.5 内核将低成本 USB 闪存盘写入速度提升最高达 3 倍",
-          "summary": "Linux 7.5 引入了一项关键内核补丁，彻底修复了多年来困扰 FAT32 挂载 USB 3.0 U 盘的写入速度减半顽疾。该修复由开发者借助 AI 辅助工作流成功攻克，将大幅改善廉价闪存盘在 Linux 系统下的文件传输效率。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
-          "published_at": "2026-12-22T23:40:00+08:00",
-          "collected_at": "2026-12-23T01:14:51+08:00",
-          "importance": "medium",
-          "tags": [
-            "Linux",
-            "内核更新",
-            "USB性能",
-            "开源开发"
-          ]
-        },
-        {
-          "id": "lg-gram-pro-2027-panther-lake-20261222",
-          "title": "LG 官宣 2027 款 gram Pro 笔记本：搭载英特尔 Panther Lake 与 16 英寸 OLED 屏，机身仅重 990 克",
-          "summary": "LG 在 CES 2027 前夕发布全新 16 英寸 gram Pro AI 笔记本，在极致轻量化（990克机身）的同时引入英特尔 Panther Lake 处理器及高品质 OLED 屏幕。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/lg-gram-pro-2027-features-a-990g-chassis-16-inch-oled-and-intel-panther-lake",
-          "published_at": "2026-12-22T23:15:37+08:00",
-          "collected_at": "2026-12-23T01:14:51+08:00",
-          "importance": "medium",
-          "tags": [
-            "LG",
-            "笔记本",
-            "Intel",
-            "PantherLake",
-            "OLED"
-          ]
-        },
-        {
-          "id": "hltv-9z-ivz-roster-20261222",
-          "title": "【爆料】HLTV：9z 敲定阵容最后一块拼图，签下前 ShindeN 狙击手 ivz",
-          "summary": "据 HLTV 报道，南美战队 9z 即将完成 2027 赛季的阵容构建，前 ShindeN 的天才狙击手 ivz 将作为最后一位成员加盟，填补此前 HUASOPEEK 与 history 离队后的空缺。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "tier1_insider",
-          "signal_score": 55,
-          "confidence": "likely",
-          "url": "https://www.hltv.org/news/46299/media-9z-to-complete-roster-with-ivz",
-          "published_at": "2026-12-22T23:52:00+08:00",
-          "collected_at": "2026-12-23T01:14:51+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "转会期",
-            "9z",
-            "电竞"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-22T22-39",
-      "generated_at": "2026-12-22T22:39:00+08:00",
-      "items": [
-        {
-          "id": "staehr-departs-astralis-20261222",
-          "title": "【爆料】Staehr 将离开 Astralis，其最后一战锁定 PGL 布加勒斯特",
-          "summary": "据 HLTV 报道，丹麦选手 Staehr 即将告别 Astralis 战队，并将在即将到来的 PGL 布加勒斯特赛事中完成其在队伍的最后一次亮相。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "likely",
-          "url": "https://www.hltv.org/news/46298/staehr-departs-astralis",
-          "published_at": "2026-12-22T22:21:00+08:00",
-          "collected_at": "2026-12-22T22:39:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "Astralis",
-            "转会"
           ]
         }
       ]

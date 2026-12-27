@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-27 21:59 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 00:38 (CST)。
 
 
 
@@ -26,6 +26,12 @@
 
 
 
+
+
+## 2026-12-28 00:38 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **传英伟达计划转型为前沿 AI 模型公司并直接出租算力硬件**（2026-12-27 · 媒体 · S:85）— 英伟达若正式下场做前沿大模型并切入算力租赁市场，将彻底颠覆现有的 AI 行业生态与云计算竞争格局。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers)
+- **[存储 SSD/HDD]** **华硕推出全新服务器主板：彻底取消板载 PCIe 插槽，全面改用铜缆直连**（2026-12-27 · 媒体 · S:78）— 标志着高密度服务器在应对极高 PCIe 信号传输带宽时，正加速转向更稳定高效的铜缆直连（Coaxial/Copper）方案。 [Tom's Hardware](https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead)
 
 ## 2026-12-27 21:59 同步归档（+2 条）
 

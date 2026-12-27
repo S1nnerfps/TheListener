@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-27T21:59:47+08:00",
-  "total_archived": 95,
+  "updated_at": "2026-12-28T00:38:16+08:00",
+  "total_archived": 97,
   "items": [
+    {
+      "id": "nvidia-frontier-model-strategy-20261227",
+      "title": "传英伟达计划转型为前沿 AI 模型公司并直接出租算力硬件",
+      "summary": "最新报道显示，英伟达未来计划涉足前沿 AI 模型领域，通过直接出租自研 AI 硬件及长期监控芯片来获取巨额经常性收入，此举或将使其与现有的顶级云厂商及客户形成直接竞争。",
+      "why_it_matters": "英伟达若正式下场做前沿大模型并切入算力租赁市场，将彻底颠覆现有的 AI 行业生态与云计算竞争格局。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "likely",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "published_at": "2026-12-27T22:00:00+08:00",
+      "collected_at": "2026-12-28T00:38:16+08:00",
+      "importance": "high",
+      "tags": [
+        "英伟达",
+        "AI模型",
+        "算力租赁",
+        "行业变局"
+      ]
+    },
+    {
+      "id": "asus-server-motherboard-copper-cables-20261227",
+      "title": "华硕推出全新服务器主板：彻底取消板载 PCIe 插槽，全面改用铜缆直连",
+      "summary": "华硕发布面向下一代 AMD EPYC 平台的服务器主板，创新性地通过 MCIO 和 MXIO 铜缆连接器直接路由 192 条 PCIe 6.0 通道，完全抛弃了传统的板载 PCIe 插槽设计。",
+      "why_it_matters": "标志着高密度服务器在应对极高 PCIe 信号传输带宽时，正加速转向更稳定高效的铜缆直连（Coaxial/Copper）方案。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "published_at": "2026-12-27T23:20:00+08:00",
+      "collected_at": "2026-12-28T00:38:16+08:00",
+      "importance": "high",
+      "tags": [
+        "华硕",
+        "服务器主板",
+        "PCIe 6.0",
+        "铜缆直连"
+      ]
+    },
     {
       "id": "samsung-1100hz-qd-oled-ces-2027",
       "title": "三星 Display 将于 CES 2027 展出全球首款 1100Hz 超高刷新率 QD-OLED 显示器",
