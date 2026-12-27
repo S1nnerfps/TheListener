@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-27T18:44:03+08:00",
-  "total_archived": 93,
+  "updated_at": "2026-12-27T21:59:47+08:00",
+  "total_archived": 95,
   "items": [
+    {
+      "id": "samsung-1100hz-qd-oled-ces-2027",
+      "title": "三星 Display 将于 CES 2027 展出全球首款 1100Hz 超高刷新率 QD-OLED 显示器",
+      "summary": "三星 Display 官宣将在 1 月举行的 CES 2027 展会上推出全新 QD-OLED 显示器阵容，其中包括业界首款刷新率高达每秒 1100 次（1100Hz）的 27 英寸显示面板。",
+      "why_it_matters": "显示器刷新率突破千赫兹大关，将对电竞及超高帧率显示技术产生颠覆性影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+      "published_at": "2026-12-27T19:47:43+08:00",
+      "collected_at": "2026-12-27T21:59:47+08:00",
+      "importance": "high",
+      "tags": [
+        "三星",
+        "QD-OLED",
+        "显示器",
+        "CES 2027"
+      ]
+    },
+    {
+      "id": "modders-break-windows-11-cpu-requirement-2026-12",
+      "title": "极客开发者成功破解 Windows 11“不可逾越”的 CPU 限制，支持酷睿 2 双核等老平台",
+      "summary": "通过全新的 WinPOPBit 1.1 补丁工具，极客成功实现了在 AMD 速龙 64、英特尔酷睿 2 双核及初代 64 位奔腾 4 等老旧 CPU 上通过指令模拟无痛引导运行 Windows 11。",
+      "why_it_matters": "大幅扩展了 Windows 11 的硬件兼容边界，让大批淘汰老机焕发新生。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+      "published_at": "2026-12-27T20:20:00+08:00",
+      "collected_at": "2026-12-27T21:59:47+08:00",
+      "importance": "high",
+      "tags": [
+        "Windows 11",
+        "极客整活",
+        "CPU兼容",
+        "开源破解"
+      ]
+    },
     {
       "id": "samsung-31-5-inch-5k-qd-oled-2026-12-27",
       "title": "三星官宣 31.5 英寸 5K QD-OLED 面板，计划 2027 年下半年量产上市",

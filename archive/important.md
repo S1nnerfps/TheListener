@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-27 18:44 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-27 21:59 (CST)。
 
 
 
@@ -25,6 +25,12 @@
 
 
 
+
+
+## 2026-12-27 21:59 同步归档（+2 条）
+
+- **[显卡与二手]** **三星 Display 将于 CES 2027 展出全球首款 1100Hz 超高刷新率 QD-OLED 显示器**（2026-12-27 · 媒体 · S:85）— 显示器刷新率突破千赫兹大关，将对电竞及超高帧率显示技术产生颠覆性影响。 [TechPowerUp](https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027)
+- **[存储 SSD/HDD]** **极客开发者成功破解 Windows 11“不可逾越”的 CPU 限制，支持酷睿 2 双核等老平台**（2026-12-27 · 媒体 · S:75）— 大幅扩展了 Windows 11 的硬件兼容边界，让大批淘汰老机焕发新生。 [Tom's Hardware](https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus)
 
 ## 2026-12-27 18:44 同步归档（+1 条）
 

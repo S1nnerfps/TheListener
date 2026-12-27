@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-27T18:44:03+08:00",
+  "updated_at": "2026-12-27T21:59:47+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-27T21-59",
+      "generated_at": "2026-12-27T21:59:47+08:00",
+      "items": [
+        {
+          "id": "samsung-1100hz-qd-oled-ces-2027",
+          "title": "三星 Display 将于 CES 2027 展出全球首款 1100Hz 超高刷新率 QD-OLED 显示器",
+          "summary": "三星 Display 官宣将在 1 月举行的 CES 2027 展会上推出全新 QD-OLED 显示器阵容，其中包括业界首款刷新率高达每秒 1100 次（1100Hz）的 27 英寸显示面板。",
+          "why_it_matters": "显示器刷新率突破千赫兹大关，将对电竞及超高帧率显示技术产生颠覆性影响。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+          "published_at": "2026-12-27T19:47:43+08:00",
+          "collected_at": "2026-12-27T21:59:47+08:00",
+          "importance": "high",
+          "tags": [
+            "三星",
+            "QD-OLED",
+            "显示器",
+            "CES 2027"
+          ]
+        },
+        {
+          "id": "modders-break-windows-11-cpu-requirement-2026-12",
+          "title": "极客开发者成功破解 Windows 11“不可逾越”的 CPU 限制，支持酷睿 2 双核等老平台",
+          "summary": "通过全新的 WinPOPBit 1.1 补丁工具，极客成功实现了在 AMD 速龙 64、英特尔酷睿 2 双核及初代 64 位奔腾 4 等老旧 CPU 上通过指令模拟无痛引导运行 Windows 11。",
+          "why_it_matters": "大幅扩展了 Windows 11 的硬件兼容边界，让大批淘汰老机焕发新生。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+          "published_at": "2026-12-27T20:20:00+08:00",
+          "collected_at": "2026-12-27T21:59:47+08:00",
+          "importance": "high",
+          "tags": [
+            "Windows 11",
+            "极客整活",
+            "CPU兼容",
+            "开源破解"
+          ]
+        },
+        {
+          "id": "minimax-55nm-ai-accelerator-2026-12",
+          "title": "国产 AI 厂商 MiniMax 宣称利用其大模型结合国产 EDA 工具成功设计 55nm AI 加速器",
+          "summary": "MiniMax 透露其 M4 大模型利用七款国内 EDA 工具，成功完成了一款 55nm AI 加速器的版图设计，并在 FPGA 上通过了测试，展现出极高的能效比潜力。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software",
+          "published_at": "2026-12-27T20:40:00+08:00",
+          "collected_at": "2026-12-27T21:59:47+08:00",
+          "importance": "medium",
+          "tags": [
+            "MiniMax",
+            "AI芯片",
+            "国产EDA",
+            "半导体"
+          ]
+        },
+        {
+          "id": "developer-linux-doom-in-png-2026-12",
+          "title": "极客整活：开发者将完整可引导 Linux 系统与《毁灭战士》打包进 4.1MB 的 PNG 图片",
+          "summary": "开发者推出名为 Dope OS 的项目，将完整的轻量 Linux 系统及经典游戏《毁灭战士》嵌入到 PNG 或 GIF 图像中，用户只需将后缀改为 .html 即可直接在现代浏览器中原生运行。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+          "published_at": "2026-12-27T19:40:00+08:00",
+          "collected_at": "2026-12-27T21:59:47+08:00",
+          "importance": "medium",
+          "tags": [
+            "Linux",
+            "毁灭战士",
+            "极客项目",
+            "浏览器运行"
+          ]
+        },
+        {
+          "id": "claude-code-web-outage-2026-12",
+          "title": "Anthropic 确认 Claude Code 网页端及 Cowork 会话曾出现无响应故障现已修复",
+          "summary": "Anthropic 官方状态页显示，此前影响 Claude Code 网页端及 Cowork 的服务中断问题已解决，但部分云端会话中的文件可能受到损坏或丢失，官方建议用户核查相关项目线程。",
+          "why_it_matters": "",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-incidents",
+          "subcategory_name": "大规模报错与故障",
+          "source_name": "Anthropic Status",
+          "source_tier": "official",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+          "published_at": "2026-12-27T21:14:16+08:00",
+          "collected_at": "2026-12-27T21:59:47+08:00",
+          "importance": "medium",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "服务故障",
+            "AI动态"
+          ]
+        },
+        {
+          "id": "syph0-promoted-to-main-spirit-roster-2026-12",
+          "title": "CS 新星 syph0 结束租借期，正式晋升进入 Team Spirit 主力阵容",
+          "summary": "在效力 Nemiga 期间表现出色的 Spirit 青训明星选手 syph0 迎来职业生涯突破，已被官方宣布正式提拔进入 Team Spirit 主队阵容。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
+          "published_at": "2026-12-27T20:11:00+08:00",
+          "collected_at": "2026-12-27T21:59:47+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "Team Spirit",
+            "转会",
+            "HLTV"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-27T18-44",
       "generated_at": "2026-12-27T18:44:03+08:00",
@@ -2858,29 +3008,6 @@
           ]
         },
         {
-          "id": "openai-safety-cases-update-2026-12-22",
-          "title": "OpenAI 公布安全案例（Safety Cases）框架更新，规范大模型训练暂停标准",
-          "summary": "OpenAI 详细介绍了其如何利用安全案例来决定何时开始或暂停模型训练，并解释了各跨职能团队评估模型对齐、遏制及监控机制的具体方法。",
-          "why_it_matters": "",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI News",
-          "source_tier": "official",
-          "signal_score": 64,
-          "confidence": "confirmed",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "published_at": "2026-12-22T20:00:00+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "OpenAI",
-            "AI安全",
-            "模型对齐"
-          ]
-        },
-        {
           "id": "longsys-lpdimm-laptop-ram-2026-12-23",
           "title": "江波龙推出采用可插拔模组形态的 LPDIMM 内存，但无法直接兼容现有笔记本插槽",
           "summary": "江波龙近期发布将 LPDDR5/5x 内存颗粒整合至可插拔模组的 LPDIMM 形态，虽然带来了理论上的可升级性，但由于规格限制暂无法兼容现有笔记本平台。",
@@ -3497,31 +3624,6 @@
           ]
         },
         {
-          "id": "minisforum-zen6-medusa-leaks-20261222",
-          "title": "铭凡提前曝光 CES 2027 新品：基于 AMD Zen 6“Medusa”架构的三款迷你主机",
-          "summary": "铭凡（MINISFORUM）在其 CES 2027 产品前瞻中意外曝光了三款采用 AMD 未发布之 Medusa 平台（Zen 6 架构）的全新迷你主机产品线，引发硬件极客对下一代桌面端架构的高度关注。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 65,
-          "confidence": "likely",
-          "url": "https://videocardz.com/newz/minisforum-leaks-amd-ryzen-500-zen6-medusa-mini-pcs-ahead-of-ces-2027",
-          "published_at": "2026-12-22T21:25:25+08:00",
-          "collected_at": "2026-12-23T01:14:51+08:00",
-          "importance": "medium",
-          "tags": [
-            "AMD",
-            "Zen6",
-            "迷你主机",
-            "铭凡",
-            "CES2027"
-          ]
-        },
-        {
           "id": "linux-7-5-usb-performance-fix-20261222",
           "title": "Linux 7.5 内核将低成本 USB 闪存盘写入速度提升最高达 3 倍",
           "summary": "Linux 7.5 引入了一项关键内核补丁，彻底修复了多年来困扰 FAT32 挂载 USB 3.0 U 盘的写入速度减半顽疾。该修复由开发者借助 AI 辅助工作流成功攻克，将大幅改善廉价闪存盘在 Linux 系统下的文件传输效率。",
@@ -3593,30 +3695,6 @@
             "9z",
             "电竞"
           ]
-        },
-        {
-          "id": "lossless-scaling-lsfg-linux-vulkan-20261222",
-          "title": "Lossless Scaling 的 LSFG 4.0 帧生成技术通过 Vulkan 正式登陆 Linux 并支持 HDR",
-          "summary": "开发者 PancakeTAS 发布了 lsfg-vk 项目 2.1.0 版本，正式将热门的 Lossless Scaling 4.0 帧生成与 HDR 支持通过 Vulkan 适配层引入 Linux 平台，极大丰富了开源生态的图形游戏体验。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 55,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/lossless-scalings-lsfg-4-0-frame-generation-is-now-available-on-linux-with-hdr-support",
-          "published_at": "2026-12-22T19:35:34+08:00",
-          "collected_at": "2026-12-23T01:14:51+08:00",
-          "importance": "medium",
-          "tags": [
-            "Linux",
-            "帧生成",
-            "Vulkan",
-            "游戏技术"
-          ]
         }
       ]
     },
@@ -3624,52 +3702,6 @@
       "run_id": "2026-12-22T22-39",
       "generated_at": "2026-12-22T22:39:00+08:00",
       "items": [
-        {
-          "id": "amd-epyc-9006-sp8-production-20261222",
-          "title": "AMD EPYC 9006“SP8”服务器处理器进入量产，将于 2027 上半年出货",
-          "summary": "AMD 宣布其领先的 128 核旗舰 SKU 服务器 CPU 已正式准备就绪并投入量产，相关生态平台预计于 2027 年上半年开始出货。",
-          "why_it_matters": "进一步巩固了 AMD 在数据中心和服务器处理器市场的强劲竞争力。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356037/amd-epyc-9006-sp8-server-cpus-now-in-production-platforms-shipping-1h-2027",
-          "published_at": "2026-12-22T19:04:33+08:00",
-          "collected_at": "2026-12-22T22:39:00+08:00",
-          "importance": "high",
-          "tags": [
-            "AMD",
-            "EPYC",
-            "服务器"
-          ]
-        },
-        {
-          "id": "samsung-exynos-2700-soc-20261222",
-          "title": "三星正式发布 Exynos 2700 移动芯片，首发 Xclipse 970 图形架构",
-          "summary": "三星推出了新一代移动 SoC Exynos 2700，带来高达 33% 的性能提升，但官方新闻稿中未提及外界传闻的 AMD RDNA5 合作细节。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/samsung-announces-exynos-2700-mobile-soc-makes-no-mention-of-amd-rdna5-graphics",
-          "published_at": "2026-12-22T18:47:05+08:00",
-          "collected_at": "2026-12-22T22:39:00+08:00",
-          "importance": "medium",
-          "tags": [
-            "三星",
-            "Exynos",
-            "移动芯片"
-          ]
-        },
         {
           "id": "staehr-departs-astralis-20261222",
           "title": "【爆料】Staehr 将离开 Astralis，其最后一战锁定 PGL 布加勒斯特",
