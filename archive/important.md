@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-26 23:54 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-27 14:36 (CST)。
 
 
 
@@ -23,6 +23,11 @@
 
 
 
+
+
+## 2026-12-27 14:36 同步归档（+1 条）
+
+- **[显卡与二手]** **摩尔线程预热新一代桌面游戏 GPU：搭载 64GB 显存并宣称光追性能提升 50 倍**（2026-12-27 · 媒体 · S:85）— 国产高性能 GPU 在架构与大显存规格上迎来重要突破，备受行业关注。 [VideoCardz](https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-with-claimed-50x-ray-tracing-performance)
 
 ## 2026-12-26 23:54 同步归档（+3 条）
 

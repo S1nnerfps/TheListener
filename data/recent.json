@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-26T23:54:43+08:00",
+  "updated_at": "2026-12-27T14:36:04+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-27T14-36",
+      "generated_at": "2026-12-27T14:36:04+08:00",
+      "items": [
+        {
+          "id": "moore-threads-lushan-gpu-ces-2026-12-27",
+          "title": "摩尔线程预热新一代桌面游戏 GPU：搭载 64GB 显存并宣称光追性能提升 50 倍",
+          "summary": "国产 GPU 厂商摩尔线程确认将在下周的 MUSA 开发者大会（MDC 2026）上发布全新一代桌面级游戏显卡，官方宣称其在光线追踪性能及渲染上迎来质的飞跃，并配备高达 64GB 的大容量显存。",
+          "why_it_matters": "国产高性能 GPU 在架构与大显存规格上迎来重要突破，备受行业关注。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-with-claimed-50x-ray-tracing-performance",
+          "published_at": "2026-12-27T01:15:31+08:00",
+          "collected_at": "2026-12-27T14:36:04+08:00",
+          "importance": "high",
+          "tags": [
+            "摩尔线程",
+            "GPU",
+            "国产硬件",
+            "光线追踪"
+          ]
+        },
+        {
+          "id": "hlvt-top-20-players-2026-latto-2026-12-27",
+          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：latto 荣膺第 17 位",
+          "summary": "凭借在顶级赛事中的精英级表现以及四项赛事奖项，latto 职业生涯首次成功入选 HLTV 年度 TOP 20 选手榜单，位列第 17 位。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
+          "published_at": "2026-12-27T00:00:00+08:00",
+          "collected_at": "2026-12-27T14:36:04+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS",
+            "HLTV",
+            "电竞",
+            "TOP20"
+          ]
+        },
+        {
+          "id": "anbernic-mangmi-worn-storage-chips-2026-12-27",
+          "title": "【热议】多款安伯尼克与 MANGMI 掌机被曝出厂预装高度磨损闪存芯片",
+          "summary": "多名 Reddit 社区用户反映，他们购买的全新安伯尼克及 MANGMI 掌机自带的存储芯片在开机时便已经消耗了相当一部分额定寿命，引发玩家对二手或劣质回收闪存的强烈质疑。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "community_hot",
+          "signal_score": 65,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips",
+          "published_at": "2026-12-27T07:58:17+08:00",
+          "collected_at": "2026-12-27T14:36:04+08:00",
+          "importance": "medium",
+          "tags": [
+            "掌机",
+            "安伯尼克",
+            "闪存",
+            "社区热议"
+          ]
+        },
+        {
+          "id": "rebarlab-radeon-rx-570-resizable-bar-2026-12-27",
+          "title": "极客开源工具实现 15 年前老旧 Intel 平台无需刷 BIOS 开启 Radeon RX 570 的 Resizable BAR",
+          "summary": "开发者发布了 ReBarLab 1.3 开源 UEFI 应用程序，允许用户直接从 U 盘引导，在不修改主板 BIOS 的情况下为老旧硬件开启 Resizable BAR 性能优化。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/radeon-rx-570-gets-resizable-bar-enabled-on-15-year-old-intel-platform-without-bios-flashing",
+          "published_at": "2026-12-27T03:55:08+08:00",
+          "collected_at": "2026-12-27T14:36:04+08:00",
+          "importance": "medium",
+          "tags": [
+            "极客",
+            "开源",
+            "Resizable BAR",
+            "AMD"
+          ]
+        },
+        {
+          "id": "mechrevo-ces-2027-gaming-laptop-tease-2026-12-27",
+          "title": "机械革命发布 CES 2027 游戏本预告：暗示将推出全新水冷及 RGB 尾灯设计机型",
+          "summary": "机械革命提前放出了面向 CES 2027 的新一代游戏本预告图，展示了带有粉蓝灯效的重新设计后部区域，业内推测该机型为新一代水冷“耀世 16 U”系列。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/mechrevo-teases-next-gen-gaming-laptop-with-rgb-taillights-for-ces-2027",
+          "published_at": "2026-12-27T02:49:00+08:00",
+          "collected_at": "2026-12-27T14:36:04+08:00",
+          "importance": "medium",
+          "tags": [
+            "机械革命",
+            "笔记本",
+            "CES 2027",
+            "水冷"
+          ]
+        },
+        {
+          "id": "steam-deck-sales-drop-2026-2026-12-27",
+          "title": "行业报告估算 Steam Deck 在 2026 年销量同比下降约 76%",
+          "summary": "根据 Linux 游戏网站 Boiling Steam 的估算数据，Valve 在 2026 年售出的 Steam Deck 约为 27 万台，较 2025 年的约 113 万台出现大幅下滑。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
+          "published_at": "2026-12-27T06:01:41+08:00",
+          "collected_at": "2026-12-27T14:36:04+08:00",
+          "importance": "medium",
+          "tags": [
+            "Steam Deck",
+            "Valve",
+            "销量",
+            "掌机"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-26T23-54",
       "generated_at": "2026-12-26T23:54:43+08:00",
@@ -2478,29 +2628,6 @@
             "HLTV",
             "电竞"
           ]
-        },
-        {
-          "id": "openai-office-canada-20261222",
-          "title": "OpenAI 宣布在加拿大设立多伦多办公室并启动本地招聘",
-          "summary": "OpenAI 正式宣布扩展北美版图，将在加拿大建立多伦多办公室并进行本地招聘，同时展示了当地企业如何利用 AI 优化库存管理与财务审查。",
-          "why_it_matters": "",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI News",
-          "source_tier": "official",
-          "signal_score": 55,
-          "confidence": "confirmed",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "published_at": "2026-12-22T08:00:00+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "medium",
-          "tags": [
-            "OpenAI",
-            "加拿大",
-            "AI应用"
-          ]
         }
       ]
     },
@@ -3538,30 +3665,6 @@
             "ROG",
             "OLED显示器",
             "CES2027"
-          ]
-        },
-        {
-          "id": "modder-fsr4-noexcuse-20261222",
-          "title": "独立开发者推出“NoExcuse”模组：为 RDNA 2/3/4 显卡实现 FSR 4 机器学习 6 倍帧生成",
-          "summary": "一名学生开发者发布了一款名为 NoExcuse 的自制模组，抢在官方之前成功将基于机器学习的 FSR 4 多帧生成技术带给前三代 Radeon 架构显卡。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse",
-          "published_at": "2026-12-22T01:00:09+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "medium",
-          "tags": [
-            "FSR 4",
-            "AMD",
-            "帧生成",
-            "Mod"
           ]
         },
         {
