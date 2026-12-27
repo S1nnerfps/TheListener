@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-27T14:36:04+08:00",
-  "total_archived": 92,
+  "updated_at": "2026-12-27T18:44:03+08:00",
+  "total_archived": 93,
   "items": [
+    {
+      "id": "samsung-31-5-inch-5k-qd-oled-2026-12-27",
+      "title": "三星官宣 31.5 英寸 5K QD-OLED 面板，计划 2027 年下半年量产上市",
+      "summary": "三星 Display 正式宣布将推出 31.5 英寸 5K 分辨率的 QD-OLED 面板，把超高分辨率与 OLED 优势带入 32 寸级别显示器市场，预计于 2027 年下半年正式量产。",
+      "why_it_matters": "标志着高端游戏显示器面板即将向 5K 分辨率迈进，将显著提升未来高阶 OLED 显示器的像素密度。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/samsung-announces-31-5-inch-5k-qd-oled-panel-launching-in-h2-2027",
+      "published_at": "2026-12-27T18:30:40+08:00",
+      "collected_at": "2026-12-27T18:44:03+08:00",
+      "importance": "high",
+      "tags": [
+        "三星",
+        "QD-OLED",
+        "显示器",
+        "5K"
+      ]
+    },
     {
       "id": "moore-threads-lushan-gpu-ces-2026-12-27",
       "title": "摩尔线程预热新一代桌面游戏 GPU：搭载 64GB 显存并宣称光追性能提升 50 倍",

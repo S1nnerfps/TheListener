@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-27T14:36:04+08:00",
+  "updated_at": "2026-12-27T18:44:03+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-27T18-44",
+      "generated_at": "2026-12-27T18:44:03+08:00",
+      "items": [
+        {
+          "id": "samsung-31-5-inch-5k-qd-oled-2026-12-27",
+          "title": "三星官宣 31.5 英寸 5K QD-OLED 面板，计划 2027 年下半年量产上市",
+          "summary": "三星 Display 正式宣布将推出 31.5 英寸 5K 分辨率的 QD-OLED 面板，把超高分辨率与 OLED 优势带入 32 寸级别显示器市场，预计于 2027 年下半年正式量产。",
+          "why_it_matters": "标志着高端游戏显示器面板即将向 5K 分辨率迈进，将显著提升未来高阶 OLED 显示器的像素密度。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/samsung-announces-31-5-inch-5k-qd-oled-panel-launching-in-h2-2027",
+          "published_at": "2026-12-27T18:30:40+08:00",
+          "collected_at": "2026-12-27T18:44:03+08:00",
+          "importance": "high",
+          "tags": [
+            "三星",
+            "QD-OLED",
+            "显示器",
+            "5K"
+          ]
+        },
+        {
+          "id": "ps4-unofficial-120hz-frame-gen-2026-12-27",
+          "title": "PS4 迎来自制固件重大更新：实现非官方 120Hz 输出、4 倍帧生成与 Discord 语音",
+          "summary": "圣诞节期间，PlayStation 4 越狱与自制系统开发者发布了多项重大更新，为这台发布 13 年的老主机带来了非官方的 120Hz 视频输出、4 倍帧生成技术以及 Discord 语音聊天支持。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/playstation-4-gets-unofficial-120hz-output-4x-frame-generation-and-discord-voice-chat",
+          "published_at": "2026-12-27T17:30:01+08:00",
+          "collected_at": "2026-12-27T18:44:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "PlayStation 4",
+            "越狱",
+            "自制固件",
+            "帧生成"
+          ]
+        },
+        {
+          "id": "take-two-sixm-trademark-2026-12-27",
+          "title": "【爆料】Take-Two 申请 “SixM” 商标，或将覆盖多人模组与专用服务器",
+          "summary": "Take-Two Interactive 近期提交了一项名为“SixM”的新商标申请，其业务范围涵盖了多人游戏模组与服务器托管服务，引发业界对未来《GTA 6》PC端及多人社区生态布局的猜想。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "rumor",
+          "signal_score": 58,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers",
+          "published_at": "2026-12-27T06:59:38+08:00",
+          "collected_at": "2026-12-27T18:44:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "Take-Two",
+            "GTA 6",
+            "模组",
+            "商标"
+          ]
+        },
+        {
+          "id": "japannext-49-inch-ultrawide-2026-12-26",
+          "title": "JAPANNEXT 推出 49 英寸 32:9 超宽曲面显示器，售价 678 美元",
+          "summary": "JAPANNEXT 发布了 JN-49V120DQ-HSC9 型号显示器，拥有 49 英寸、5120×1440 超高分辨率及 32:9 的超宽曲面 VA 面板，主打高性价比生产力与沉浸式游戏体验。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/japannext-launches-a-49-inch-monitor-so-wide-that-even-this-unnecessarily-long-title-fits-on-it",
+          "published_at": "2026-12-26T22:32:51+08:00",
+          "collected_at": "2026-12-27T18:44:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "JAPANNEXT",
+            "显示器",
+            "超宽屏",
+            "硬件"
+          ]
+        },
+        {
+          "id": "amd-radeon-vii-vrm-film-2026-12-27",
+          "title": "【热议】AMD Radeon VII 二手显卡拆解发现：7 年后散热垫保护膜仍未撕掉",
+          "summary": "一名玩家在 eBay 购买二手 AMD Radeon VII 显卡并进行拆解时，震惊地发现其 VRM 散热垫上的塑料保护膜在经历长达 7 年后竟然依然完好贴在上面，疑似工厂组装失误。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "community_hot",
+          "signal_score": 50,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
+          "published_at": "2026-12-27T00:07:06+08:00",
+          "collected_at": "2026-12-27T18:44:03+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "Radeon VII",
+            "显卡",
+            "奇闻"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-27T14-36",
       "generated_at": "2026-12-27T14:36:04+08:00",
@@ -3315,53 +3441,6 @@
             "Panther Lake",
             "核显游戏本"
           ]
-        },
-        {
-          "id": "gaules-g3x-return-to-cs-20261222",
-          "title": "巴西知名主播 gAuLeS 宣布旗下 g3x 战队将于 2027 年重返反恐精英赛场",
-          "summary": "巴西顶尖流媒体主播 gAuLeS 确认其组织 g3x 将在 2027 年正式回归 Counter-Strike 赛事，并计划组建一支年轻的青训阵容开启新征程。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 55,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46297/gaules-announces-g3x-return-to-counter-strike",
-          "published_at": "2026-12-22T18:24:00+08:00",
-          "collected_at": "2026-12-23T03:38:52+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS",
-            "g3x",
-            "gAuLeS",
-            "青训"
-          ]
-        },
-        {
-          "id": "9z-roster-changes-20261222",
-          "title": "9z 战队官方宣布与 HUASOPEEK 及 history 解约，阵容缩减至三人",
-          "summary": "南美战队 9z 持续进行阵容重组，官方确认与选手 HUASOPEEK 和 history 正式分道扬镳，目前队伍仅剩三名队员。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 50,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46296/9z-part-ways-with-huasopeek-history",
-          "published_at": "2026-12-22T17:30:00+08:00",
-          "collected_at": "2026-12-23T03:38:52+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS",
-            "9z",
-            "转会"
-          ]
         }
       ]
     },
@@ -3546,29 +3625,6 @@
       "generated_at": "2026-12-22T22:39:00+08:00",
       "items": [
         {
-          "id": "intel-crescent-island-gpus-order-20261222",
-          "title": "传中国头部云厂商向英特尔订购价值 200 亿美元的“Crescent Island”GPU",
-          "summary": "据报道，字节跳动、阿里巴巴和腾讯等中国大厂已向英特尔下达总计 200 万张、总价值高达 200 亿美元的最新“Crescent Island”GPU 订单。",
-          "why_it_matters": "标志着英特尔在高端 AI 加速芯片市场上获得超大规模巨额订单，对算力格局产生深远影响。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 85,
-          "confidence": "likely",
-          "url": "https://www.techpowerup.com/356035/chinese-hyperscalers-order-two-million-intel-crescent-island-gpus-worth-usd-20-billion",
-          "published_at": "2026-12-22T16:40:57+08:00",
-          "collected_at": "2026-12-22T22:39:00+08:00",
-          "importance": "high",
-          "tags": [
-            "Intel",
-            "GPU",
-            "AI算力"
-          ]
-        },
-        {
           "id": "amd-epyc-9006-sp8-production-20261222",
           "title": "AMD EPYC 9006“SP8”服务器处理器进入量产，将于 2027 上半年出货",
           "summary": "AMD 宣布其领先的 128 核旗舰 SKU 服务器 CPU 已正式准备就绪并投入量产，相关生态平台预计于 2027 年上半年开始出货。",
@@ -3635,59 +3691,6 @@
             "CS2",
             "Astralis",
             "转会"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-22T18-49",
-      "generated_at": "2026-12-22T18:49:39+08:00",
-      "items": [
-        {
-          "id": "asus-rog-oled-ces-2027-20261222",
-          "title": "华硕官宣 CES 2027 五款 ROG OLED 游戏显示器阵容：最高达 750Hz 与 1800 尼特",
-          "summary": "华硕 ROG 正式确认了将在 CES 2027 上展出的五款全新 OLED 游戏显示器，主打三模 RGB QD-OLED、最高 750Hz 超高刷新率及 1800 尼特峰值亮度。",
-          "why_it_matters": "引领了下一代高端电竞显示器的性能天花板和技术风向标。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 72,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/asus-confirms-five-rog-oled-gaming-monitors-for-ces-2027-up-to-750hz-and-1800-nits",
-          "published_at": "2026-12-22T16:11:40+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "high",
-          "tags": [
-            "华硕",
-            "ROG",
-            "OLED显示器",
-            "CES2027"
-          ]
-        },
-        {
-          "id": "stalker-dx12-path-tracing-20261222",
-          "title": "2007 年经典《潜行者》原版获独立开发者移植：实现原生 DX12 路径追踪与 DLSS 3",
-          "summary": "在距离《潜行者：切尔诺贝利的阴影》发布近 20 年后，独立开发者为其制作了全新的渲染器，引入了原生 DirectX 12 路径追踪与 DLSS 射线重建技术。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/original-2007-s-t-a-l-k-e-r-gets-native-dx12-path-tracing-and-dlss-ray-reconstruction",
-          "published_at": "2026-12-22T17:00:36+08:00",
-          "collected_at": "2026-12-22T18:49:39+08:00",
-          "importance": "medium",
-          "tags": [
-            "STALKER",
-            "光线追踪",
-            "DLSS"
           ]
         }
       ]
