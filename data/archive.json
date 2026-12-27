@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-28T00:38:16+08:00",
-  "total_archived": 97,
+  "updated_at": "2026-12-28T02:15:03+08:00",
+  "total_archived": 98,
   "items": [
+    {
+      "id": "droiddeck-0-9-0-android-macos-games-2026-12-28",
+      "title": "开源项目 DroidDeck 0.9.0 发布：支持在 Android 上直接运行苹果硅 Mac 游戏且无需 x86 仿真",
+      "summary": "开源游戏应用 DroidDeck 更新至 0.9.0 版本，通过原生 ARM64 代码解析，允许安卓设备直接运行部分 macOS 游戏，摆脱了传统复杂的 x86 架构转译性能损耗。",
+      "why_it_matters": "拓宽了移动端跨平台游戏的边界，标志着 ARM 架构跨端运行桌面级游戏取得实质性进展。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/droiddeck-0-9-0-brings-apple-silicon-steam-games-to-android-without-x86-emulation",
+      "published_at": "2026-12-28T01:40:13+08:00",
+      "collected_at": "2026-12-28T02:15:03+08:00",
+      "importance": "high",
+      "tags": [
+        "Android",
+        "MacOS",
+        "开源",
+        "跨平台"
+      ]
+    },
     {
       "id": "nvidia-frontier-model-strategy-20261227",
       "title": "传英伟达计划转型为前沿 AI 模型公司并直接出租算力硬件",

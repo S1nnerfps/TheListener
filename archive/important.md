@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 00:38 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 02:15 (CST)。
 
 
 
@@ -27,6 +27,11 @@
 
 
 
+
+
+## 2026-12-28 02:15 同步归档（+1 条）
+
+- **[显卡与二手]** **开源项目 DroidDeck 0.9.0 发布：支持在 Android 上直接运行苹果硅 Mac 游戏且无需 x86 仿真**（2026-12-28 · 媒体 · S:72）— 拓宽了移动端跨平台游戏的边界，标志着 ARM 架构跨端运行桌面级游戏取得实质性进展。 [VideoCardz](https://videocardz.com/newz/droiddeck-0-9-0-brings-apple-silicon-steam-games-to-android-without-x86-emulation)
 
 ## 2026-12-28 00:38 同步归档（+2 条）
 
