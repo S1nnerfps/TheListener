@@ -1,7 +1,53 @@
 {
-  "updated_at": "2026-12-28T02:15:03+08:00",
-  "total_archived": 98,
+  "updated_at": "2026-12-28T15:26:34+08:00",
+  "total_archived": 100,
   "items": [
+    {
+      "id": "intel-core-ultra-9-4970k-bfc-uk-retail-20261228",
+      "title": "英特尔酷睿 Ultra 9 4970K BFC 现身英国零售商：标价 558 英镑",
+      "summary": "传闻中拥有 28 核架构的英特尔酷睿 Ultra 9 4970K BFC 处理器在英国零售网站现身，标价 558 英镑。新处理器预计将于 2027 年第一季度正式发布。",
+      "why_it_matters": "标志着英特尔新一代旗舰级桌面处理器正加速走向市场，有望在明年初对高端硬件生态产生直接冲击。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "likely",
+      "url": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
+      "published_at": "2026-12-28T11:52:03+08:00",
+      "collected_at": "2026-12-28T15:26:34+08:00",
+      "importance": "high",
+      "tags": [
+        "Intel",
+        "CPU",
+        "硬件行情"
+      ]
+    },
+    {
+      "id": "msi-rtx-5070-gaming-laptop-price-cut-20261228",
+      "title": "微星 RTX 5070 游戏本在 Best Buy 迎来 900 美元巨幅降价",
+      "summary": "搭载锐龙 7 处理器、144Hz FHD 屏幕及英伟达 RTX 5070 显卡的微星轻薄游戏本（Cyborg A15 AI）在 Best Buy 迎来了高达 900 美元的史诗级降价，优惠后仅售 1199 美元。",
+      "why_it_matters": "中高端游戏笔记本价格出现显著回落，为消费者提供了极具性价比的升级选项。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "published_at": "2026-12-28T02:25:00+08:00",
+      "collected_at": "2026-12-28T15:26:34+08:00",
+      "importance": "high",
+      "tags": [
+        "微星",
+        "RTX 5070",
+        "游戏本降价"
+      ]
+    },
     {
       "id": "droiddeck-0-9-0-android-macos-games-2026-12-28",
       "title": "开源项目 DroidDeck 0.9.0 发布：支持在 Android 上直接运行苹果硅 Mac 游戏且无需 x86 仿真",

@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 02:15 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 15:26 (CST)。
 
 
 
@@ -28,6 +28,12 @@
 
 
 
+
+
+## 2026-12-28 15:26 同步归档（+2 条）
+
+- **[显卡与二手]** **英特尔酷睿 Ultra 9 4970K BFC 现身英国零售商：标价 558 英镑**（2026-12-28 · 媒体 · S:75）— 标志着英特尔新一代旗舰级桌面处理器正加速走向市场，有望在明年初对高端硬件生态产生直接冲击。 [TechPowerUp](https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag)
+- **[存储 SSD/HDD]** **微星 RTX 5070 游戏本在 Best Buy 迎来 900 美元巨幅降价**（2026-12-28 · 媒体 · S:72）— 中高端游戏笔记本价格出现显著回落，为消费者提供了极具性价比的升级选项。 [Tom's Hardware](https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199)
 
 ## 2026-12-28 02:15 同步归档（+1 条）
 

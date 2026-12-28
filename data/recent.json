@@ -1,7 +1,151 @@
 {
-  "updated_at": "2026-12-28T02:15:03+08:00",
+  "updated_at": "2026-12-28T15:26:34+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-28T15-26",
+      "generated_at": "2026-12-28T15:26:34+08:00",
+      "items": [
+        {
+          "id": "intel-core-ultra-9-4970k-bfc-uk-retail-20261228",
+          "title": "英特尔酷睿 Ultra 9 4970K BFC 现身英国零售商：标价 558 英镑",
+          "summary": "传闻中拥有 28 核架构的英特尔酷睿 Ultra 9 4970K BFC 处理器在英国零售网站现身，标价 558 英镑。新处理器预计将于 2027 年第一季度正式发布。",
+          "why_it_matters": "标志着英特尔新一代旗舰级桌面处理器正加速走向市场，有望在明年初对高端硬件生态产生直接冲击。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
+          "published_at": "2026-12-28T11:52:03+08:00",
+          "collected_at": "2026-12-28T15:26:34+08:00",
+          "importance": "high",
+          "tags": [
+            "Intel",
+            "CPU",
+            "硬件行情"
+          ]
+        },
+        {
+          "id": "msi-rtx-5070-gaming-laptop-price-cut-20261228",
+          "title": "微星 RTX 5070 游戏本在 Best Buy 迎来 900 美元巨幅降价",
+          "summary": "搭载锐龙 7 处理器、144Hz FHD 屏幕及英伟达 RTX 5070 显卡的微星轻薄游戏本（Cyborg A15 AI）在 Best Buy 迎来了高达 900 美元的史诗级降价，优惠后仅售 1199 美元。",
+          "why_it_matters": "中高端游戏笔记本价格出现显著回落，为消费者提供了极具性价比的升级选项。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+          "published_at": "2026-12-28T02:25:00+08:00",
+          "collected_at": "2026-12-28T15:26:34+08:00",
+          "importance": "high",
+          "tags": [
+            "微星",
+            "RTX 5070",
+            "游戏本降价"
+          ]
+        },
+        {
+          "id": "modder-runs-macos-27-on-128-core-arm-pc-20261228",
+          "title": "极客突破限制：成功在 128 核 ARM 工作站与 Radeon 显卡上原生运行 macOS 27",
+          "summary": "在苹果停止支持英特尔 Mac 宣告“黑苹果”时代的艰难之际，知名极客通过 System76 Thelio Astra 128 核 ARM 工作站搭配 Radeon RX 9070 XT 成功实现了 macOS 27 的原生运行。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356178/modder-runs-macos-27-on-128-core-arm-pc-with-a-radeon-rx-9070-xt",
+          "published_at": "2026-12-28T09:26:33+08:00",
+          "collected_at": "2026-12-28T15:26:34+08:00",
+          "importance": "medium",
+          "tags": [
+            "MacOS",
+            "ARM",
+            "极客整活"
+          ]
+        },
+        {
+          "id": "jailbroken-switch-2-runs-dark-souls-iii-20261228",
+          "title": "【热议】已越狱任天堂 Switch 2 通过非官方 Steam 客户端成功运行《黑暗之魂 3》",
+          "summary": "开发者 Marcus Andre 推出了非官方 Steam 客户端程序，让首发即遭破解的任天堂 Switch 2 成功运行了包括《黑暗之魂 3》在内的多款原本并不支持的 Steam 游戏。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "community_hot",
+          "signal_score": 65,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356174/jailbroken-switch-2-runs-dark-souls-iii-through-an-unofficial-steam-client",
+          "published_at": "2026-12-28T07:36:32+08:00",
+          "collected_at": "2026-12-28T15:26:34+08:00",
+          "importance": "medium",
+          "tags": [
+            "Switch 2",
+            "越狱",
+            "Steam"
+          ]
+        },
+        {
+          "id": "playstations-new-privacy-policy-ai-training-20261228",
+          "title": "索尼更新 PlayStation 隐私政策：允许利用玩家数据训练内部 AI 模型",
+          "summary": "索尼近期向用户发送邮件确认，自 9 月底起生效的全新 PlayStation 隐私政策允许公司收集玩家的个人信息，用于训练索尼自研的 AI 模型，引发社区对隐私安全的讨论。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data",
+          "published_at": "2026-12-28T07:58:32+08:00",
+          "collected_at": "2026-12-28T15:26:34+08:00",
+          "importance": "medium",
+          "tags": [
+            "PlayStation",
+            "索尼",
+            "AI 隐私"
+          ]
+        },
+        {
+          "id": "trump-warns-new-chip-export-bans-20261228",
+          "title": "特朗普警告称：新芯片出口限制可能促使中国实现半导体独立并引发严重地缘冲突",
+          "summary": "相关报道指出，针对先进处理器的最新出口限制政策不仅会刺激相关国家加速建立半导体独立体系，还可能带来宏观地缘政治与经济层面的剧烈连锁反应。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+          "published_at": "2026-12-28T07:20:28+08:00",
+          "collected_at": "2026-12-28T15:26:34+08:00",
+          "importance": "medium",
+          "tags": [
+            "芯片出口",
+            "半导体",
+            "行业政策"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-28T02-15",
       "generated_at": "2026-12-28T02:15:03+08:00",
@@ -2680,29 +2824,6 @@
       "generated_at": "2026-12-24T14:45:07+08:00",
       "items": [
         {
-          "id": "openai-surprising-agent-behavior-20261223",
-          "title": "OpenAI 深入研究多 AI Agent 团队中的意外社交与创造性行为",
-          "summary": "OpenAI 近期公布了一项针对多 AI 智能体（Agent）协作的深入调查，重点剖析了 Agent 团队中出现的意外创造性及社交行为，并探讨了这对未来模型对齐与可控性带来的潜在挑战。",
-          "why_it_matters": "揭示了多 Agent 自主协作中不可预测的涌现行为，对未来大模型安全对齐与自主控制具有重要研究价值。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI News",
-          "source_tier": "official",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-          "published_at": "2026-12-23T08:00:00+08:00",
-          "collected_at": "2026-12-24T14:45:07+08:00",
-          "importance": "high",
-          "tags": [
-            "OpenAI",
-            "多Agent",
-            "模型对齐"
-          ]
-        },
-        {
           "id": "starladder-starseries-21-china-20261224",
           "title": "StarLadder 官方宣布：将于中国举办 StarSeries 21 赛事",
           "summary": "知名赛事主办方 StarLadder 宣布重返中国市场，正式确认将举办 StarSeries 21，并提前预告了 2028 年的另外两场大型赛事计划。",
@@ -2892,29 +3013,6 @@
             "微软",
             "Windows",
             "内核安全"
-          ]
-        },
-        {
-          "id": "openai-animating-worlds-20261223",
-          "title": "OpenAI 发布 Animating Worlds 预览：展示艺术家如何利用 AI 创作与精修全可编辑动画",
-          "summary": "OpenAI 公布了关于“Animating Worlds”的深入预览，向外界展示了内容创作者和艺术家如何借助前沿 AI 技术快速生成并精修完全可编辑的 3D/2D 动画内容。",
-          "why_it_matters": "",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI News",
-          "source_tier": "official",
-          "signal_score": 65,
-          "confidence": "confirmed",
-          "url": "https://openai.com/index/animating-worlds",
-          "published_at": "2026-12-23T08:00:00+08:00",
-          "collected_at": "2026-12-24T03:19:23+08:00",
-          "importance": "medium",
-          "tags": [
-            "OpenAI",
-            "动画",
-            "AI生成"
           ]
         },
         {
@@ -3280,29 +3378,6 @@
           ]
         },
         {
-          "id": "longsys-lpdimm-laptop-ram-2026-12-23",
-          "title": "江波龙推出采用可插拔模组形态的 LPDIMM 内存，但无法直接兼容现有笔记本插槽",
-          "summary": "江波龙近期发布将 LPDDR5/5x 内存颗粒整合至可插拔模组的 LPDIMM 形态，虽然带来了理论上的可升级性，但由于规格限制暂无法兼容现有笔记本平台。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356062/lpdimm-looks-like-laptop-ram-but-wont-work-in-existing-platforms",
-          "published_at": "2026-12-23T08:47:18+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "江波龙",
-            "LPDIMM",
-            "内存创新"
-          ]
-        },
-        {
           "id": "samsung-semiconductor-bonus-h2-2026-2026-12-23",
           "title": "三星半导体员工 2026 下半年将获得高达 100% 基本工资的绩效奖金",
           "summary": "得益于半导体业务复苏，三星电子计划向半导体部门员工发放最高相当于 100% 基本工资的 H2 绩效奖金，以平衡此前其他部门薪酬引发的内部生产力问题。",
@@ -3323,30 +3398,6 @@
             "三星",
             "半导体",
             "员工奖金"
-          ]
-        },
-        {
-          "id": "asrock-b760-ddr4-lga1700-2026-12-23",
-          "title": "华擎发布两款全新 B760 主板，在 LGA1700 平台上继续保留 DDR4 内存支持",
-          "summary": "面对即将到来的新一代平台交替，华擎逆势推出两款支持 DDR4 的 B760 主板，为 LGA1700 用户提供更具性价比的过渡升级选择。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700",
-          "published_at": "2026-12-23T07:58:00+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "华擎",
-            "B760",
-            "DDR4",
-            "主板"
           ]
         },
         {
@@ -3451,29 +3502,6 @@
           ]
         },
         {
-          "id": "deadlock-broker-holidays-update-20261223",
-          "title": "《Deadlock》迎来假期更新：“The Broker”携 67 款节日物品回归",
-          "summary": "V社多人射击游戏《Deadlock》发布更新，NPC“The Broker”限时重返纽约，为玩家带来 67 款全新的节日主题饰品与道具。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "deadlock-updates",
-          "subcategory_name": "Deadlock 更新与爆料",
-          "source_name": "Deadlock Steam",
-          "source_tier": "official",
-          "signal_score": 63,
-          "confidence": "confirmed",
-          "url": "https://store.steampowered.com/news/app/1422450/view/675140507765047883",
-          "published_at": "2026-12-23T05:54:34+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "medium",
-          "tags": [
-            "Deadlock",
-            "V社",
-            "更新"
-          ]
-        },
-        {
           "id": "intel-nova-lake-p-fp8-mesa-20261223",
           "title": "英特尔 Nova Lake-P 的 Xe3P 图形在 Mesa 驱动中获得原生 FP8 支持",
           "summary": "英特尔即将推出的 Nova Lake-P 处理器集成图形（Xe3P）已在 Linux Mesa 27.0 驱动中合并了原生 8 位浮点（FP8）运算支持。",
@@ -3542,183 +3570,6 @@
             "任天堂",
             "AI压缩",
             "专利"
-          ]
-        },
-        {
-          "id": "hltv-media-n1ssim-pain-return-20261223",
-          "title": "HLTV 报道：n1ssim 将重返 paiN 战队",
-          "summary": "据 HLTV 报道，25 岁的选手 n1ssim 在效力 Legacy 两年后即将离队，并重返 paiN 战队继续其职业生涯。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 52,
-          "confidence": "likely",
-          "url": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
-          "published_at": "2026-12-23T04:50:00+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "paiN",
-            "转会"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-23T14-34",
-      "generated_at": "2026-12-23T14:34:29+08:00",
-      "items": [
-        {
-          "id": "california-computer-theft-ring-busted-20261223",
-          "title": "美国加州破获 800 万美元高额硬件盗窃团伙，15 名嫌疑人遭起诉",
-          "summary": "加州执法部门成功捣毁一个针对计算机硬件仓库和货车的特大盗窃团伙，涉案金额超过 800 万美元，主要涉及高端 GPU 等配件。目前已有 15 名嫌疑人因涉嫌串谋等罪名遭到起诉。",
-          "why_it_matters": "罕见的大规模高端硬件供应链盗窃案被破获，凸显了当前高价值 AI 与游戏 GPU 的黑市高风险性。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 72,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
-          "published_at": "2026-12-23T04:24:05+08:00",
-          "collected_at": "2026-12-23T14:34:29+08:00",
-          "importance": "high",
-          "tags": [
-            "GPU",
-            "供应链",
-            "安全",
-            "硬件"
-          ]
-        },
-        {
-          "id": "steamos-3-10-rtx-4060-support-20261223",
-          "title": "SteamOS 3.10 预览版测试成功：无需额外驱动即可在 GeForce RTX 4060 上运行游戏",
-          "summary": "有红迪网友测试发现，最新的 SteamOS 3.10 预览版已内建 NVIDIA 显卡驱动，成功在 GeForce RTX 4060 等显卡上原生运行游戏，为非 Steam Deck 设备的跨平台兼容迈出重要一步。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
-          "published_at": "2026-12-23T04:26:42+08:00",
-          "collected_at": "2026-12-23T14:34:29+08:00",
-          "importance": "medium",
-          "tags": [
-            "SteamOS",
-            "NVIDIA",
-            "Linux",
-            "显卡"
-          ]
-        },
-        {
-          "id": "stuttometer-open-source-tool-20261223",
-          "title": "开源工具“Stuttometer”发布：专注于精准诊断 PC 游戏卡顿根源",
-          "summary": "开发者推出一款名为 Stuttometer 的开源性能分析工具，旨在帮助玩家超越单纯的帧率与帧时间监控，精准定位导致 PC 游戏出现卡顿（Stuttering）的具体硬件瓶颈或软件冲突。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356063/open-source-tool-stuttometer-finds-the-cause-behind-pc-game-stutters",
-          "published_at": "2026-12-23T09:47:47+08:00",
-          "collected_at": "2026-12-23T14:34:29+08:00",
-          "importance": "medium",
-          "tags": [
-            "开源",
-            "游戏优化",
-            "工具",
-            "性能"
-          ]
-        },
-        {
-          "id": "hltv-short-news-week-49-20261223",
-          "title": "HLTV 发布第 49 周反恐精英短讯汇总",
-          "summary": "HLTV 官方带来了反恐精英电竞圈的最新一周精选简讯，涵盖多支战队的人员微调、赛事传闻及选手动态。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 48,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46302/short-news-week-49",
-          "published_at": "2026-12-23T05:32:00+08:00",
-          "collected_at": "2026-12-23T14:34:29+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "电竞",
-            "HLTV",
-            "短讯"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-23T03-38",
-      "generated_at": "2026-12-23T03:38:52+08:00",
-      "items": [
-        {
-          "id": "openai-financial-services-updates-20261223",
-          "title": "OpenAI 推出面向金融服务的全新 ChatGPT 升级，搭载 GPT-6.3 Astra 引擎",
-          "summary": "OpenAI 推出了专为金融服务优化的全新 ChatGPT，深度集成 GPT-6.3 Astra 模型，大幅增强了金融推理与搜索能力，并引入公司筛查与扩展金融数据工具。",
-          "why_it_matters": "标志着 OpenAI 垂直大模型在金融核心业务场景的深度落地与商用迭代。",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "OpenAI News",
-          "source_tier": "official",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "published_at": "2026-12-23T03:00:00+08:00",
-          "collected_at": "2026-12-23T03:38:52+08:00",
-          "importance": "high",
-          "tags": [
-            "OpenAI",
-            "金融科技",
-            "GPT-6.3"
-          ]
-        },
-        {
-          "id": "msi-panther-lake-laptop-20261223",
-          "title": "微星发布首款搭载英特尔 Panther Lake 处理器且无独显的 Cyborg 15 C3M 游戏本",
-          "summary": "微星推出无独立显卡的全新 Cyborg 15 C3M 游戏本，搭载拥有 12 核 Xe3 图形的英特尔 Panther Lake 处理器，并借助 4 倍帧生成技术宣称在《赛博朋克 2077》中可达 201 FPS。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 65,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/msi-launches-gaming-laptop-with-panther-lake-12-core-xe3-graphics-and-no-dgpu",
-          "published_at": "2026-12-23T02:31:37+08:00",
-          "collected_at": "2026-12-23T03:38:52+08:00",
-          "importance": "medium",
-          "tags": [
-            "微星",
-            "Panther Lake",
-            "核显游戏本"
           ]
         }
       ]
