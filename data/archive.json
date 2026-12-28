@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-29T01:16:54+08:00",
-  "total_archived": 105,
+  "updated_at": "2026-12-29T04:20:04+08:00",
+  "total_archived": 106,
   "items": [
+    {
+      "id": "intel-high-na-euv-purchases-20261229",
+      "title": "行业报告显示：Intel 至 2029 年仍将是 ASML High-NA EUV 光刻系统的最大买家",
+      "summary": "根据半导体研究机构 ProcessWindow 的最新数据预测，Intel 在 2029 年前预计将接收 8 套 ASML High-NA EUV 光刻系统，继续保持全球最大客户地位。",
+      "why_it_matters": "明确了芯片巨头在下一代高数值孔径光刻技术上的设备采用规模和长期路线图。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029",
+      "published_at": "2026-12-29T03:25:55+08:00",
+      "collected_at": "2026-12-29T04:20:04+08:00",
+      "importance": "high",
+      "tags": [
+        "Intel",
+        "ASML",
+        "EUV",
+        "半导体制造"
+      ]
+    },
     {
       "id": "us-removes-cxmt-from-restricted-list-20261229",
       "title": "美国政府正式解除对长鑫存储（CXMT）的出口与制裁限制",
