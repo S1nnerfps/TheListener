@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-28T15:26:34+08:00",
+  "updated_at": "2026-12-28T20:30:29+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-28T20-30",
+      "generated_at": "2026-12-28T20:30:29+08:00",
+      "items": [
+        {
+          "id": "sk-hynix-hbm4e-mass-production-20261228",
+          "title": "SK 海力士宣布率先实现 32GB HBM4E 内存量产：速率突破 16 Gbps",
+          "summary": "SK 海力士官方确认已提前完成 HBM4E 内存的开发工作并正式启动大规模量产，单颗容量达 32GB，运行速度超过 16 Gbps，为下一代高性能 AI 处理器提供关键显存支撑。",
+          "why_it_matters": "HBM4E 的量产将直接加速下一代 AI 算力芯片的落地，巩固其在高端内存市场的领先地位。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "official",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
+          "published_at": "2026-12-28T20:32:24+08:00",
+          "collected_at": "2026-12-28T20:30:29+08:00",
+          "importance": "high",
+          "tags": [
+            "SK海力士",
+            "HBM4E",
+            "内存",
+            "AI硬件"
+          ]
+        },
+        {
+          "id": "amd-ryzen-japan-market-share-20261228",
+          "title": "AMD 锐龙处理器称霸日本秋叶原市场：占有率达 70%，部分零售商峰值突破 90%",
+          "summary": "根据日本 ITmedia 对秋叶原主流硬件零售商 2026 年度 CPU 销售数据的统计，AMD 锐龙处理器在当地市场占有率高达 70%，部分店铺的销量占比甚至达到了 90% 的历史新高。",
+          "why_it_matters": "AMD 在零售市场的压倒性表现反映出其在 DIY 玩家群体中的强大统治力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/amd-ryzen-accounted-for-70-of-japans-akihabara-cpu-sales-reaching-90-at-some-store",
+          "published_at": "2026-12-28T18:32:34+08:00",
+          "collected_at": "2026-12-28T20:30:29+08:00",
+          "importance": "high",
+          "tags": [
+            "AMD",
+            "锐龙",
+            "CPU",
+            "市场份额"
+          ]
+        },
+        {
+          "id": "asus-ces-2027-gpu-tease-adjustment-20261228",
+          "title": "华硕悄然从 CES 2027 预热中移除“下一代显卡”字眼，转而聚焦创新电源与散热解决方案",
+          "summary": "华硕修改了即将于 1 月 5 日举办的 ROG 展前活动通稿，删除了关于“下一代显卡”的暗示，暗示本次展会将不会有革命性的消费级 GPU 新品亮相，重点转向周边及电源方案。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+          "published_at": "2026-12-28T19:30:00+08:00",
+          "collected_at": "2026-12-28T20:30:29+08:00",
+          "importance": "medium",
+          "tags": [
+            "华硕",
+            "CES 2027",
+            "显卡",
+            "ROG"
+          ]
+        },
+        {
+          "id": "asrock-ces-2027-monitors-20261228",
+          "title": "华擎发布多款 CES 2027 重磅显示器：涵盖 32 英寸 4K 240Hz Tandem WOLED 与 520Hz IPS",
+          "summary": "华擎在 CES 2027 前夕推出全新 Taichi OLED 与 Phantom Gaming 系列显示器，亮点包括采用 Tandem WOLED 技术的 32 英寸 4K 240Hz 旗舰型号，以及主打超高刷的 520Hz 三模 IPS 显示器。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/asrock-unveils-32-inch-4k-240hz-tandem-woled-and-520hz-triple-mode-ips-gaming-monitors",
+          "published_at": "2026-12-28T19:49:03+08:00",
+          "collected_at": "2026-12-28T20:30:29+08:00",
+          "importance": "medium",
+          "tags": [
+            "华擎",
+            "CES 2027",
+            "显示器",
+            "OLED"
+          ]
+        },
+        {
+          "id": "asrock-z990-taichi-nova-lake-20261228",
+          "title": "华擎提前亮相五款基于 Z990 芯片组的 Taichi 主板，专为英特尔 Nova Lake 处理器打造",
+          "summary": "随着英特尔下一代 Nova Lake 处理器临近，华擎抢先公布了五款采用全新 LGA-1954 接口的旗舰级 Z990 Taichi 系列主板，全面升级供电与扩展规格。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/asrock-unveils-five-z990-taichi-motherboards-for-intel-nova-lake-cpus",
+          "published_at": "2026-12-28T19:03:28+08:00",
+          "collected_at": "2026-12-28T20:30:29+08:00",
+          "importance": "medium",
+          "tags": [
+            "华擎",
+            "主板",
+            "英特尔",
+            "Nova Lake"
+          ]
+        },
+        {
+          "id": "microsoft-windows-xp-bliss-no-ai-20261228",
+          "title": "微软官方澄清：Windows 11 近期推出的经典 XP Bliss 壁纸致敬之作绝未使用 AI 生成",
+          "summary": "针对引发争议的 Windows 11 现代版 Bliss 壁纸，微软 Windows 设计副总裁公开回应称，该作品由内部设计团队纯手工精心创作，并未借助任何生成式 AI 技术。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "official",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
+          "published_at": "2026-12-28T20:10:00+08:00",
+          "collected_at": "2026-12-28T20:30:29+08:00",
+          "importance": "medium",
+          "tags": [
+            "微软",
+            "Windows 11",
+            "壁纸",
+            "设计"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-28T15-26",
       "generated_at": "2026-12-28T15:26:34+08:00",
@@ -3083,29 +3233,6 @@
             "CXL",
             "数据中心"
           ]
-        },
-        {
-          "id": "intel-nova-lake-p-xe3p-fp8-mesa-20261223",
-          "title": "英特尔“Nova Lake-P”的 Xe3P 核显在 Mesa 驱动中正式获得原生的 FP8 支持",
-          "summary": "英特尔即将推出的 Nova Lake-P 处理器及其集成核显（采用与 Crescent Island 相同的 Xe3P 架构）已在 Linux 内核模块及 Mesa 驱动中完成了必要的 enablement，正式支持 FP8 计算。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356070/intels-nova-lake-p-xe3p-graphics-gain-fp8-support-in-mesa-drivers",
-          "published_at": "2026-12-23T18:12:26+08:00",
-          "collected_at": "2026-12-24T03:19:23+08:00",
-          "importance": "medium",
-          "tags": [
-            "英特尔",
-            "Nova Lake",
-            "Mesa驱动"
-          ]
         }
       ]
     },
@@ -3230,29 +3357,6 @@
           ]
         },
         {
-          "id": "ps5-jailbreak-firmware-1423-20261223",
-          "title": "PS5 越狱进度推进至固件 14.23，开发团队计划圣诞前实现完整 14.42 支持",
-          "summary": "由多位安全开发者合作利用 WebKit 漏洞链打造的全新 PlayStation 5 越狱项目“ElNino”正式发布，并在假日期间持续推进高版本固件适配。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/ps5-jailbreak-reaches-firmware-14-23-developers-claim-full-14-42-support-ahead-of-christmas",
-          "published_at": "2026-12-23T19:40:32+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "medium",
-          "tags": [
-            "PS5",
-            "越狱",
-            "主机"
-          ]
-        },
-        {
           "id": "hltv-top-20-dem0n-20261224",
           "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：dem0n 位列第 20 位",
           "summary": "乌克兰步枪手 dem0n 在其职业生涯的首个新秀赛季中表现优异，从青训梯队脱颖而出，成功入选由多方机构联合评选的年度 Top 20 选手。",
@@ -3303,30 +3407,6 @@
             "SSD",
             "JAXA",
             "航天存储"
-          ]
-        },
-        {
-          "id": "trendforce-nand-dram-forecast-2027-2026-12-23",
-          "title": "趋势科技预测 2027 年 NAND 闪存轻度过剩并改善 DRAM 供应，美国对华合规限制挤压云厂商收入",
-          "summary": "分析机构 TrendForce 指出，由于美商务部对中国 AI 实验室远程访问美国加速器的限制打击了服务器需求，2027 年 NAND 与 DRAM 价格或将面临下行调整。",
-          "why_it_matters": "直接影响全球存储芯片市场走向及各大云服务商的资本开支规划。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 72,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
-          "published_at": "2026-12-23T20:30:00+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "high",
-          "tags": [
-            "TrendForce",
-            "DRAM",
-            "NAND",
-            "存储行情"
           ]
         },
         {
@@ -3398,178 +3478,6 @@
             "三星",
             "半导体",
             "员工奖金"
-          ]
-        },
-        {
-          "id": "hltv-0samas-departs-jijiehao-2026-12-23",
-          "title": "0SAMAS 宣布正式离队，结束近两年的 JiJieHao 战队生涯",
-          "summary": "反恐精英职业选手 0SAMAS 在效力 JiJieHao 近两年后选择离队，目前正在寻找新的职业发展机遇。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 50,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
-          "published_at": "2026-12-23T19:32:00+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "JiJieHao",
-            "转会动态"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-23T18-56",
-      "generated_at": "2026-12-23T18:56:49+08:00",
-      "items": [
-        {
-          "id": "samsung-sk-hynix-extend-memory-contracts-20261223",
-          "title": "三星与SK海力士将最大内存长协合同期限延长至七年",
-          "summary": "存储巨头三星和SK海力士已将客户长期协议（LTA）的最大合同期限从以往的五年延长至七年。此举反映出行业对长期产能规划和供应链稳定的新调整。",
-          "why_it_matters": "全球主要内存厂商延长长协期限，释放出对未来几年高端存储供需及价格走势的重要风向信号。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
-          "published_at": "2026-12-23T17:57:02+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "high",
-          "tags": [
-            "三星",
-            "SK海力士",
-            "内存",
-            "供应链"
-          ]
-        },
-        {
-          "id": "samsung-display-5200-nit-qd-oled-20261223",
-          "title": "三星显示器发布 5200 尼特 QD-OLED 电视面板及首款 83 英寸型号",
-          "summary": "三星显示器在 CES 2027 前夕公布了新一代 QD-OLED 电视面板阵容，峰值亮度宣称高达 5200 尼特，并首次引入 83 英寸大屏规格。",
-          "why_it_matters": "高亮度与更大尺寸的 QD-OLED 面板发布将进一步推动高端电视市场的画质与规格竞争。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 72,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/samsung-display-announces-5200-nit-qd-oled-tv-panels-and-its-first-83-inch-model",
-          "published_at": "2026-12-23T15:45:12+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "high",
-          "tags": [
-            "三星显示",
-            "QD-OLED",
-            "CES 2027",
-            "面板"
-          ]
-        },
-        {
-          "id": "open-source-nvdriver-rtx4080-20261223",
-          "title": "开源 NVDRIVER 在 73% 的 RTX 4080 计算测试中超越英伟达官方 Linux 驱动",
-          "summary": "由 Rust 编写的实验性开源 Linux 驱动 NVDRIVER 在多项计算基准测试中表现亮眼，在近四分之三的 RTX 4080 测试中性能超越英伟达官方驱动。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 65,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/open-source-nvdriver-outperforms-nvidias-official-linux-driver-in-73-of-rtx-4080-compute-tests",
-          "published_at": "2026-12-23T17:30:19+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "medium",
-          "tags": [
-            "英伟达",
-            "Linux驱动",
-            "开源",
-            "RTX 4080"
-          ]
-        },
-        {
-          "id": "intel-nova-lake-p-fp8-mesa-20261223",
-          "title": "英特尔 Nova Lake-P 的 Xe3P 图形在 Mesa 驱动中获得原生 FP8 支持",
-          "summary": "英特尔即将推出的 Nova Lake-P 处理器集成图形（Xe3P）已在 Linux Mesa 27.0 驱动中合并了原生 8 位浮点（FP8）运算支持。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/intel-nova-lake-p-xe3p-graphics-gain-native-fp8-support-in-linux-drivers",
-          "published_at": "2026-12-23T16:30:42+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "medium",
-          "tags": [
-            "英特尔",
-            "Nova Lake",
-            "Linux驱动",
-            "FP8"
-          ]
-        },
-        {
-          "id": "chatgpt-astra-decodes-handwriting-20261223",
-          "title": "ChatGPT Astra 通过音频录音成功解码手写笔迹",
-          "summary": "研究显示，ChatGPT Astra 能够仅通过解析书写时的笔触音频录音，构建自己的音频解码器并准确还原陌生写者的完整句子。",
-          "why_it_matters": "",
-          "category_id": "ai",
-          "category_name": "AI 前沿",
-          "subcategory_id": "ai-models",
-          "subcategory_name": "模型与发布",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 60,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
-          "published_at": "2026-12-23T19:00:00+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "medium",
-          "tags": [
-            "OpenAI",
-            "ChatGPT Astra",
-            "多模态",
-            "音频解码"
-          ]
-        },
-        {
-          "id": "nintendo-ai-lossless-compression-20261223",
-          "title": "任天堂探索利用 AI 驱动的无损压缩技术来减小游戏文件体积",
-          "summary": "任天堂于 12 月 17 日公开的一项专利申请显示，公司正研究利用神经网络对游戏数据进行压缩，以此降低游戏文件的存储占用。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/nintendo-explores-ai-powered-lossless-compression-to-reduce-game-file-sizes",
-          "published_at": "2026-12-23T18:38:45+08:00",
-          "collected_at": "2026-12-23T18:56:49+08:00",
-          "importance": "medium",
-          "tags": [
-            "任天堂",
-            "AI压缩",
-            "专利"
           ]
         }
       ]

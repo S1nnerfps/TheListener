@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-28T15:26:34+08:00",
-  "total_archived": 100,
+  "updated_at": "2026-12-28T20:30:29+08:00",
+  "total_archived": 102,
   "items": [
+    {
+      "id": "sk-hynix-hbm4e-mass-production-20261228",
+      "title": "SK 海力士宣布率先实现 32GB HBM4E 内存量产：速率突破 16 Gbps",
+      "summary": "SK 海力士官方确认已提前完成 HBM4E 内存的开发工作并正式启动大规模量产，单颗容量达 32GB，运行速度超过 16 Gbps，为下一代高性能 AI 处理器提供关键显存支撑。",
+      "why_it_matters": "HBM4E 的量产将直接加速下一代 AI 算力芯片的落地，巩固其在高端内存市场的领先地位。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "official",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds",
+      "published_at": "2026-12-28T20:32:24+08:00",
+      "collected_at": "2026-12-28T20:30:29+08:00",
+      "importance": "high",
+      "tags": [
+        "SK海力士",
+        "HBM4E",
+        "内存",
+        "AI硬件"
+      ]
+    },
+    {
+      "id": "amd-ryzen-japan-market-share-20261228",
+      "title": "AMD 锐龙处理器称霸日本秋叶原市场：占有率达 70%，部分零售商峰值突破 90%",
+      "summary": "根据日本 ITmedia 对秋叶原主流硬件零售商 2026 年度 CPU 销售数据的统计，AMD 锐龙处理器在当地市场占有率高达 70%，部分店铺的销量占比甚至达到了 90% 的历史新高。",
+      "why_it_matters": "AMD 在零售市场的压倒性表现反映出其在 DIY 玩家群体中的强大统治力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/amd-ryzen-accounted-for-70-of-japans-akihabara-cpu-sales-reaching-90-at-some-store",
+      "published_at": "2026-12-28T18:32:34+08:00",
+      "collected_at": "2026-12-28T20:30:29+08:00",
+      "importance": "high",
+      "tags": [
+        "AMD",
+        "锐龙",
+        "CPU",
+        "市场份额"
+      ]
+    },
     {
       "id": "intel-core-ultra-9-4970k-bfc-uk-retail-20261228",
       "title": "英特尔酷睿 Ultra 9 4970K BFC 现身英国零售商：标价 558 英镑",

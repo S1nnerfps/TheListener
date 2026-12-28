@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 15:26 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 20:30 (CST)。
 
 
 
@@ -29,6 +29,12 @@
 
 
 
+
+
+## 2026-12-28 20:30 同步归档（+2 条）
+
+- **[显卡与二手]** **SK 海力士宣布率先实现 32GB HBM4E 内存量产：速率突破 16 Gbps**（2026-12-28 · 官方 · S:85）— HBM4E 的量产将直接加速下一代 AI 算力芯片的落地，巩固其在高端内存市场的领先地位。 [VideoCardz](https://videocardz.com/newz/sk-hynix-begins-mass-production-of-32gb-hbm4e-memory-with-over-16-gbps-speeds)
+- **[显卡与二手]** **AMD 锐龙处理器称霸日本秋叶原市场：占有率达 70%，部分零售商峰值突破 90%**（2026-12-28 · 媒体 · S:75）— AMD 在零售市场的压倒性表现反映出其在 DIY 玩家群体中的强大统治力。 [VideoCardz](https://videocardz.com/newz/amd-ryzen-accounted-for-70-of-japans-akihabara-cpu-sales-reaching-90-at-some-store)
 
 ## 2026-12-28 15:26 同步归档（+2 条）
 
