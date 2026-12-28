@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-28T20:30:29+08:00",
-  "total_archived": 102,
+  "updated_at": "2026-12-29T01:16:54+08:00",
+  "total_archived": 105,
   "items": [
+    {
+      "id": "us-removes-cxmt-from-restricted-list-20261229",
+      "title": "美国政府正式解除对长鑫存储（CXMT）的出口与制裁限制",
+      "summary": "美国国防部与商务部发布文件，宣布将中国本土主流内存制造商长鑫存储（CXMT）从军事禁运及限制企业名单中正式移除，此举将允许更多DRAM产品流向联邦承包商及更广泛的合规市场。",
+      "why_it_matters": "标志着美中在半导体及关键存储供应链政策上的阶段性调整，对全球DRAM市场格局及国产存储产业链产生重大影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "official",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+      "published_at": "2026-12-29T01:15:00+08:00",
+      "collected_at": "2026-12-29T01:16:54+08:00",
+      "importance": "high",
+      "tags": [
+        "CXMT",
+        "存储",
+        "半导体",
+        "地缘政治"
+      ]
+    },
+    {
+      "id": "modders-unlock-rtx-40-cuda-cores-20261228",
+      "title": "【爆料】极客社区通过自制刷机工具成功解锁 RTX 40 系列被屏蔽的 CUDA 核心",
+      "summary": "开源社区针对 Ada Lovelace 架构推出的定制工具现已演变为核心解锁神器，部分 RTX 4080 及 RTX 4090 用户通过刷新自制固件成功启用了原本被官方屏蔽的额外 CUDA 核心。",
+      "why_it_matters": "消费级显卡硬件规格遭社区逆向破解并“免费增容”，打破了英伟达严苛的芯片分级与AI限制防线。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "rumor",
+      "signal_score": 78,
+      "confidence": "likely",
+      "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-geforce-rtx-40-gpus",
+      "published_at": "2026-12-28T22:46:50+08:00",
+      "collected_at": "2026-12-29T01:16:54+08:00",
+      "importance": "high",
+      "tags": [
+        "NVIDIA",
+        "RTX 40",
+        "破解",
+        "CUDA"
+      ]
+    },
+    {
+      "id": "anthropic-disables-claude-desktop-umber-finch-20261228",
+      "title": "Anthropic 紧急下线 Claude 桌面端隐式组件“Umber Finch”：涉嫌违规收集系统软硬件敏感数据",
+      "summary": "在遭遇社区猛烈抨击其涉嫌内置“间谍软件”后，Anthropic 官方确认并禁用了桌面端应用中名为 Umber Finch 的隐式遥测组件，该组件曾可被动统计算力特征、键盘敲击次数及硬件标识。",
+      "why_it_matters": "大厂AI桌面客户端的隐私边界与过度数据收集行为再次引发强烈反弹，迫使开发商紧急妥协。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+      "published_at": "2026-12-28T23:05:00+08:00",
+      "collected_at": "2026-12-29T01:16:54+08:00",
+      "importance": "high",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "隐私安全",
+        "AI工具"
+      ]
+    },
     {
       "id": "sk-hynix-hbm4e-mass-production-20261228",
       "title": "SK 海力士宣布率先实现 32GB HBM4E 内存量产：速率突破 16 Gbps",

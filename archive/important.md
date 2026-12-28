@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-28 20:30 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 01:16 (CST)。
 
 
 
@@ -30,6 +30,13 @@
 
 
 
+
+
+## 2026-12-29 01:16 同步归档（+3 条）
+
+- **[存储 SSD/HDD]** **美国政府正式解除对长鑫存储（CXMT）的出口与制裁限制**（2026-12-29 · 官方 · S:85）— 标志着美中在半导体及关键存储供应链政策上的阶段性调整，对全球DRAM市场格局及国产存储产业链产生重大影响。 [Tom's Hardware](https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies)
+- **[显卡与二手]** **【爆料】极客社区通过自制刷机工具成功解锁 RTX 40 系列被屏蔽的 CUDA 核心**（2026-12-28 · 传闻 · S:78）— 消费级显卡硬件规格遭社区逆向破解并“免费增容”，打破了英伟达严苛的芯片分级与AI限制防线。 [VideoCardz](https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-geforce-rtx-40-gpus)
+- **[模型与发布]** **Anthropic 紧急下线 Claude 桌面端隐式组件“Umber Finch”：涉嫌违规收集系统软硬件敏感数据**（2026-12-28 · 媒体 · S:75）— 大厂AI桌面客户端的隐私边界与过度数据收集行为再次引发强烈反弹，迫使开发商紧急妥协。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse)
 
 ## 2026-12-28 20:30 同步归档（+2 条）
 

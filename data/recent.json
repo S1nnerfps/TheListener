@@ -1,7 +1,253 @@
 {
-  "updated_at": "2026-12-28T20:30:29+08:00",
+  "updated_at": "2026-12-29T01:16:54+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-29T01-16",
+      "generated_at": "2026-12-29T01:16:54+08:00",
+      "items": [
+        {
+          "id": "us-removes-cxmt-from-restricted-list-20261229",
+          "title": "美国政府正式解除对长鑫存储（CXMT）的出口与制裁限制",
+          "summary": "美国国防部与商务部发布文件，宣布将中国本土主流内存制造商长鑫存储（CXMT）从军事禁运及限制企业名单中正式移除，此举将允许更多DRAM产品流向联邦承包商及更广泛的合规市场。",
+          "why_it_matters": "标志着美中在半导体及关键存储供应链政策上的阶段性调整，对全球DRAM市场格局及国产存储产业链产生重大影响。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "official",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "published_at": "2026-12-29T01:15:00+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "high",
+          "tags": [
+            "CXMT",
+            "存储",
+            "半导体",
+            "地缘政治"
+          ]
+        },
+        {
+          "id": "modders-unlock-rtx-40-cuda-cores-20261228",
+          "title": "【爆料】极客社区通过自制刷机工具成功解锁 RTX 40 系列被屏蔽的 CUDA 核心",
+          "summary": "开源社区针对 Ada Lovelace 架构推出的定制工具现已演变为核心解锁神器，部分 RTX 4080 及 RTX 4090 用户通过刷新自制固件成功启用了原本被官方屏蔽的额外 CUDA 核心。",
+          "why_it_matters": "消费级显卡硬件规格遭社区逆向破解并“免费增容”，打破了英伟达严苛的芯片分级与AI限制防线。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "rumor",
+          "signal_score": 78,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-geforce-rtx-40-gpus",
+          "published_at": "2026-12-28T22:46:50+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "high",
+          "tags": [
+            "NVIDIA",
+            "RTX 40",
+            "破解",
+            "CUDA"
+          ]
+        },
+        {
+          "id": "anthropic-disables-claude-desktop-umber-finch-20261228",
+          "title": "Anthropic 紧急下线 Claude 桌面端隐式组件“Umber Finch”：涉嫌违规收集系统软硬件敏感数据",
+          "summary": "在遭遇社区猛烈抨击其涉嫌内置“间谍软件”后，Anthropic 官方确认并禁用了桌面端应用中名为 Umber Finch 的隐式遥测组件，该组件曾可被动统计算力特征、键盘敲击次数及硬件标识。",
+          "why_it_matters": "大厂AI桌面客户端的隐私边界与过度数据收集行为再次引发强烈反弹，迫使开发商紧急妥协。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+          "published_at": "2026-12-28T23:05:00+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "high",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "隐私安全",
+            "AI工具"
+          ]
+        },
+        {
+          "id": "ps5-gains-linux-multiboot-and-m2-boot-20261228",
+          "title": "【热议】PlayStation 5 迎来重大自制突破：实现多系统 Linux 引导与无 USB 的 M.2 直启",
+          "summary": "继近期 Linux 在 PS5 上初步落地后，极客开发者再度攻克难关，为主机引入了多重 Linux 发行版引导支持，并成功摆脱对前置 USB 接口的依赖，实现从内置 M.2 固态硬盘直接启动。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "community_hot",
+          "signal_score": 68,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb",
+          "published_at": "2026-12-28T22:03:42+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "PS5",
+            "Linux",
+            "自制固件",
+            "主机破解"
+          ]
+        },
+        {
+          "id": "huawei-patent-1point4nm-duv-interconnects-20261228",
+          "title": "【爆料】华为最新专利曝光：探讨利用多重曝光 DUV 光刻实现 1.4nm 级芯片互连的无 EUV 路径",
+          "summary": "分析师指出华为新近提交的一项专利展示了利用干式 DUV 或浸没式 DUV 扫描仪，通过 6X 多重图形曝光技术在无 EUV 设备下实现 1.4nm 节点级芯片互连制造的可能性。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "rumor",
+          "signal_score": 66,
+          "confidence": "unconfirmed",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1.4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-y",
+          "published_at": "2026-12-28T22:30:00+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "华为",
+            "半导体专利",
+            "DUV",
+            "EUV"
+          ]
+        },
+        {
+          "id": "niko-hltv-top-20-players-2026-20261229",
+          "title": "HLTV 正式公布 2026 年度世界前二十选手榜单：NiKo 荣膺第 15 位",
+          "summary": "知名 CS 电竞赛事媒体 HLTV 公布了 2026 年度 TOP 20 选手的第 15 位得主——NiKo。这是他连续第 11 次入围该榜单，并使其成为历史上仅有的第二位在 29 岁之后依然入选该榜单的选手。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "official",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+          "published_at": "2026-12-29T00:00:00+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "HLTV",
+            "NiKo",
+            "电竞"
+          ]
+        },
+        {
+          "id": "switch-2-homebrew-ounce86-pc-games-20261228",
+          "title": "【爆料】传闻未发布的任天堂 Switch 2 迎来 Ounce86 自制运行环境：可通过转译层流畅运行 PC 3D 大作",
+          "summary": "硬件极客社区正紧锣密鼓针对传闻中的下一代任天堂主机开发名为 Ounce86 的自制方案，旨在利用 Linux 兼容层与 x86 转译技术让 Switch 2 能够原生运行各类传统 PC 游戏。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "rumor",
+          "signal_score": 62,
+          "confidence": "unconfirmed",
+          "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+          "published_at": "2026-12-28T23:35:12+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "Switch 2",
+            "模拟器",
+            "PC游戏",
+            "自制程序"
+          ]
+        },
+        {
+          "id": "asrock-8l-steamos-gaming-pc-ces-2027-20261229",
+          "title": "华擎将在 CES 2027 展出搭载 Radeon RX 9060 XT 的 8L 迷你 SteamOS 游戏主机",
+          "summary": "华擎宣布将在即将开幕的 CES 2027 上推出基于 DeskMeet X600 平台打造、体积极度小巧的 8 升 SteamOS 游戏主机，内部配备 16GB 显存的全新 AMD 显卡，直面客厅生态。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/asrock-to-showcase-8l-steamos-gaming-pc-with-radeon-rx-9060-xt-16gb-at-ces-2027",
+          "published_at": "2026-12-29T00:20:27+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "华擎",
+            "SteamOS",
+            "CES 2027",
+            "迷你主机"
+          ]
+        },
+        {
+          "id": "sk-hynix-3d-dram-shbm-successor-20261228",
+          "title": "SK 海力士前瞻布局：正在研发直接堆叠于计算芯片之上的 3D DRAM（sHBM）作为 HBM 继任者",
+          "summary": "行业消息显示 SK 海力士已开发出名为 sHBM 的新型存储技术构想，将传统的垂直 3D DRAM 直接堆叠并垂直互连在 GPU 等计算芯片裸片上方，以此突破高带宽内存的封装极限。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
+          "published_at": "2026-12-28T20:09:50+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "SK海力士",
+            "HBM",
+            "3D DRAM",
+            "封装技术"
+          ]
+        },
+        {
+          "id": "jeff-geerling-macos-27-arm-workstation-20261228",
+          "title": "极客突破常规：知名开发者在 128 核 ARM 工作站与 Radeon 显卡上成功原生运行 macOS 27",
+          "summary": "在苹果停止对英特尔 Mac 支持并让“黑苹果”看似绝路后，知名科技博主 Jeff Geerling 使用搭载 Ampere Altra Max CPU 与 Radeon RX 9070 XT 的 System76 Thelio Astra 128核工作站成功原生运行了 macOS 27。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356178/modder-runs-macos-27-on-a-128-core-arm-pc-with-a-radeon-rx-9070-xt",
+          "published_at": "2026-12-28T09:26:33+08:00",
+          "collected_at": "2026-12-29T01:16:54+08:00",
+          "importance": "medium",
+          "tags": [
+            "macOS",
+            "ARM工作站",
+            "Hackintosh",
+            "极客整活"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-28T20-30",
       "generated_at": "2026-12-28T20:30:29+08:00",
@@ -3043,29 +3289,6 @@
           ]
         },
         {
-          "id": "philips-evnia-710hz-monitor-20261223",
-          "title": "飞利浦 Evnia 上架 710Hz 三模电竞显示器，国内首发售价约合 238 美元",
-          "summary": "飞利浦在京东上架了 Evnia 27M4N5500VT 三模电竞显示器，主打超高刷新率，国内定价为 1599 元人民币（约合 238 美元）。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/philips-evnia-launches-710hz-triple-mode-gaming-monitor-for-238-in-china",
-          "published_at": "2026-12-23T23:43:11+08:00",
-          "collected_at": "2026-12-24T14:45:07+08:00",
-          "importance": "medium",
-          "tags": [
-            "飞利浦",
-            "电竞显示器",
-            "710Hz"
-          ]
-        },
-        {
           "id": "keychron-g6-he-ultralight-mouse-20261224",
           "title": "Keychron 推出 G6 HE 超轻量无线游戏鼠标：49克重量，支持 8K 回报率与 40K DPI",
           "summary": "Keychron 正式开启 G6 HE Ultralight 无线游戏鼠标预售，该产品结合了霍尔效应磁轴、49 克极致轻量化设计，并具备 8K 轮询率及 40K DPI 性能表现。",
@@ -3119,30 +3342,6 @@
       "generated_at": "2026-12-24T03:19:23+08:00",
       "items": [
         {
-          "id": "nvidia-app-overlay-ssd-bug-20261224",
-          "title": "Nvidia App 截图重灾区：Overlay 缓存 Bug 导致单次截图引发数万次写入、七周吞噬 7TB SSD 寿命",
-          "summary": "用户反馈 Nvidia App 的游戏内悬浮窗（Overlay）存在严重 Bug，在截取单张图片后会不断对一个 5.3MB 的文件进行约 3 万次重复索引，导致部分用户的 Windows 在短短七周内记录了近 7TB 的垃圾写入量。",
-          "why_it_matters": "该 Bug 对用户的高性能固态硬盘（SSD）寿命构成严重威胁，建议玩家密切关注英伟达后续驱动与 App 更新修复。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-          "published_at": "2026-12-24T01:00:00+08:00",
-          "collected_at": "2026-12-24T03:19:23+08:00",
-          "importance": "high",
-          "tags": [
-            "Nvidia",
-            "SSD",
-            "Bug",
-            "硬件"
-          ]
-        },
-        {
           "id": "microsoft-windows-kernel-removal-20261224",
           "title": "微软持续推进 Windows 内核改革：计划彻底将第三方软件（如安全软件）移出内核",
           "summary": "微软在最新博客中重申，自 2024 年启动的计划仍在推进中，旨在将安全等第三方软件彻底移出 Windows 内核，以大幅提升操作系统的整体稳定性和抗崩溃恢复能力。",
@@ -3163,321 +3362,6 @@
             "微软",
             "Windows",
             "内核安全"
-          ]
-        },
-        {
-          "id": "china-inner-mongolia-power-grid-bottleneck-20261224",
-          "title": "电网瓶颈凸显：内蒙古庞大的 34GW AI 数据中心建设受阻，变电站扩容速度滞后",
-          "summary": "尽管内蒙古拥有高达 300 吉瓦的丰富电力发电产能，但当地的电力输配基础设施和变电站扩容速度无法跟上新一轮 AI 数据中心爆发式的增长需求，导致 34GW 的集群建设步伐放缓。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
-          "published_at": "2026-12-24T00:20:00+08:00",
-          "collected_at": "2026-12-24T03:19:23+08:00",
-          "importance": "medium",
-          "tags": [
-            "AI数据中心",
-            "电力供应",
-            "内蒙古"
-          ]
-        },
-        {
-          "id": "pewdiepie-odysseus-ai-prompt-injection-20261224",
-          "title": "PewDiePie 的“无审查”AI Agent Odysseus 曝出严重提示词注入漏洞",
-          "summary": "安全研究员发现，由 PewDiePie 推出的自托管 AI 工作空间 Odysseus 存在安全隐患，恶意攻击者可以通过 RSS 标题、URL、CalDAV 日历邀请及 MCP 输出植入恶意指令，实现提示词注入。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 60,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
-          "published_at": "2026-12-23T23:51:50+08:00",
-          "collected_at": "2026-12-24T03:19:23+08:00",
-          "importance": "medium",
-          "tags": [
-            "AI安全",
-            "提示词注入",
-            "漏洞"
-          ]
-        },
-        {
-          "id": "panmnesia-amd-cxl-ai-datacenter-20261224",
-          "title": "Panmnesia 宣布与 AMD 展开合作，共同推进基于 CXL 技术的 AI 数据中心内存扩展",
-          "summary": "链接解决方案开发商 Panmnesia 宣布将与 AMD 建立合作关系，针对 AI 数据中心的高密度需求，共同开发和部署基于 CXL（Compute Express Link）标准的内存扩展方案。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356077/panmnesia-collaborates-with-amd-to-advance-cxl-based-ai-data-centers",
-          "published_at": "2026-12-24T01:01:28+08:00",
-          "collected_at": "2026-12-24T03:19:23+08:00",
-          "importance": "medium",
-          "tags": [
-            "AMD",
-            "CXL",
-            "数据中心"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-24T00-52",
-      "generated_at": "2026-12-24T00:52:55+08:00",
-      "items": [
-        {
-          "id": "chinese-firms-nvidia-chips-filings-20261224",
-          "title": "财报公开文件披露：2023 至 2026 年间中国企业签署超 5.12 亿美元受限英伟达芯片大单",
-          "summary": "通过对公开股票交易所文件的深度调查显示，尽管受到严格的出口管制，中国企业在过去几年中依然通过各类公开渠道签署了数亿美元的受限英伟达 AI 芯片采购协议。",
-          "why_it_matters": "揭示了在严苛地缘政治与出口限制下，市场对高端 AI 算力的强劲韧性与持续追踪轨迹。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 85,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-          "published_at": "2026-12-24T00:40:00+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "high",
-          "tags": [
-            "NVIDIA",
-            "AI芯片",
-            "供应链"
-          ]
-        },
-        {
-          "id": "custom-ai-chips-outsell-gpus-2027-20261223",
-          "title": "行业预测：定制 AI 芯片有望于 2027 年在销量上超越传统 GPU",
-          "summary": "随着各大云厂商与超大规模数据中心加速自研 ASIC 硅片，AI  агенты 与定制芯片的崛起正对英伟达 CUDA 生态构成潜在分流风险，重塑高性能计算市场格局。",
-          "why_it_matters": "预示着全球 AI 硬件市场将从单一 GPU 垄断向多元化定制硅片（ASIC）时代加速过渡。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 82,
-          "confidence": "likely",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-          "published_at": "2026-12-23T23:00:00+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "high",
-          "tags": [
-            "AI芯片",
-            "GPU",
-            "定制硬件"
-          ]
-        },
-        {
-          "id": "china-aligned-agentic-ai-attacks-20261223",
-          "title": "安全机构报告：发现针对美国半导体与政府机构的 Agentic AI 自动化黑客攻击行为",
-          "summary": "身份和访问管理公司 Okta 检测到新型由代理式 AI 驱动的网络攻击模式，攻击者利用渗透测试工具针对美国芯片制造商及公共机构的弱安全策略进行自动化利用。",
-          "why_it_matters": "标志着网络攻防正式进入高智能、自动化且以 Agent 为核心的新阶段，半导体供应链安全面临严峻挑战。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 78,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-ga",
-          "published_at": "2026-12-23T21:30:00+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "high",
-          "tags": [
-            "网络安全",
-            "Agentic AI",
-            "半导体安全"
-          ]
-        },
-        {
-          "id": "noexcuse-mod-amd-rx-6000-7000-20261223",
-          "title": "社区推出“NoExcuse”Mod：为 AMD RX 6000/7000 显卡带来 6 倍机器学习多帧生成",
-          "summary": "开源社区玩家开发出突破性的 NoExcuse-FG 补丁，让较早架构的 AMD 显卡也能享受到高达 6 倍的机器学习插帧多帧生成技术及更强的 FSR 超分升级。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
-          "published_at": "2026-12-23T22:30:00+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "medium",
-          "tags": [
-            "AMD",
-            "显卡",
-            "帧生成",
-            "Mod"
-          ]
-        },
-        {
-          "id": "intel-core-ultra-9-4950k-geekbench-20261224",
-          "title": "【爆料】英特尔 Core Ultra 9 4950K 现身 Geekbench：5.4 GHz 性能与次世代型号交锋",
-          "summary": "具备 28 核与 36MB 缓存的 Intel Core Ultra 9 4950K 工程样机跑分流出，在 5.4 GHz 频率下展现出强劲的旗舰级多核竞争力。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 65,
-          "confidence": "likely",
-          "url": "https://videocardz.com/newz/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak",
-          "published_at": "2026-12-24T00:36:55+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "medium",
-          "tags": [
-            "Intel",
-            "CPU",
-            "Geekbench"
-          ]
-        },
-        {
-          "id": "hltv-top-20-dem0n-20261224",
-          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：dem0n 位列第 20 位",
-          "summary": "乌克兰步枪手 dem0n 在其职业生涯的首个新秀赛季中表现优异，从青训梯队脱颖而出，成功入选由多方机构联合评选的年度 Top 20 选手。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 60,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
-          "published_at": "2026-12-24T00:00:00+08:00",
-          "collected_at": "2026-12-24T00:52:55+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "HLTV",
-            "电竞"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-23T22-23",
-      "generated_at": "2026-12-23T22:23:27+08:00",
-      "items": [
-        {
-          "id": "kioxia-jaxa-space-ssd-2026-12-23",
-          "title": "铠侠获得 JAXA 资助，开发可在轨道上以 150°C 高温实现自愈的航天级 SSD",
-          "summary": "铠侠赢得日本宇宙航空研究开发机构（JAXA）资金支持，正开发利用近地轨道高温来恢复闪存磨损的专用 SSD 固件，以应对轨道数据中心与宇宙射线的挑战。",
-          "why_it_matters": "标志着消费级及企业级存储技术向极端太空环境应用迈出创新一步，具备极高的技术前瞻性。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
-          "published_at": "2026-12-23T21:00:00+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "high",
-          "tags": [
-            "铠侠",
-            "SSD",
-            "JAXA",
-            "航天存储"
-          ]
-        },
-        {
-          "id": "google-vrooom-vulkan-driver-2026-12-23",
-          "title": "谷歌开源 VROOOM：基于 Rust 编写、无需 GPU 加速的 CPU 端 Vulkan 1.4 驱动",
-          "summary": "谷歌正式发布 VROOOM（Vulkan Rust Out-of-Order Machine）源码，作为 Mesa Lavapipe 的 Rust 替代方案，提供纯 CPU 运行的 Vulkan 1.4 驱动支持。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/google-open-sources-vrooom-a-cpu-based-vulkan-1-4-driver-written-in-rust",
-          "published_at": "2026-12-23T20:43:22+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "谷歌",
-            "Vulkan",
-            "Rust",
-            "开源驱动"
-          ]
-        },
-        {
-          "id": "steamos-310-nvidia-support-2026-12-23",
-          "title": "SteamOS 3.10 预览版大幅改善英伟达显卡支持，实现近乎稳定的免折腾运行",
-          "summary": "Valve 推出的 SteamOS 3.10.2 预览更新为英伟达 GPU 提供了近乎稳定的开箱即用支持，虽仍需特定的安装步骤，但标志着 SteamOS 跨硬件生态的重要进展。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 66,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-          "published_at": "2026-12-23T21:18:13+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "Valve",
-            "SteamOS",
-            "Nvidia",
-            "Linux"
-          ]
-        },
-        {
-          "id": "samsung-semiconductor-bonus-h2-2026-2026-12-23",
-          "title": "三星半导体员工 2026 下半年将获得高达 100% 基本工资的绩效奖金",
-          "summary": "得益于半导体业务复苏，三星电子计划向半导体部门员工发放最高相当于 100% 基本工资的 H2 绩效奖金，以平衡此前其他部门薪酬引发的内部生产力问题。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 60,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
-          "published_at": "2026-12-23T22:00:00+08:00",
-          "collected_at": "2026-12-23T22:23:27+08:00",
-          "importance": "medium",
-          "tags": [
-            "三星",
-            "半导体",
-            "员工奖金"
           ]
         }
       ]
