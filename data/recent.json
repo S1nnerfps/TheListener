@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-29T04:20:04+08:00",
+  "updated_at": "2026-12-29T07:00:00+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-29T07-00",
+      "generated_at": "2026-12-29T07:00:00+08:00",
+      "items": [
+        {
+          "id": "trump-ai-chip-legislation-20261229",
+          "title": "特朗普表态将不对新对华 AI 芯片限制法案行使否决权，相关法案将自动生效",
+          "summary": "包含 AI Overwatch Act、Chip Security Act 及 MATCH Act 在内的一揽子对华 AI 芯片限制法案预计将在国会获得跨党派多数支持并正式通过成为法律。",
+          "why_it_matters": "美国对华半导体出口管制体系进一步从行政手段转向国会硬性立法。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway",
+          "published_at": "2026-12-29T02:38:36+08:00",
+          "collected_at": "2026-12-29T07:00:00+08:00",
+          "importance": "high",
+          "tags": [
+            "美国制裁",
+            "AI芯片",
+            "地缘政治",
+            "半导体"
+          ]
+        },
+        {
+          "id": "nvidia-middle-east-supply-chain-bribery-20261229",
+          "title": "消息称被制裁的爱尔兰卡特尔涉嫌贿赂英伟达高管，以获取中东供应线 AI 芯片",
+          "summary": "调查报告指出，遭美国制裁的基纳汉（Kinahan）犯罪集团涉嫌通过现金及特权贿赂英伟达高级员工，以非法获取面向中东市场的 AI 芯片。",
+          "why_it_matters": "暴露了当前高端 AI 芯片在地缘政治与黑市供应链管理上的严重漏洞。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "likely",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain",
+          "published_at": "2026-12-29T01:35:00+08:00",
+          "collected_at": "2026-12-29T07:00:00+08:00",
+          "importance": "high",
+          "tags": [
+            "NVIDIA",
+            "AI芯片",
+            "供应链",
+            "合规"
+          ]
+        },
+        {
+          "id": "intel-xe4-druid-timeline-20261229",
+          "title": "爆料称英特尔 Xe4 \"Druid\" 消费级架构或在本十年内无缘桌面显卡",
+          "summary": "据知名硬件爆料人 Jaykihn 透露，英特尔下一代 Xe4 \"Druid\" 消费级显卡可能不会在2030年之前推出，这意味着英特尔在独立显卡规划上可能发生重大战略调整。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "rumor",
+          "signal_score": 65,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356206/intel-xe4-druid-graphics-may-not-reach-consumer-chips-this-decade-says-leaker",
+          "published_at": "2026-12-29T06:59:52+08:00",
+          "collected_at": "2026-12-29T07:00:00+08:00",
+          "importance": "medium",
+          "tags": [
+            "Intel",
+            "GPU",
+            "Xe4",
+            "Druid"
+          ]
+        },
+        {
+          "id": "asrock-ces-2027-preview-20261229",
+          "title": "华擎提前展示 CES 2027 旗舰阵容：涵盖 Z990 主板、3000W 电源及 520Hz 显示器",
+          "summary": "华擎在展前公布了庞大的新品矩阵，包括采用创新 M.2 布局的 Intel Z990 主板、巨型 3000W 电源、520Hz 三模电竞显示器及高端水冷散热器。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+          "published_at": "2026-12-29T00:50:00+08:00",
+          "collected_at": "2026-12-29T07:00:00+08:00",
+          "importance": "medium",
+          "tags": [
+            "ASRock",
+            "CES 2027",
+            "主板",
+            "电源"
+          ]
+        },
+        {
+          "id": "asus-rog-he-keyboard-ces-2027-20261229",
+          "title": "华硕预热 CES 2027 新品：将推出全新无线 ROG HE 磁轴游戏键盘",
+          "summary": "华硕计划在 CES 2027 上发布搭载霍尔效应（磁轴）技术的升级版无线 ROG HE 游戏键盘，进一步扩充其高端电竞外设生态。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356191/asus-teases-new-wireless-rog-he-gaming-keyboard-for-ces-launch",
+          "published_at": "2026-12-29T03:25:10+08:00",
+          "collected_at": "2026-12-29T07:00:00+08:00",
+          "importance": "medium",
+          "tags": [
+            "ASUS",
+            "ROG",
+            "CES 2027",
+            "外设"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-29T04-20",
       "generated_at": "2026-12-29T04:20:04+08:00",
@@ -3415,29 +3541,6 @@
             "微软",
             "Windows 11",
             "AI编程"
-          ]
-        },
-        {
-          "id": "keychron-g6-he-ultralight-mouse-20261224",
-          "title": "Keychron 推出 G6 HE 超轻量无线游戏鼠标：49克重量，支持 8K 回报率与 40K DPI",
-          "summary": "Keychron 正式开启 G6 HE Ultralight 无线游戏鼠标预售，该产品结合了霍尔效应磁轴、49 克极致轻量化设计，并具备 8K 轮询率及 40K DPI 性能表现。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 56,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
-          "published_at": "2026-12-24T05:36:57+08:00",
-          "collected_at": "2026-12-24T14:45:07+08:00",
-          "importance": "medium",
-          "tags": [
-            "Keychron",
-            "游戏鼠标",
-            "磁轴"
           ]
         },
         {

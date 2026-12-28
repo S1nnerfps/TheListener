@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 04:20 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 07:00 (CST)。
 
 
 
@@ -32,6 +32,12 @@
 
 
 
+
+
+## 2026-12-29 07:00 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **特朗普表态将不对新对华 AI 芯片限制法案行使否决权，相关法案将自动生效**（2026-12-29 · 媒体 · S:75）— 美国对华半导体出口管制体系进一步从行政手段转向国会硬性立法。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway)
+- **[存储 SSD/HDD]** **消息称被制裁的爱尔兰卡特尔涉嫌贿赂英伟达高管，以获取中东供应线 AI 芯片**（2026-12-29 · 媒体 · S:72）— 暴露了当前高端 AI 芯片在地缘政治与黑市供应链管理上的严重漏洞。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain)
 
 ## 2026-12-29 04:20 同步归档（+1 条）
 
