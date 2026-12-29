@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-29T15:41:53+08:00",
-  "total_archived": 109,
+  "updated_at": "2026-12-29T19:42:38+08:00",
+  "total_archived": 111,
   "items": [
+    {
+      "id": "moore-threads-mtt-s180-gpu-20261229",
+      "title": "摩尔线程发布 MTT S180 游戏显卡：搭载 96GB 显存与双芯架构",
+      "summary": "摩尔线程公布全新游戏显卡 MTT S180，采用双芯硅片设计，综合 FP32 算力达 57.6 TFLOPS，并配备高达 96GB 的超大显存，预计将吸引大量 AI 推理与高性能计算用户。",
+      "why_it_matters": "标志着国产 GPU 在大显存和双芯架构设计上迈出重要一步，兼顾游戏性能与 AI 推理市场需求。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory",
+      "published_at": "2026-12-29T18:29:27+08:00",
+      "collected_at": "2026-12-29T19:42:38+08:00",
+      "importance": "high",
+      "tags": [
+        "摩尔线程",
+        "GPU",
+        "大显存",
+        "AI推理"
+      ]
+    },
+    {
+      "id": "aurora-silicon-m4-max-linux-battery-20261229",
+      "title": "开源 Linux 项目 Aurora Silicon 宣称大幅提升 M4 Max Mac 续航：桌面待机达 32.7 小时",
+      "summary": "开源 Linux-on-Mac 项目 Aurora Silicon 通过针对驱动程序的深度优化与补丁，使 M4 Max MacBook Pro 的桌面续航提升近 3 倍（达到 32.7 小时），主要得益于将 GPU 唤醒频率大幅降低。",
+      "why_it_matters": "突破了 Apple Silicon 运行 Linux 系统的长期功耗瓶颈，为 ARM Mac 的开源生态带来里程碑式进展。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+      "published_at": "2026-12-29T19:30:00+08:00",
+      "collected_at": "2026-12-29T19:42:38+08:00",
+      "importance": "high",
+      "tags": [
+        "Linux",
+        "Apple Silicon",
+        "M4 Max",
+        "续航优化"
+      ]
+    },
     {
       "id": "china-comprehensive-ai-law-draft-20261229",
       "title": "我国顶级立法机关拟审议全新全方位 AI 法案草案，涵盖 81 条条款",

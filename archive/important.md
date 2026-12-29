@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 15:41 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 19:42 (CST)。
 
 
 
@@ -34,6 +34,12 @@
 
 
 
+
+
+## 2026-12-29 19:42 同步归档（+2 条）
+
+- **[显卡与二手]** **摩尔线程发布 MTT S180 游戏显卡：搭载 96GB 显存与双芯架构**（2026-12-29 · 媒体 · S:75）— 标志着国产 GPU 在大显存和双芯架构设计上迈出重要一步，兼顾游戏性能与 AI 推理市场需求。 [TechPowerUp](https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory)
+- **[存储 SSD/HDD]** **开源 Linux 项目 Aurora Silicon 宣称大幅提升 M4 Max Mac 续航：桌面待机达 32.7 小时**（2026-12-29 · 媒体 · S:72）— 突破了 Apple Silicon 运行 Linux 系统的长期功耗瓶颈，为 ARM Mac 的开源生态带来里程碑式进展。 [Tom's Hardware](https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent)
 
 ## 2026-12-29 15:41 同步归档（+1 条）
 
