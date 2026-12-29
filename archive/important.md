@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 23:28 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 01:33 (CST)。
 
 
 
@@ -36,6 +36,13 @@
 
 
 
+
+
+## 2026-12-30 01:33 同步归档（+3 条）
+
+- **[显卡与二手]** **开发者推出 Ally FrameGen：利用 AMD 50 TOPS NPU 为 ROG Xbox Ally X 提供免费 4 倍帧生成**（2026-12-29 · 媒体 · S:75）— 标志着掌机端 NPU 算力在图形渲染与 AI 游戏补帧领域的首次深度实用化落地。 [VideoCardz](https://videocardz.com/newz/rog-xbox-ally-x-gets-free-4x-frame-generation-tool-powered-by-amd-npu)
+- **[显卡与二手]** **【爆料】极客成功无损解锁 GeForce RTX 4080 全部 10,240 个 CUDA 核心**（2026-12-29 · 传闻 · S:72）— 通过非官方手段大幅释放前代显卡算力，可能对二手高端显卡市场与技术破解产生深远影响。 [VideoCardz](https://videocardz.com/newz/overclocker-unlocks-all-10240-cuda-cores-on-geforce-rtx-4080)
+- **[显卡与二手]** **【爆料】消息称英特尔或取消消费级 Arc Xe4 "Druid" 独立显卡计划**（2026-12-29 · 传闻 · S:70）— 预示着英特尔独立显卡战略将进行重大调整，ARC 系列市场前景面临变数。 [VideoCardz](https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus)
 
 ## 2026-12-29 23:28 同步归档（+4 条）
 

@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-29T23:28:16+08:00",
-  "total_archived": 115,
+  "updated_at": "2026-12-30T01:33:08+08:00",
+  "total_archived": 118,
   "items": [
+    {
+      "id": "rog-xbox-ally-x-framegen-2026-12-29",
+      "title": "开发者推出 Ally FrameGen：利用 AMD 50 TOPS NPU 为 ROG Xbox Ally X 提供免费 4 倍帧生成",
+      "summary": "独立开发者发布了 Ally FrameGen 工具，专为 ROG Xbox Ally X 掌机设计，能够直接借助 AMD 芯片内置的 50 TOPS NPU 算力实现高达 4 倍的帧生成加速。",
+      "why_it_matters": "标志着掌机端 NPU 算力在图形渲染与 AI 游戏补帧领域的首次深度实用化落地。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/rog-xbox-ally-x-gets-free-4x-frame-generation-tool-powered-by-amd-npu",
+      "published_at": "2026-12-29T22:48:08+08:00",
+      "collected_at": "2026-12-30T01:33:08+08:00",
+      "importance": "high",
+      "tags": [
+        "掌机",
+        "AMD",
+        "NPU",
+        "帧生成"
+      ]
+    },
+    {
+      "id": "overclocker-unlocks-rtx-4080-cuda-2026-12-29",
+      "title": "【爆料】极客成功无损解锁 GeForce RTX 4080 全部 10,240 个 CUDA 核心",
+      "summary": "继此前曝光解锁方案后，超频玩家和极客社区进一步证实已成功在 GeForce RTX 4080 及 RTX 4090 上绕过硬件限制，完全激活被官方屏蔽的完整核心矩阵。",
+      "why_it_matters": "通过非官方手段大幅释放前代显卡算力，可能对二手高端显卡市场与技术破解产生深远影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "rumor",
+      "signal_score": 72,
+      "confidence": "likely",
+      "url": "https://videocardz.com/newz/overclocker-unlocks-all-10240-cuda-cores-on-geforce-rtx-4080",
+      "published_at": "2026-12-29T19:39:19+08:00",
+      "collected_at": "2026-12-30T01:33:08+08:00",
+      "importance": "high",
+      "tags": [
+        "RTX 4080",
+        "CUDA",
+        "硬件破解",
+        "超频"
+      ]
+    },
+    {
+      "id": "intel-arc-xe4-druid-rumor-2026-12-29",
+      "title": "【爆料】消息称英特尔或取消消费级 Arc Xe4 \"Druid\" 独立显卡计划",
+      "summary": "行业最新爆料显示，英特尔可能跳过原定规划的第四代 Xe 架构，在未来一段时间内暂停消费级独立游戏显卡的迭代更新，重心转向数据中心或整合图形核心。",
+      "why_it_matters": "预示着英特尔独立显卡战略将进行重大调整，ARC 系列市场前景面临变数。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "rumor",
+      "signal_score": 70,
+      "confidence": "likely",
+      "url": "https://videocardz.com/newz/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
+      "published_at": "2026-12-29T21:57:55+08:00",
+      "collected_at": "2026-12-30T01:33:08+08:00",
+      "importance": "high",
+      "tags": [
+        "英特尔",
+        "显卡",
+        "架构",
+        "爆料"
+      ]
+    },
     {
       "id": "moore-threads-mtt-s180-x500-20261229",
       "title": "摩尔线程发布 MTT S180 游戏显卡与 MTT X500 工作站 GPU：最高搭载 192GB 显存并推出 MTAGR 升格技术",
