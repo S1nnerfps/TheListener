@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-30T01:33:08+08:00",
-  "total_archived": 118,
+  "updated_at": "2026-12-30T04:29:05+08:00",
+  "total_archived": 119,
   "items": [
+    {
+      "id": "moore-threads-s180-gpu-20261230",
+      "title": "摩尔线程发布 MTT S180 旗舰显卡：对标 RTX 5080 性能并搭载 96GB 显存",
+      "summary": "国产 GPU 厂商摩尔线程正式推出高端 S180 显卡，旨在兼顾游戏性能与本地 AI 大模型运算，提供高达 96GB 的庞大显存池。",
+      "why_it_matters": "国产高性能 GPU 在大容量显存与游戏、本地 AI 算力平衡上取得重要进展，备受行业关注。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "published_at": "2026-12-30T03:59:46+08:00",
+      "collected_at": "2026-12-30T04:29:05+08:00",
+      "importance": "high",
+      "tags": [
+        "摩尔线程",
+        "GPU",
+        "国产硬件",
+        "AI算力"
+      ]
+    },
     {
       "id": "rog-xbox-ally-x-framegen-2026-12-29",
       "title": "开发者推出 Ally FrameGen：利用 AMD 50 TOPS NPU 为 ROG Xbox Ally X 提供免费 4 倍帧生成",

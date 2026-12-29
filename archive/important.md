@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 01:33 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 04:29 (CST)。
 
 
 
@@ -37,6 +37,11 @@
 
 
 
+
+
+## 2026-12-30 04:29 同步归档（+1 条）
+
+- **[存储 SSD/HDD]** **摩尔线程发布 MTT S180 旗舰显卡：对标 RTX 5080 性能并搭载 96GB 显存**（2026-12-30 · 媒体 · S:75）— 国产高性能 GPU 在大容量显存与游戏、本地 AI 算力平衡上取得重要进展，备受行业关注。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai)
 
 ## 2026-12-30 01:33 同步归档（+3 条）
 
