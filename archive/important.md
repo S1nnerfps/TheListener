@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 07:00 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 15:41 (CST)。
 
 
 
@@ -33,6 +33,11 @@
 
 
 
+
+
+## 2026-12-29 15:41 同步归档（+1 条）
+
+- **[模型与发布]** **我国顶级立法机关拟审议全新全方位 AI 法案草案，涵盖 81 条条款**（2026-12-29 · 媒体 · S:85）— 标志着国家层面对人工智能的安全合规与国际合作迈入法制化统筹新阶段。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017)
 
 ## 2026-12-29 07:00 同步归档（+2 条）
 

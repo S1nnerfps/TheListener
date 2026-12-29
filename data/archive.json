@@ -1,7 +1,30 @@
 {
-  "updated_at": "2026-12-29T07:00:00+08:00",
-  "total_archived": 108,
+  "updated_at": "2026-12-29T15:41:53+08:00",
+  "total_archived": 109,
   "items": [
+    {
+      "id": "china-comprehensive-ai-law-draft-20261229",
+      "title": "我国顶级立法机关拟审议全新全方位 AI 法案草案，涵盖 81 条条款",
+      "summary": "我国最高立法机关即将审议一项包含 81 条条款的综合性人工智能法案草案，旨在统一现有规则、建立监管机构并为国内外 AI 设置分级安全标准。",
+      "why_it_matters": "标志着国家层面对人工智能的安全合规与国际合作迈入法制化统筹新阶段。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+      "published_at": "2026-12-29T02:00:00+08:00",
+      "collected_at": "2026-12-29T15:41:53+08:00",
+      "importance": "high",
+      "tags": [
+        "人工智能法案",
+        "AI合规",
+        "国家政策"
+      ]
+    },
     {
       "id": "trump-ai-chip-legislation-20261229",
       "title": "特朗普表态将不对新对华 AI 芯片限制法案行使否决权，相关法案将自动生效",
