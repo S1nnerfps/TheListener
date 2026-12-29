@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 19:42 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-29 23:28 (CST)。
 
 
 
@@ -35,6 +35,14 @@
 
 
 
+
+
+## 2026-12-29 23:28 同步归档（+4 条）
+
+- **[显卡与二手]** **摩尔线程发布 MTT S180 游戏显卡与 MTT X500 工作站 GPU：最高搭载 192GB 显存并推出 MTAGR 升格技术**（2026-12-29 · 媒体 · S:92）— 标志着国产 GPU 在大显存消费级及工作站领域取得重大硬件突破，并补齐了自研 AI 渲染生态短板。 [VideoCardz](https://videocardz.com/newz/chinas-moore-threads-announces-mtt-s180-gaming-gpu-with-96GB-of-vram)
+- **[显卡与二手]** **【爆料】极客社区开源 nv-uefi-unlocker 工具：无需刷写 VBIOS 即可无损解锁 RTX 40 系列被屏蔽的 CUDA 核心**（2026-12-29 · 传闻 · S:85）— 该硬核破解工具引发了业界对 NVIDIA 核心切割策略的广泛关注，极大地改变了中高端显卡的性价比格局。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores)
+- **[显卡与二手]** **南韩国内涌现带有韩版保修贴的 RTX 5090 流入中国深圳市场，走私溢价导致售价飙升至 12,000 美元**（2026-12-29 · 媒体 · S:82）— 反映出高端 AI 及旗舰游戏显卡在国际制裁背景下的灰色供应链走向，南朝鲜已成为重要走私中转枢纽。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers)
+- **[存储 SSD/HDD]** **日本研究人员提出新型垂直边缘堆叠 DRAM 方案：单堆栈可实现 336GB 内存与 3.1 TB/s 带宽**（2026-12-29 · 媒体 · S:75）— 高信号分核心动态，建议重点关注后续进展。 [Tom's Hardware](https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy)
 
 ## 2026-12-29 19:42 同步归档（+2 条）
 
