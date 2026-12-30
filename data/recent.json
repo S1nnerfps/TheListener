@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-30T04:29:05+08:00",
+  "updated_at": "2026-12-30T12:40:00+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-30T12-40",
+      "generated_at": "2026-12-30T12:40:00+08:00",
+      "items": [
+        {
+          "id": "cs-20261230-hltv-top20-15-to-20",
+          "title": "HLTV Top 20 Players of 2026 已揭晓 #20–#15：NiKo 位列第 15，YEKINDAR、xertioN、Wicadia、dem0n 入选",
+          "summary": "2026 年度 HLTV Top 20 最佳选手榜单陆续公布，截至 12 月 30 日已揭晓前 6 位：#15 NiKo (Falcons)、#16 Wicadia (Aurora)、#17 latto (Legacy)、#18 xertioN (MOUZ)、#19 YEKINDAR (FURIA)、#20 dem0n (FUT)。每日继续倒序揭晓至 1 月中旬颁奖礼。",
+          "why_it_matters": "年度 CS 职业圈最高荣誉榜单进入高潮阶段，顶部速览已开启实时追踪。",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV / Liquipedia",
+          "source_tier": "media",
+          "signal_score": 88,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news?tag=top20-2026",
+          "published_at": "2026-12-30T08:00:00+08:00",
+          "collected_at": "2026-12-30T12:40:00+08:00",
+          "importance": "high",
+          "tags": [
+            "HLTV Top 20",
+            "NiKo",
+            "YEKINDAR",
+            "xertioN",
+            "dem0n"
+          ]
+        },
+        {
+          "id": "cs-20261230-cncs-lvg-tyloo-shakeup",
+          "title": "CNCS 冬季巨震：LVG 老板宣布停止运营原阵容，TYLOO 官宣下放功勋主狙 Jee 并试训 L1haNg",
+          "summary": "新加坡 Major 失利后，Lynn Vision (LVG) 老板 SoulJeff 宣布因长期亏损与成绩瓶颈停止运营，原班底拟整体寻找新俱乐部接手；同期 TYLOO 于 12 月 24 日下放效力两年的主狙 Jee（此前已下放 Moseyuh、引入前 RA 步枪手 L1haNg 试训、Attacker 转任教练），开启彻底本土重建。",
+          "why_it_matters": "支撑 CNCS 的两大核心战队同时进入重构期，直接重塑 2027 亚洲区积分与本土顶级狙击手流向。",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "5EPlay / HLTV",
+          "source_tier": "media",
+          "signal_score": 85,
+          "confidence": "confirmed",
+          "url": "https://www.5eplay.com/article/tyloo-lvg-202612",
+          "published_at": "2026-12-26T15:00:00+08:00",
+          "collected_at": "2026-12-30T12:40:00+08:00",
+          "importance": "high",
+          "tags": [
+            "TYLOO",
+            "LVG",
+            "Jee",
+            "L1haNg",
+            "CNCS转会"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-30T04-29",
       "generated_at": "2026-12-30T04:29:05+08:00",

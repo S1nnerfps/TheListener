@@ -1,5 +1,108 @@
 {
-  "updated_at": "2026-12-30T12:35:00+08:00",
+  "updated_at": "2026-12-30T12:40:00+08:00",
+  "cs_hub": {
+    "hltv_top20": {
+      "year": 2026,
+      "title": "HLTV Top 20 Players of 2026（实时揭晓）",
+      "progress": "已揭晓 #20 – #15（每日更新至 1 月颁奖礼）",
+      "hltv_url": "https://www.hltv.org/news",
+      "players": [
+        { "rank": 15, "name": "NiKo", "team": "Falcons", "country": "🇧🇦", "note": "转任指挥前最后一年纯步枪手收官" },
+        { "rank": 16, "name": "Wicadia", "team": "Aurora", "country": "🇹🇷", "note": "土耳其新星首次冲入 Top 20" },
+        { "rank": 17, "name": "latto", "team": "Legacy", "country": "🇧🇷", "note": "巴西阵营核心火力输出" },
+        { "rank": 18, "name": "xertioN", "team": "MOUZ", "country": "🇮🇱", "note": "MOUZ 突破核心稳定入选" },
+        { "rank": 19, "name": "YEKINDAR", "team": "FURIA", "country": "🇱🇻", "note": "随 FURIA 夺冠新加坡 Major 重回榜单" },
+        { "rank": 20, "name": "dem0n", "team": "FUT", "country": "🇺🇦", "note": "新加坡 Major 黑马 FUT 领军人物" }
+      ]
+    },
+    "transfer_predictions": {
+      "title": "2027 冬季转会风向标 & 主要战队动向推理",
+      "note": "基于 HLTV / KRL / OverDrive / Draft5 / 5EPlay 等有据信息推理（含 Top 25 强队及 TYLOO / LVG / HEROIC），按概率分级供前瞻参考：",
+      "teams": [
+        {
+          "team": "Team Falcons",
+          "tier": "Top 25",
+          "likelihood": "高概率",
+          "out": "karrigan、kyousuke（已官宣下放）",
+          "in_rumor": "frozen (FaZe)、Staehr (Astralis，拟打完布加勒斯特后加盟)",
+          "sources": "官宣 / OverDrive / Escorenews",
+          "reasoning": "zonic 已确认 NiKo 转任 IGL 搭档 m0NESY/TeSeS，急需两名顶级副枪/自由人填补火力与残局。"
+        },
+        {
+          "team": "Natus Vincere (NAVI)",
+          "tier": "Top 25",
+          "likelihood": "高概率",
+          "out": "Aleksib / 1–2 名原首发存变数",
+          "in_rumor": "Twistzz (FaZe，拟接任 IGL)、insani (MIBR 合约到期)",
+          "sources": "HLTV / KRL / Draft5",
+          "reasoning": "已续约 b1t/w0nderful/makazze，HLTV 证实正与 FaZe 谈判 Twistzz；若谈妥将彻底重构指挥与火力体系。"
+        },
+        {
+          "team": "Team Spirit",
+          "tier": "Top 25",
+          "likelihood": "极高概率",
+          "out": "zont1x（12/25 已官宣下放）",
+          "in_rumor": "syph0（从 Nemiga 租借召回）",
+          "sources": "官宣 / harumi / Professeur",
+          "reasoning": "核心 magixx/donk/sh1ro/tN1R 保持不动，免转会费提拔自家青训 syph0 是最平滑低成本方案。"
+        },
+        {
+          "team": "Astralis",
+          "tier": "Top 25",
+          "likelihood": "极高概率",
+          "out": "HooXi (12/21)、Staehr (12/22) 官宣离队",
+          "in_rumor": "Dawy (Inner Circle)、Anlelele (Sashi 买断)",
+          "sources": "官宣 / Pley.gg / HLTV",
+          "reasoning": "已彻底转向国际纵队（phzy/ryu/siuhy/NEO），补齐年轻火力后由 Staehr 临时保布加勒斯特席位。"
+        },
+        {
+          "team": "FaZe Clan",
+          "tier": "Top 25",
+          "likelihood": "高概率重组",
+          "out": "Twistzz（谈判 NAVI）、frozen（传闻 Falcons）",
+          "in_rumor": "管理层筹备重磅引援 / 存在回签自由身老将或大幅换血可能",
+          "sources": "HLTV / Escorenews",
+          "reasoning": "若双核同时流失将被迫重建；karrigan 刚表态拒绝退役，FaZe 冬季大动作悬念最大。"
+        },
+        {
+          "team": "TYLOO",
+          "tier": "热门 · CNCS",
+          "likelihood": "高概率重构",
+          "out": "Moseyuh（下放）、主狙 Jee（12/24 官宣下放）",
+          "in_rumor": "L1haNg（前 RA，已试训）+ 急寻新主狙（不排除接洽原 LVG 核心或亚太狙击手）",
+          "sources": "官宣 / 5EPlay / SPUNJ",
+          "reasoning": "Attacker 转教练、功勋主狙 Jee 离队，天禄开启彻底本土年轻化重组，新主狙人选为最大看点。"
+        },
+        {
+          "team": "Lynn Vision (LVG)",
+          "tier": "热门 · CNCS",
+          "likelihood": "官宣停运 / 打包寻下家",
+          "out": "老板 SoulJeff 宣布停止运营原 LVG",
+          "in_rumor": "教练 GUM 与队员班底大概率整体打包寻找新俱乐部接手（亦存在被本土强队拆签风险）",
+          "sources": "SoulJeff / 5EPlay",
+          "reasoning": "新加坡 Major 止步第二阶段叠加连年亏损致撤资，原班人马具备现成亚洲区积分与大赛经验，具备整体接盘价值。"
+        },
+        {
+          "team": "HEROIC",
+          "tier": "热门 · Top 25",
+          "likelihood": "中概率微调",
+          "out": "暂无主力离队官宣",
+          "in_rumor": "围绕 Chr1zN / susp 年轻核心保持框架，仅视市场机会做单点补强",
+          "sources": "HEROIC 官方 / 社区动向",
+          "reasoning": "年轻化骨架已成型，冬季转会潮大概率以稳为主、择机捡漏一线队下放选手。"
+        },
+        {
+          "team": "MIBR / G2 / Vitality",
+          "tier": "Top 25 联动态势",
+          "likelihood": "中高概率分化",
+          "out": "MIBR：insani 合约到期离队",
+          "in_rumor": "MIBR 瞄准 MOUZ NXT 丹麦新星 Nikodeon；Vitality 维持稳定；G2 方案保密中",
+          "sources": "HLTV / Draft5 / Thorin",
+          "reasoning": "Vitality 暂无变阵迹象；G2 此前接触 Twistzz 但 NAVI 占优；此外 Falcons 替补 kyousuke 正被 PARIVISION/1win/BetBoom 竞逐。"
+        }
+      ]
+    }
+  },
   "ai_pricing": {
     "title": "主流 AI API 动态定价对比（$/百万 Token）",
     "note": "12 月下旬：OpenAI 推出 GPT-6.3 Astra、Google 上线轻量高并发 Gemini Helium；旧版 GPT-5/o3 已完成停服。",

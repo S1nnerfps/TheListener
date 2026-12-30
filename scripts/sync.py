@@ -60,7 +60,8 @@ PUBLIC_FEEDS: list[dict[str, Any]] = [
 
 HIGH_SIGNAL_KEYWORDS = (
     "release", "launch", "pricing", "price", "outage", "incident", "shutdown", "deprecated",
-    "major", "transfer", "roster", "bench", "krl", "overdrive", "gabe follower", "update",
+    "top 20", "hltv top", "major", "transfer", "roster", "bench", "krl", "overdrive",
+    "tyloo", "lynn vision", "lvg", "heroic", "gabe follower", "update",
     "patch notes", "rtx 50", "rx 9070", "ddr5", "nand", "ssd", "dram", "banner", "genshin",
     "zenless", "leak", "前瞻", "卡池", "周年", "停服", "涨价", "降价",
 )
@@ -768,7 +769,7 @@ def main() -> int:
     boards_dirty = False
     boards_patch = payload.get("boards_patch")
     if isinstance(boards_patch, dict) and boards is not None:
-        for key in ("ai_pricing", "hardware_pricing", "gacha_banners"):
+        for key in ("ai_pricing", "hardware_pricing", "gacha_banners", "cs_hub"):
             if key in boards_patch and isinstance(boards_patch[key], dict):
                 boards[key] = boards_patch[key]
                 boards_dirty = True

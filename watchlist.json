@@ -110,8 +110,8 @@
           "id": "cs-esports",
           "name": "CS 职业赛场",
           "priority": "high",
-          "description": "Major / IEM / BLAST / EPL 等大赛结果、焦点对局、选手转会与阵容变动（含 KRL、OverDrive、neL 等爆料）、社区热议话题。",
-          "keywords": ["CS2", "HLTV", "Major", "IEM", "BLAST", "KRL", "OverDrive", "transfer", "roster", "转会", "爆料", "赛果"]
+          "description": "HLTV Top 20 年度榜单揭晓、Major / IEM / BLAST / EPL 大赛结果、Top 25 及 TYLOO / LVG / HEROIC 等热门战队选手转会动向与阵容爆料（含 KRL、OverDrive、HLTV 等）。",
+          "keywords": ["HLTV Top 20", "Top 20", "CS2", "HLTV", "Major", "IEM", "BLAST", "KRL", "OverDrive", "TYLOO", "LVG", "Lynn Vision", "HEROIC", "transfer", "roster", "转会", "爆料", "赛果"]
         },
         {
           "id": "cs2-updates",

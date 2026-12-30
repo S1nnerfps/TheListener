@@ -39,6 +39,12 @@
 
 
 
+
+## 2026-12-30 12:40 同步归档（+2 条）
+
+- **[CS 职业赛场]** **HLTV Top 20 Players of 2026 已揭晓 #20–#15：NiKo 位列第 15，YEKINDAR、xertioN、Wicadia、dem0n 入选**（2026-12-30 · 媒体 · S:88）— 年度 CS 职业圈最高荣誉榜单进入高潮阶段，顶部速览已开启实时追踪。 [HLTV / Liquipedia](https://www.hltv.org/news?tag=top20-2026)
+- **[CS 职业赛场]** **CNCS 冬季巨震：LVG 老板宣布停止运营原阵容，TYLOO 官宣下放功勋主狙 Jee 并试训 L1haNg**（2026-12-26 · 媒体 · S:85）— 支撑 CNCS 的两大核心战队同时进入重构期，直接重塑 2027 亚洲区积分与本土顶级狙击手流向。 [5EPlay / HLTV](https://www.5eplay.com/article/tyloo-lvg-202612)
+
 ## 2026-12-30 04:29 同步归档（+1 条）
 
 - **[存储 SSD/HDD]** **摩尔线程发布 MTT S180 旗舰显卡：对标 RTX 5080 性能并搭载 96GB 显存**（2026-12-30 · 媒体 · S:75）— 国产高性能 GPU 在大容量显存与游戏、本地 AI 算力平衡上取得重要进展，备受行业关注。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai)

@@ -376,11 +376,16 @@
       </div>
     `;
 
+    const top20OverviewHtml =
+      state.subTab === "all" || state.subTab === "cs-valve"
+        ? renderHltvTop20Strip(true)
+        : "";
+
     const listHtml = items.length
       ? `<div class="feed">${items.map(renderItem).join("")}</div>`
       : `<div class="empty">近 5 天暂无匹配动态，等待定时采集或放宽筛选条件。</div>`;
 
-    els.contentArea.innerHTML = briefHtml + listHtml;
+    els.contentArea.innerHTML = briefHtml + top20OverviewHtml + listHtml;
   }
 
   function formatBannerCountdown(startIso, endIso) {
@@ -623,9 +628,92 @@
     `;
   }
 
+  function renderHltvTop20Strip(compact) {
+    const top20 = state.boards?.cs_hub?.hltv_top20;
+    if (!top20 || !top20.players?.length) return "";
+    const players = [...top20.players].sort((a, b) => a.rank - b.rank);
+    return `
+      <section class="pinned-board">
+        <div class="board-head">
+          <h2 class="board-title">🏆 ${esc(top20.title || "HLTV Top 20")}</h2>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="count">${esc(top20.progress || "")}</span>
+            ${
+              compact
+                ? `<button type="button" class="ext-link" style="background:none;border:none;cursor:pointer;padding:0;font-size:0.76rem;" onclick="document.querySelector('[data-tab=cs-valve]')?.click()">查看转会推理 →</button>`
+                : `<a class="ext-link" href="${esc(top20.hltv_url || "https://www.hltv.org/news")}" target="_blank" rel="noopener noreferrer">HLTV 专题 ↗</a>`
+            }
+          </div>
+        </div>
+        <div class="top20-grid">
+          ${players
+            .map(
+              (p) => `
+            <div class="top20-chip">
+              <span class="top20-rank">#${esc(p.rank)} ${esc(p.country || "")}</span>
+              <span class="top20-name">${esc(p.name)}</span>
+              <span class="top20-team">${esc(p.team)}</span>
+              ${!compact && p.note ? `<span class="top20-note">${esc(p.note)}</span>` : ""}
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  function renderCsHubBoard(subTab) {
+    if (subTab && subTab !== "all" && subTab !== "cs-esports") return "";
+    const top20Html = renderHltvTop20Strip(false);
+    const tp = state.boards?.cs_hub?.transfer_predictions;
+    if (!tp || !tp.teams?.length) return top20Html;
+
+    const transfersHtml = `
+      <section class="pinned-board">
+        <div class="board-head">
+          <h2 class="board-title">🔁 ${esc(tp.title || "主要战队转会动向推理")}</h2>
+          <span class="count">更新于 ${formatTime(state.boards?.updated_at)}</span>
+        </div>
+        ${tp.note ? `<p class="board-note">${esc(tp.note)}</p>` : ""}
+        <div class="table-scroll">
+          <table class="cv-table">
+            <thead>
+              <tr>
+                <th>战队</th>
+                <th>概率</th>
+                <th>官宣 / 拟离队</th>
+                <th>绯闻 / 目标引援</th>
+                <th>有据推理与信源</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${tp.teams
+                .map((t) => {
+                  const isHot = /极高|高概率|官宣/.test(t.likelihood || "");
+                  return `
+                  <tr>
+                    <td style="white-space:nowrap;"><strong>${esc(t.team)}</strong><br/><span class="count">${esc(t.tier || "")}</span></td>
+                    <td><span class="${isHot ? "cv-priority-must" : "cv-priority-normal"}">${esc(t.likelihood)}</span></td>
+                    <td>${esc(t.out || "-")}</td>
+                    <td><strong>${esc(t.in_rumor || "-")}</strong></td>
+                    <td>${esc(t.reasoning || "")}<br/><span class="count">信源：${esc(t.sources || "-")}</span></td>
+                  </tr>
+                `;
+                })
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    `;
+    return top20Html + transfersHtml;
+  }
+
   function renderCategory(catId) {
     let boardHtml = "";
     if (catId === "ai") boardHtml = renderAiPricingBoard();
+    else if (catId === "cs-valve") boardHtml = renderCsHubBoard(state.subTab);
     else if (catId === "hardware") boardHtml = renderHardwarePricingBoard(state.subTab);
     else if (catId === "gacha") boardHtml = renderGachaBannersBoard(state.subTab);
 
