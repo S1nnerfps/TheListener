@@ -561,32 +561,45 @@
     const cvHtml = umaGame
       ? `
         <div class="clairvoyance-box">
-          <h3 class="clairvoyance-title">🔭 Umamusume 简中服 · 日服历史对照千里眼前瞻</h3>
+          <div class="board-head" style="margin-bottom:4px;">
+            <h3 class="clairvoyance-title" style="margin:0;">🔭 Umamusume 简中服 · 日服历史对照千里眼前瞻（精确至 1 年+）</h3>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              ${
+                umaGame.clairvoyance.last_recalibrated_at
+                  ? `<span class="count">上次校准 ${formatTime(umaGame.clairvoyance.last_recalibrated_at)} · 每 ${umaGame.clairvoyance.recalibrate_interval_days || 14} 天自动校准</span>`
+                  : ""
+              }
+              <a class="ext-link" href="${esc(umaGame.clairvoyance.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0")}" target="_blank" rel="noopener noreferrer">B站 Wiki 日服卡池表 ↗</a>
+            </div>
+          </div>
           <p class="board-note" style="margin-bottom:4px;">${esc(umaGame.clairvoyance.jp_sync_note || "")}</p>
           <div class="table-scroll">
             <table class="cv-table">
               <thead>
                 <tr>
-                  <th>预计国服时间</th>
-                  <th>对应日服节点</th>
+                  <th>预计国服日期</th>
+                  <th>日服原日期</th>
                   <th>预测 UP 赛马娘</th>
                   <th>预测 UP 协助卡</th>
                   <th>建议</th>
                   <th>前瞻要点</th>
+                  <th>日服 Wiki</th>
                 </tr>
               </thead>
               <tbody>
                 ${umaGame.clairvoyance.pools
                   .map((p) => {
                     const isMust = String(p.priority || "").includes("★");
+                    const wikiUrl = p.wiki_url || umaGame.clairvoyance.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0";
                     return `
                     <tr>
-                      <td style="white-space:nowrap;font-weight:600;color:var(--text);">${esc(p.eta)}</td>
-                      <td style="white-space:nowrap;">${esc(p.jp_ref)}</td>
+                      <td style="white-space:nowrap;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;">${esc(p.eta)}</td>
+                      <td style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(p.jp_ref)}</td>
                       <td><strong>${esc(p.uma)}</strong></td>
                       <td>${esc(p.support)}</td>
                       <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
                       <td>${esc(p.note)}</td>
+                      <td style="white-space:nowrap;"><a class="ext-link" href="${esc(wikiUrl)}" target="_blank" rel="noopener noreferrer">BWIKI ↗</a></td>
                     </tr>
                   `;
                   })

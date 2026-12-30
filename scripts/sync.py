@@ -553,9 +553,84 @@ def try_gemini_call(client: genai.Client, models: list[str], prompt: str, use_se
     return None
 
 
+def maybe_recalibrate_uma_clairvoyance(
+    client: genai.Client | None,
+    model_chain: list[str],
+    now_cst: datetime,
+    boards: dict[str, Any] | None,
+    force: bool = False,
+) -> bool:
+    """Every 14 days (or when forced), call Gemini API to recalibrate Uma CN clairvoyance dates."""
+    if not client or not boards:
+        return False
+    games = boards.get("gacha_banners", {}).get("games", [])
+    uma = next((g for g in games if g.get("subcategory_id") == "umamusume-cn"), None)
+    if not uma or not isinstance(uma.get("clairvoyance"), dict):
+        return False
+
+    cv = uma["clairvoyance"]
+    interval_days = int(cv.get("recalibrate_interval_days", 14))
+    last_dt = parse_iso(cv.get("last_recalibrated_at"))
+    if not force and last_dt is not None and (now_cst - last_dt) < timedelta(days=interval_days):
+        return False
+
+    print(f"[uma-clairvoyance] Due for 14-day recalibration (last={cv.get('last_recalibrated_at')})...")
+    prompt = f"""你是《闪耀！优俊少女》（赛马娘简中服）千里眼排期校准助手。当前北京时间：{now_cst.strftime("%Y-%m-%d")}。
+
+当前记录的赛马娘简中服数据如下：
+{json.dumps(uma, ensure_ascii=False, indent=2)}
+
+请执行以下校准任务：
+1. 核对《闪耀！优俊少女》简中服截至 {now_cst.strftime("%Y-%m-%d")} 的最新官方卡池与对应日服历史日期，计算最新的实际时间差 `offset_days`（天）与加速节奏；
+2. 移除已经结束的旧预测池，保留并精确推算未来至少 1 年以上的核心卡池（必须完整保留尚未实装的重点角色/支援卡：贵妇人/冬娜、凯旋芭蕾、黄金巨匠本体、速杏目、爱如往昔/爱昔等）；
+3. 每个预测卡池的 `eta` 必须精确到 `YYYY-MM-DD`，且必须保留指向 B站 Wiki 日服界面的 `wiki_url`（`https://wiki.biligame.com/umamusume/...`）。
+
+请只返回一个合法 JSON 对象（不要输出多余文字）：
+{{
+  "current": {{ "label": "...", "featured": "...", "start_at": "ISO-8601", "end_at": "ISO-8601", "details": "..." }},
+  "next": {{ "label": "...", "featured": "...", "start_at": "ISO-8601", "end_at": "ISO-8601", "details": "..." }},
+  "anchor_cn_date": "YYYY-MM-DD",
+  "anchor_jp_date": "YYYY-MM-DD",
+  "offset_days": 1033,
+  "jp_sync_note": "最新校准说明",
+  "pools": [
+    {{
+      "eta": "YYYY-MM-DD",
+      "jp_ref": "YYYY-MM-DD",
+      "uma": "...",
+      "support": "...",
+      "priority": "★ 必抽留井 | 推荐关注 | 观望",
+      "wiki_url": "https://wiki.biligame.com/umamusume/...",
+      "note": "..."
+    }}
+  ]
+}}
+"""
+    res = try_gemini_call(client, model_chain, prompt, use_search=True)
+    if res is None:
+        res = try_gemini_call(client, model_chain, prompt, use_search=False)
+    if not isinstance(res, dict) or not isinstance(res.get("pools"), list) or not res["pools"]:
+        print("[uma-clairvoyance] Recalibration skipped (no valid API payload).")
+        return False
+
+    if isinstance(res.get("current"), dict):
+        uma["current"] = res["current"]
+    if isinstance(res.get("next"), dict):
+        uma["next"] = res["next"]
+    for k in ("anchor_cn_date", "anchor_jp_date", "offset_days", "jp_sync_note"):
+        if res.get(k) is not None:
+            cv[k] = res[k]
+    cv["pools"] = res["pools"]
+    cv["last_recalibrated_at"] = now_cst.isoformat(timespec="seconds")
+    boards["updated_at"] = now_cst.isoformat(timespec="seconds")
+    print(f"[uma-clairvoyance] Recalibrated successfully: {len(cv['pools'])} upcoming pools, offset={cv.get('offset_days')}d.")
+    return True
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Run The Listener cloud sync.")
     parser.add_argument("--dry-run", action="store_true", help="Fetch and validate without writing files.")
+    parser.add_argument("--recalibrate-uma", action="store_true", help="Force recalibration of Uma CN clairvoyance.")
     args = parser.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
@@ -689,13 +764,21 @@ def main() -> int:
             save_json(ARCHIVE_PATH, archive)
             prepend_important_md(now_cst, to_add)
 
-    # 4. Optional boards patch
+    # 4. Optional boards patch + 14-day Uma CN clairvoyance recalibration
+    boards_dirty = False
     boards_patch = payload.get("boards_patch")
     if isinstance(boards_patch, dict) and boards is not None:
         for key in ("ai_pricing", "hardware_pricing", "gacha_banners"):
             if key in boards_patch and isinstance(boards_patch[key], dict):
                 boards[key] = boards_patch[key]
-        boards["updated_at"] = now_cst.isoformat(timespec="seconds")
+                boards_dirty = True
+        if boards_dirty:
+            boards["updated_at"] = now_cst.isoformat(timespec="seconds")
+
+    if maybe_recalibrate_uma_clairvoyance(client, model_chain, now_cst, boards, force=args.recalibrate_uma):
+        boards_dirty = True
+
+    if boards_dirty and boards is not None:
         save_json(BOARDS_PATH, boards)
 
     print(f"[{run_id}] Sync files updated successfully.")
