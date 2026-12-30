@@ -221,6 +221,7 @@
         label: c.short_name || c.name,
         count: live.filter((it) => it.category_id === c.id).length,
       })),
+      { id: "uma-clairvoyance", label: "千里眼", count: (state.boards?.gacha_banners?.games?.find((g) => g.subcategory_id === "umamusume-cn")?.clairvoyance?.pools || []).length || null },
       { id: "archive", label: "重要归档", count: archiveCount },
       { id: "watchlist", label: "监听清单", count: null },
     ];
@@ -248,8 +249,8 @@
 
   function renderSubTabs() {
     const cats = getCategories();
-    const isWatchlist = state.mainTab === "watchlist";
-    els.toolbar.classList.toggle("hidden", isWatchlist);
+    const hideToolbar = state.mainTab === "watchlist" || state.mainTab === "uma-clairvoyance";
+    els.toolbar.classList.toggle("hidden", hideToolbar);
     els.importantToggleWrap.classList.toggle("hidden", state.mainTab === "archive");
 
     let subs = [];
@@ -563,55 +564,11 @@
       })
       .join("");
 
-    const cvHtml = umaGame
+    const cvShortcutHtml = umaGame
       ? `
-        <div class="clairvoyance-box">
-          <div class="board-head" style="margin-bottom:4px;">
-            <h3 class="clairvoyance-title" style="margin:0;">🔭 Umamusume 简中服 · 日服历史对照千里眼前瞻（精确至 1 年+）</h3>
-            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              ${
-                umaGame.clairvoyance.last_recalibrated_at
-                  ? `<span class="count">上次校准 ${formatTime(umaGame.clairvoyance.last_recalibrated_at)} · 每 ${umaGame.clairvoyance.recalibrate_interval_days || 14} 天自动校准</span>`
-                  : ""
-              }
-              <a class="ext-link" href="${esc(umaGame.clairvoyance.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0")}" target="_blank" rel="noopener noreferrer">B站 Wiki 日服卡池表 ↗</a>
-            </div>
-          </div>
-          <p class="board-note" style="margin-bottom:4px;">${esc(umaGame.clairvoyance.jp_sync_note || "")}</p>
-          <div class="table-scroll">
-            <table class="cv-table">
-              <thead>
-                <tr>
-                  <th>预计国服日期</th>
-                  <th>日服原日期</th>
-                  <th>预测 UP 赛马娘</th>
-                  <th>预测 UP 协助卡</th>
-                  <th>建议</th>
-                  <th>前瞻要点</th>
-                  <th>日服 Wiki</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${umaGame.clairvoyance.pools
-                  .map((p) => {
-                    const isMust = String(p.priority || "").includes("★");
-                    const wikiUrl = p.wiki_url || umaGame.clairvoyance.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0";
-                    return `
-                    <tr>
-                      <td style="white-space:nowrap;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;">${esc(p.eta)}</td>
-                      <td style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(p.jp_ref)}</td>
-                      <td><strong>${esc(p.uma)}</strong></td>
-                      <td>${esc(p.support)}</td>
-                      <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
-                      <td>${esc(p.note)}</td>
-                      <td style="white-space:nowrap;"><a class="ext-link" href="${esc(wikiUrl)}" target="_blank" rel="noopener noreferrer">BWIKI ↗</a></td>
-                    </tr>
-                  `;
-                  })
-                  .join("")}
-              </tbody>
-            </table>
-          </div>
+        <div class="clairvoyance-box" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+          <span class="count">🔭 赛马娘简中服 1 年+ 精确千里眼前瞻（含冬娜 / 芭蕾 / 巨匠 / 速杏目 / 爱昔 · 每 14 天自动校准）</span>
+          <button type="button" class="sub-tab active" style="padding:4px 12px;" onclick="document.querySelector('[data-tab=uma-clairvoyance]')?.click()">打开千里眼专页 →</button>
         </div>
       `
       : "";
@@ -623,9 +580,104 @@
           <span class="count">更新于 ${formatTime(state.boards?.updated_at)}</span>
         </div>
         <div class="board-grid">${cardsHtml}</div>
-        ${cvHtml}
+        ${cvShortcutHtml}
       </section>
     `;
+  }
+
+  function renderUmaClairvoyancePage() {
+    const umaGame = state.boards?.gacha_banners?.games?.find((g) => g.subcategory_id === "umamusume-cn");
+    const cv = umaGame?.clairvoyance;
+    if (!cv || !cv.pools?.length) {
+      els.contentArea.innerHTML = `<div class="empty">暂无赛马娘千里眼数据。</div>`;
+      return;
+    }
+
+    const onlyMust = state.subTab === "must";
+    const pools = onlyMust
+      ? cv.pools.filter((p) => String(p.priority || "").includes("★"))
+      : cv.pools;
+
+    const curCd = formatBannerCountdown(umaGame.current?.start_at, umaGame.current?.end_at);
+
+    els.contentArea.innerHTML = `
+      <section class="pinned-board">
+        <div class="board-head">
+          <h2 class="board-title">🔭 Umamusume 简中服 · 1 年+ 超长千里眼前瞻</h2>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            ${
+              cv.last_recalibrated_at
+                ? `<span class="count">上次校准 ${formatTime(cv.last_recalibrated_at)} · 每 ${cv.recalibrate_interval_days || 14} 天自动校准</span>`
+                : ""
+            }
+            <a class="ext-link" href="${esc(cv.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0")}" target="_blank" rel="noopener noreferrer">B站 Wiki 日服卡池总表 ↗</a>
+          </div>
+        </div>
+        <p class="board-note">${esc(cv.jp_sync_note || "")}</p>
+
+        ${
+          umaGame.current
+            ? `<div class="banner-slot banner-slot-current" style="margin-bottom:12px;">
+                <div class="banner-slot-head">
+                  <strong>当前锚点：${esc(umaGame.current.label || "")}</strong>
+                  <span class="board-pill ${curCd.cls}">${esc(curCd.text)}</span>
+                </div>
+                <p class="banner-featured">${esc(umaGame.current.featured)}</p>
+                <p class="banner-time">${formatTime(umaGame.current.start_at)} ~ ${formatTime(umaGame.current.end_at)}</p>
+              </div>`
+            : ""
+        }
+
+        <div class="sub-tabs" style="margin-bottom:10px;">
+          <button type="button" class="sub-tab ${!onlyMust ? "active" : ""}" id="cvAllBtn">全部节点 (${cv.pools.length})</button>
+          <button type="button" class="sub-tab ${onlyMust ? "active" : ""}" id="cvMustBtn">★ 仅看必抽 / 重点 (${cv.pools.filter((p) => String(p.priority || "").includes("★")).length})</button>
+        </div>
+
+        <div class="table-scroll">
+          <table class="cv-table">
+            <thead>
+              <tr>
+                <th>预计国服日期</th>
+                <th>日服原日期</th>
+                <th>预测 UP 赛马娘</th>
+                <th>预测 UP 协助卡</th>
+                <th>建议</th>
+                <th>前瞻要点</th>
+                <th>日服 Wiki</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${pools
+                .map((p) => {
+                  const isMust = String(p.priority || "").includes("★");
+                  const wikiUrl = p.wiki_url || cv.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0";
+                  return `
+                  <tr>
+                    <td style="white-space:nowrap;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;">${esc(p.eta)}</td>
+                    <td style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(p.jp_ref)}</td>
+                    <td><strong>${esc(p.uma)}</strong></td>
+                    <td>${esc(p.support)}</td>
+                    <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
+                    <td>${esc(p.note)}</td>
+                    <td style="white-space:nowrap;"><a class="ext-link" href="${esc(wikiUrl)}" target="_blank" rel="noopener noreferrer">BWIKI ↗</a></td>
+                  </tr>
+                `;
+                })
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    `;
+
+    document.getElementById("cvAllBtn")?.addEventListener("click", () => {
+      state.subTab = "all";
+      renderUmaClairvoyancePage();
+    });
+    document.getElementById("cvMustBtn")?.addEventListener("click", () => {
+      state.subTab = "must";
+      renderUmaClairvoyancePage();
+    });
   }
 
   function renderHltvTop20Strip(compact) {
@@ -808,6 +860,7 @@
 
   function renderContent() {
     if (state.mainTab === "overview") renderOverview();
+    else if (state.mainTab === "uma-clairvoyance") renderUmaClairvoyancePage();
     else if (state.mainTab === "archive") renderArchive();
     else if (state.mainTab === "watchlist") renderWatchlist();
     else renderCategory(state.mainTab);

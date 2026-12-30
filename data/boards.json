@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:40:00+08:00",
+  "updated_at": "2026-12-30T12:45:00+08:00",
   "cs_hub": {
     "hltv_top20": {
       "year": 2026,
@@ -40,11 +40,11 @@
         {
           "team": "Team Spirit",
           "tier": "Top 25",
-          "likelihood": "极高概率",
-          "out": "zont1x（12/25 已官宣下放）",
-          "in_rumor": "syph0（从 Nemiga 租借召回）",
-          "sources": "官宣 / harumi / Professeur",
-          "reasoning": "核心 magixx/donk/sh1ro/tN1R 保持不动，免转会费提拔自家青训 syph0 是最平滑低成本方案。"
+          "likelihood": "已官宣落地",
+          "out": "zont1x（已官宣下放）",
+          "in_rumor": "syph0（已官宣从 Nemiga 租借召回并提拔进主队！）",
+          "sources": "Team Spirit 官方 / HLTV",
+          "reasoning": "18 岁哈萨克斯坦青训步枪手 syph0 正式顶替 zont1x，搭档 donk/sh1ro/magixx/tN1R，预计 PGL 布加勒斯特首秀。"
         },
         {
           "team": "Astralis",
@@ -119,25 +119,25 @@
       },
       {
         "name": "Anthropic",
-        "badge": "标准费率",
+        "badge": "5.6 系列上线",
         "url": "https://www.anthropic.com/pricing",
         "models": [
           { "model": "Claude Fable 5.2", "tier": "顶配", "input": "$8.00", "output": "$40.00", "cache": "$0.20" },
-          { "model": "Claude Opus 5.5", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
-          { "model": "Claude Sonnet 5.5", "tier": "主力", "input": "$2.00", "output": "$10.00", "cache": "$0.10" }
+          { "model": "Claude Opus 5.6", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
+          { "model": "Claude Sonnet 5.6", "tier": "主力/免费默认", "input": "$2.00", "output": "$10.00", "cache": "$0.10" }
         ],
-        "footnote": "Sonnet 4.5 已退市；Batch API 统一 5 折。"
+        "footnote": "Sonnet 5.6 成为免费层默认模型；Batch API 统一 5 折。"
       },
       {
         "name": "Google Gemini",
-        "badge": "12/01 转标准价",
+        "badge": "Helium GA / Argon 退役",
         "url": "https://ai.google.dev/pricing",
         "models": [
-          { "model": "Gemini 4 Carbon/Argon", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
+          { "model": "Gemini 4 Carbon", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
           { "model": "Gemini 4 Neon", "tier": "高速推理", "input": "$3.00", "output": "$15.00", "cache": "$0.15" },
-          { "model": "Gemini 4 Hydrogen / Helium", "tier": "轻量高并发", "input": "$1.50", "output": "$7.50", "cache": "$0.075" }
+          { "model": "Gemini Helium / Hydrogen", "tier": "轻量高并发", "input": "$1.50", "output": "$7.50", "cache": "$0.075" }
         ],
-        "footnote": "Gemini 2.5 旧调用已自动路由至 3.5/3.8 档位。"
+        "footnote": "Argon 退役并路由至 Carbon；同步推出安全工具 Gemini Titanium。"
       },
       {
         "name": "DeepSeek",
@@ -153,42 +153,42 @@
   },
   "hardware_pricing": {
     "title": "硬件行情动态定价并列看板（国内渠道参考）",
-    "note": "12/22 最新：传 NVIDIA 削减 20%–30% 供应致 RTX 5070/5080 高位坚挺；RX 9070 XT 促销下探 ¥5,299 档，DDR5/SSD 维持高位横盘。",
+    "note": "12/30 最新：512Gb NAND 晶圆腰斩致 1TB SSD 下探 ¥460–790；DDR5 颗粒跌破 $50；A 卡暂缓涨价至 2027 年 1 月，12 月底为最后缓冲窗。",
     "groups": [
       {
         "subcategory_id": "hw-gpu",
         "name": "显卡与二手",
-        "trend": "高位分化",
+        "trend": "A卡1月将涨",
         "trend_type": "up",
-        "advice": "非刚需继续观望；刚需游戏装机优先蹲 ¥5,299–6,400 促销档 RX 9070 XT。",
+        "advice": "急需 A 卡抓紧 12 月最后缓冲窗（1 月拟转嫁显存涨价）；RTX 5080 街价回落至 ¥9,899–11,000。",
         "items": [
-          { "spec": "RTX 5070 12G（现货）", "price": "¥6,400–8,100", "note": "较首发溢价仍高" },
-          { "spec": "RTX 5080 16G（现货）", "price": "¥13,500–16,000", "note": "溢价 60%–90%，控货明显" },
-          { "spec": "RX 9070 XT 16G", "price": "¥5,299–6,400", "note": "部分渠道促销破价，常规 ¥6,400+" }
+          { "spec": "RTX 5070 12G（现货）", "price": "¥8,000–9,000", "note": "特价偶现 ¥5,600，溢价仍高" },
+          { "spec": "RTX 5080 16G（街价）", "price": "¥9,899–11,000", "note": "较上月高点回落，高配仍 ¥1.3万+" },
+          { "spec": "RX 9070 XT 16G", "price": "¥5,700–6,550", "note": "厂商延至 1 月涨价，最后窗口" }
         ]
       },
       {
         "subcategory_id": "hw-ram",
         "name": "内存 DDR4 / DDR5",
-        "trend": "颗粒微跌",
+        "trend": "颗粒破$50",
         "trend_type": "soft",
-        "advice": "上游颗粒现货周跌 5%–6.6%，终端仍处高位，刚需按需入手勿追高。",
+        "advice": "上游 16Gb DDR5 颗粒跌破 $50，但零售降温滞后，非刚需可观望至 2027 上半年。",
         "items": [
-          { "spec": "DDR5 16GB 单条（主流）", "price": "¥880 左右", "note": "12 月初渠道率先松动" },
-          { "spec": "DDR5-6000 32GB (16G×2)", "price": "¥2,000–3,000+", "note": "较上月高点小幅回落" },
-          { "spec": "DDR5 上游颗粒现货", "price": "周跌 5%–6.6%", "note": "高位震荡，大跌需等 2027 下半年" }
+          { "spec": "DDR5 16Gb 颗粒现货", "price": "跌破 $50", "note": "连续多周走低开启阶段回调" },
+          { "spec": "DDR5 32GB (16G×2) 套装", "price": "¥1,800–2,600", "note": "部分渠道现货开始阴跌" },
+          { "spec": "DDR5 16GB 单条（主流）", "price": "¥850–900", "note": "零售端仍有库存滞后" }
         ]
       },
       {
         "subcategory_id": "hw-storage",
         "name": "存储 SSD / HDD",
-        "trend": "买方市场",
+        "trend": "跳水抛售",
         "trend_type": "soft",
-        "advice": "NAND 涨势已歇、渠道开始去库存让利，刚需可择机入手。",
+        "advice": "512Gb NAND 晶圆腰斩、囤货商集中清库，1TB SSD 下探 ¥460–790，刚需可放心入手。",
         "items": [
-          { "spec": "1TB PCIe 4.0（主流高性能）", "price": "¥700–900", "note": "990 Pro 等旗舰约 ¥1,000 上下" },
-          { "spec": "2TB PCIe 4.0（主流）", "price": "¥1,400–1,600", "note": "渠道让利空间逐步释放" },
-          { "spec": "NAND 闪存现货趋势", "price": "连周阴跌", "note": "已基本触顶，消费端趋稳" }
+          { "spec": "1TB PCIe 4.0/3.0 SSD", "price": "¥460–790", "note": "渠道抛售清库，较峰值明显回落" },
+          { "spec": "512Gb TLC NAND 晶圆", "price": "$9.38（腰斩）", "note": "较两月前 $18.83 暴跌超 50%" },
+          { "spec": "2TB 主流 NVMe SSD", "price": "¥1,100–1,450", "note": "消费端率先回归理性区间" }
         ]
       }
     ]
