@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-31T01:18:20+08:00",
-  "total_archived": 138,
+  "updated_at": "2026-12-31T03:54:52+08:00",
+  "total_archived": 140,
   "items": [
+    {
+      "id": "amd-rdna5-alphatrion2-gpus-20261231",
+      "title": "AMD 正在测试 RDNA 5 AlphaTrion2 架构 GPU，包含 44、48 与 64 CU 多种规格",
+      "summary": "最新驱动与曝光信息显示，AMD 正积极推进下一代 RDNA 5 架构工程样品的测试，其变体型号多达 17 种，核心计算单元涵盖 44 至 64 CU 不等。",
+      "why_it_matters": "标志着 AMD 下一代 RDNA 5 架构显卡及主机芯片硬件验证进入实质性阶段。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "likely",
+      "url": "https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units",
+      "published_at": "2026-12-31T01:15:36+08:00",
+      "collected_at": "2026-12-31T03:54:52+08:00",
+      "importance": "high",
+      "tags": [
+        "AMD",
+        "RDNA 5",
+        "GPU",
+        "硬件测试"
+      ]
+    },
+    {
+      "id": "playstation-portal-android15-jailbreak-20261231",
+      "title": "知名开发者 TheFloW 推出 Q-HEN 越狱，成功让 PlayStation Portal 运行 Android 15",
+      "summary": "知名安全研究员 Andy Nguyen（TheFloW）发布了开源越狱项目 Q-HEN，允许索尼串流掌机 PlayStation Portal 摆脱原厂限制并直接运行完整的 Android 15 系统。",
+      "why_it_matters": "极大拓展了串流掌机的硬件利用价值与可玩性。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak",
+      "published_at": "2026-12-30T23:25:52+08:00",
+      "collected_at": "2026-12-31T03:54:52+08:00",
+      "importance": "high",
+      "tags": [
+        "PlayStation Portal",
+        "越狱",
+        "Android 15",
+        "TheFloW"
+      ]
+    },
     {
       "id": "frore-airjet-mini-g3-20261230",
       "title": "Frore Systems 发布 AirJet Mini G3 主动固态散热芯片，解散热容提升至 10W",

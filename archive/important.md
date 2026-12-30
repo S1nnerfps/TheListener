@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 01:18 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 03:54 (CST)。
 
 
 
@@ -44,6 +44,12 @@
 
 
 
+
+
+## 2026-12-31 03:54 同步归档（+2 条）
+
+- **[显卡与二手]** **AMD 正在测试 RDNA 5 AlphaTrion2 架构 GPU，包含 44、48 与 64 CU 多种规格**（2026-12-31 · 媒体 · S:75）— 标志着 AMD 下一代 RDNA 5 架构显卡及主机芯片硬件验证进入实质性阶段。 [VideoCardz](https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units)
+- **[显卡与二手]** **知名开发者 TheFloW 推出 Q-HEN 越狱，成功让 PlayStation Portal 运行 Android 15**（2026-12-30 · 媒体 · S:72）— 极大拓展了串流掌机的硬件利用价值与可玩性。 [VideoCardz](https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak)
 
 ## 2026-12-31 01:18 同步归档（+2 条）
 

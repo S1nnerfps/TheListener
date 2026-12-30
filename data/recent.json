@@ -1,7 +1,204 @@
 {
-  "updated_at": "2026-12-31T01:18:20+08:00",
+  "updated_at": "2026-12-31T03:54:52+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-31T03-54",
+      "generated_at": "2026-12-31T03:54:52+08:00",
+      "items": [
+        {
+          "id": "amd-rdna5-alphatrion2-gpus-20261231",
+          "title": "AMD 正在测试 RDNA 5 AlphaTrion2 架构 GPU，包含 44、48 与 64 CU 多种规格",
+          "summary": "最新驱动与曝光信息显示，AMD 正积极推进下一代 RDNA 5 架构工程样品的测试，其变体型号多达 17 种，核心计算单元涵盖 44 至 64 CU 不等。",
+          "why_it_matters": "标志着 AMD 下一代 RDNA 5 架构显卡及主机芯片硬件验证进入实质性阶段。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/amd-reportedly-testing-rdna-5-alphatrion2-gpus-with-44-48-and-64-compute-units",
+          "published_at": "2026-12-31T01:15:36+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "high",
+          "tags": [
+            "AMD",
+            "RDNA 5",
+            "GPU",
+            "硬件测试"
+          ]
+        },
+        {
+          "id": "playstation-portal-android15-jailbreak-20261231",
+          "title": "知名开发者 TheFloW 推出 Q-HEN 越狱，成功让 PlayStation Portal 运行 Android 15",
+          "summary": "知名安全研究员 Andy Nguyen（TheFloW）发布了开源越狱项目 Q-HEN，允许索尼串流掌机 PlayStation Portal 摆脱原厂限制并直接运行完整的 Android 15 系统。",
+          "why_it_matters": "极大拓展了串流掌机的硬件利用价值与可玩性。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/playstation-portal-gets-android-15-with-new-q-hen-jailbreak",
+          "published_at": "2026-12-30T23:25:52+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "high",
+          "tags": [
+            "PlayStation Portal",
+            "越狱",
+            "Android 15",
+            "TheFloW"
+          ]
+        },
+        {
+          "id": "sony-ps6-apus-spotted-rdna5-20261231",
+          "title": "索尼 PS6 APU 现身最新 RDNA 5 驱动，表明下一代主机硬件测试全速推进",
+          "summary": "社区发现在最新的 RDNA 5 驱动程序中已包含索尼下一代 PlayStation 6 的定制 APU 痕迹，暗示尽管官方不急于发布，但底层硬件测试正按计划稳步进行。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-recent-rdna-5-drivers-suggest-hardware-testing-well-underway",
+          "published_at": "2026-12-31T02:59:17+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "Sony",
+            "PS6",
+            "APU",
+            "RDNA 5"
+          ]
+        },
+        {
+          "id": "moore-threads-s180-3dmark-speedway-20261231",
+          "title": "摩尔线程 MTT S180 96GB 显卡 3DMark Speed Way 性能曝光：光追表现对标 RTX 5060",
+          "summary": "早期测试视频显示，摩尔线程全新旗舰级 MTT S180 显卡在光线追踪测试项目 3DMark Speed Way 中表现出与入门级 RTX 5060 相当的实时光追性能，与其纸面理论算力存在一定差距。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 67,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/moore-threads-mtt-s180-96gb-delivers-rtx-5060-class-performance-in-3dmark-speed-way",
+          "published_at": "2026-12-30T18:35:41+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "摩尔线程",
+            "MTT S180",
+            "显卡评测",
+            "3DMark"
+          ]
+        },
+        {
+          "id": "samsung-odyssey-neo-g9-360hz-20261231",
+          "title": "三星发布 57 英寸 Odyssey Neo G9 电竞显示器，支持 360Hz 刷新率与双 45 英寸 OLED 新品",
+          "summary": "三星在 CES 2027 前夕正式公布新一代 Odyssey 电竞显示器阵容，其中包括支持 360Hz 超高刷新率模式的 57 英寸巨幅 Neo G9 以及两款 45 英寸 OLED 新品。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 66,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/samsung-unveils-57-inch-odyssey-neo-g9-with-360-hz-mode-and-two-45-inch-oled-monitors",
+          "published_at": "2026-12-30T17:30:17+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "三星",
+            "CES 2027",
+            "显示器",
+            "OLED"
+          ]
+        },
+        {
+          "id": "intel-amd-npu-overclocking-20261231",
+          "title": "消息称英特尔 Nova Lake-S 与 AMD Zen 6 桌面处理器有望支持 NPU 超频",
+          "summary": "爆料显示，随着即将到来的 CES 2027，英特尔与 AMD 的下一代桌面处理器平台正计划引入对内置神经处理单元（NPU）的超频支持，进一步挖掘 AI 本地算力。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356269/intel-nova-lake-s-and-amd-zen-6-desktop-cpus-could-get-npu-overclocking",
+          "published_at": "2026-12-31T02:04:52+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "Intel",
+            "AMD",
+            "NPU",
+            "超频"
+          ]
+        },
+        {
+          "id": "nvidia-sli-returns-rtx-5090-20261231",
+          "title": "英伟达 RTX 5090 实现非官方双卡 SLI 支持，多卡互联重回发烧友视野",
+          "summary": "在 Ampere 世代（RTX 30系）之后淡出主流市场的多卡互联技术，近期在极客玩家手中通过双 RTX 5090 配置实现了非官方的 SLI 恢复与应用。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 64,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration",
+          "published_at": "2026-12-30T21:13:32+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "NVIDIA",
+            "RTX 5090",
+            "SLI",
+            "双卡"
+          ]
+        },
+        {
+          "id": "b8-bench-alex666-20261231",
+          "title": "B8 战队宣布将队长 alex666 下放替补",
+          "summary": "CS 战队 B8 官方宣布进行阵容调整，在去年接任指挥职务的队长江苏队队长 alex666 暂时离开首发阵容。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
+          "published_at": "2026-12-31T03:47:00+08:00",
+          "collected_at": "2026-12-31T03:54:52+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "B8",
+            "阵容变动"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-31T01-18",
       "generated_at": "2026-12-31T01:18:20+08:00",
@@ -3659,29 +3856,6 @@
       "run_id": "2026-12-26T14-42",
       "generated_at": "2026-12-26T14:42:07+08:00",
       "items": [
-        {
-          "id": "thermalright-gpu-bracket-lcd-458",
-          "title": "利民推出配备 4.58 英寸 LCD 屏幕的显卡防下垂支架，售价 59.90 美元",
-          "summary": "散热厂商利民（Thermalright）推出全新显卡支架产品“GPU Bracket LCD 4.58”，将显卡支撑杆与一块 4.58 英寸的 LCD 屏幕相结合，提供黑白双色可选，定价 59.90 美元。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 55,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/thermalright-gpu-support-bracket-features-a-4-58-inch-lcd-and-costs-59-90",
-          "published_at": "2026-12-26T02:25:43+08:00",
-          "collected_at": "2026-12-26T14:42:07+08:00",
-          "importance": "medium",
-          "tags": [
-            "利民",
-            "显卡支架",
-            "硬件周边"
-          ]
-        },
         {
           "id": "oscoo-md800-portable-ssd",
           "title": "国产存储品牌 OSCOO 推出 MD800 系列移动固态硬盘",
