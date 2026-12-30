@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 04:29 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 15:19 (CST)。
 
 
 
@@ -40,6 +40,12 @@
 
 
 
+
+
+## 2026-12-30 15:19 同步归档（+2 条）
+
+- **[显卡与二手]** **摩尔线程发布类 DLSS 技术 MTAGR：结合 AI 超分与帧生成，适配 Windows 平台**（2026-12-30 · 媒体 · S:78）— 国产 GPU 在生态软件层面的加速追赶，标志着其图形渲染与游戏生态建设正迈向成熟新阶段。 [TechPowerUp](https://www.techpowerup.com/356246/moore-threads-shows-off-its-own-dlss-rival-called-mtagr)
+- **[显卡与二手]** **技嘉提前曝光 CES 2027 七款 AORUS OLED 显示器阵容，旗舰支持双模高刷切换**（2026-12-30 · 媒体 · S:75）— 双模高刷 OLED 显示器正成为高端电竞新趋势，技嘉此举抢先拉开 CES 2027 硬件大战序幕。 [TechPowerUp](https://www.techpowerup.com/356247/gigabyte-reveals-triple-mode-aorus-oled-monitors-ahead-of-ces-2027)
 
 ## 2026-12-30 12:45 同步归档（+5 条）
 

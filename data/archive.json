@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-30T12:55:00+08:00",
-  "total_archived": 127,
+  "updated_at": "2026-12-30T15:19:13+08:00",
+  "total_archived": 129,
   "items": [
+    {
+      "id": "moore-threads-mtagr-dlss-rival-2026-12-30",
+      "title": "摩尔线程发布类 DLSS 技术 MTAGR：结合 AI 超分与帧生成，适配 Windows 平台",
+      "summary": "在 12 月底的北京开发者大会上，摩尔线程正式推出了自研的 MTAGR 技术，作为对标英伟达 DLSS 的解决方案。该技术集成了 AI 超分辨率与帧生成，支持多平台运行。",
+      "why_it_matters": "国产 GPU 在生态软件层面的加速追赶，标志着其图形渲染与游戏生态建设正迈向成熟新阶段。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356246/moore-threads-shows-off-its-own-dlss-rival-called-mtagr",
+      "published_at": "2026-12-30T07:58:31+08:00",
+      "collected_at": "2026-12-30T15:19:13+08:00",
+      "importance": "high",
+      "tags": [
+        "摩尔线程",
+        "MTAGR",
+        "DLSS",
+        "国产GPU"
+      ]
+    },
+    {
+      "id": "gigabyte-aorus-oled-monitors-ces-2027-2026-12-30",
+      "title": "技嘉提前曝光 CES 2027 七款 AORUS OLED 显示器阵容，旗舰支持双模高刷切换",
+      "summary": "技嘉公布了面向 CES 2027 的全新显示器产品线，共包含 7 款型号，其中 5 款支持分辨率与刷新率的双模无缝切换。旗舰型号为 31.5 英寸的 AORUS FO32U36M。",
+      "why_it_matters": "双模高刷 OLED 显示器正成为高端电竞新趋势，技嘉此举抢先拉开 CES 2027 硬件大战序幕。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356247/gigabyte-reveals-triple-mode-aorus-oled-monitors-ahead-of-ces-2027",
+      "published_at": "2026-12-30T09:43:01+08:00",
+      "collected_at": "2026-12-30T15:19:13+08:00",
+      "importance": "high",
+      "tags": [
+        "技嘉",
+        "OLED",
+        "显示器",
+        "CES 2027"
+      ]
+    },
     {
       "id": "cs-20261230-yuqilin-acquires-lvg",
       "title": "玉麒麟正式官宣收购 LVG（拟明年 1 月更名 Team Kylin），完整继承 VRS 积分并计划赴欧长期集训",
