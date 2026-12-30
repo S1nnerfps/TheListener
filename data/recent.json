@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-30T15:19:13+08:00",
+  "updated_at": "2026-12-30T19:17:15+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-30T19-17",
+      "generated_at": "2026-12-30T19:17:15+08:00",
+      "items": [
+        {
+          "id": "google-gemini-4-code-theft-2026-12-30",
+          "title": "谷歌向 SEC 提交 8-K 警告：黑客通过员工凭证窃取 Gemini 4 核心模型代码",
+          "summary": "谷歌证实测试环境遭到黑客入侵，窃取了 Gemini 4 Hydrogen 与 Carbon 模型的代码副本，但公司表示关键模型权重未受影响。",
+          "why_it_matters": "顶级 AI 巨头核心模型代码遭窃引发行业对供应链与凭证安全的强烈震动。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 88,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+          "published_at": "2026-12-30T19:00:00+08:00",
+          "collected_at": "2026-12-30T19:17:15+08:00",
+          "importance": "high",
+          "tags": [
+            "Google",
+            "Gemini 4",
+            "信息安全",
+            "AI"
+          ]
+        },
+        {
+          "id": "intel-core-ultra-9-4990x-bfc-leak-2026-12-30",
+          "title": "英特尔下一代 Nova Lake 旗舰 Core Ultra 9 4990X BFC 规格及跑分曝光",
+          "summary": "流出的 CPU-Z 截图显示了英特尔次世代 Nova Lake 顶级处理器的激进核心与缓存配置，其单线程性能成功突破 1,000 分大关。",
+          "why_it_matters": "作为英特尔未来消费级旗舰，Nova Lake 的超规格配置展示了其反击竞争对手的野心。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 82,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356256/intel-core-ultra-9-4990x-bfc-nova-lake-cpu-z-screenshot-reveals-crazy-core-and-cache-configurations",
+          "published_at": "2026-12-30T18:44:16+08:00",
+          "collected_at": "2026-12-30T19:17:15+08:00",
+          "importance": "high",
+          "tags": [
+            "Intel",
+            "Nova Lake",
+            "CPU",
+            "跑分泄漏"
+          ]
+        },
+        {
+          "id": "moore-threads-mtt-s180-speedway-2026-12-30",
+          "title": "摩尔线程 MTT S180 旗舰显卡 3DMark Speedway 测试表现曝光：对标 RTX 5060 级别",
+          "summary": "在发布搭载 96GB 显存的 MTT S180 旗舰显卡后，其最新 3DMark Speedway 实测性能浮出水面，图形表现达到 RTX 5060 同等水平。",
+          "why_it_matters": "国产旗舰显卡在重负载光追基准测试中的性能落地，验证了其游戏与图形渲染的实际潜力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 78,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+          "published_at": "2026-12-30T17:30:29+08:00",
+          "collected_at": "2026-12-30T19:17:15+08:00",
+          "importance": "high",
+          "tags": [
+            "摩尔线程",
+            "MTT S180",
+            "显卡",
+            "国产硬件"
+          ]
+        },
+        {
+          "id": "samsung-odyssey-ces-2027-lineup-2026-12-30",
+          "title": "三星公布 CES 2027 Odyssey 奥德赛电竞显示器阵容：囊括 Neo G9 等六款重磅新品",
+          "summary": "三星官方预热将携 2027 款 Odyssey 游戏显示器阵容亮相 CES 2027，其中包括 57 英寸 Odyssey Neo G9 等共计 6 款面向不同玩家群体的产品。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "official",
+          "signal_score": 68,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356254/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+          "published_at": "2026-12-30T17:01:13+08:00",
+          "collected_at": "2026-12-30T19:17:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "三星",
+            "CES 2027",
+            "显示器",
+            "Odyssey"
+          ]
+        },
+        {
+          "id": "trendforce-q1-2027-memory-trends-2026-12-30",
+          "title": "TrendForce：2027 年一季度 DRAM 合约价涨幅趋缓，NAND 闪存价格因需求疲软转跌",
+          "summary": "集邦咨询最新研究显示，受美国出口管制加码及消费端需求疲软影响，一季度服务器采购动能减弱，DRAM 价格涨幅收窄，NAND Flash 价格则开始转向下行。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
+          "published_at": "2026-12-30T16:20:11+08:00",
+          "collected_at": "2026-12-30T19:17:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "内存",
+            "NAND",
+            "DRAM",
+            "行业报告"
+          ]
+        },
+        {
+          "id": "asus-retire-old-laptops-security-2026-12-30",
+          "title": "华硕发布安全公告：建议退役 239 款旧型号笔记本电脑，不再修复漏洞驱动程序",
+          "summary": "由于触控板驱动存在安全漏洞，华硕选择终止老旧机型驱动支持，并建议受影响的 239 款旧笔记本用户停止使用。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/asus-recommends-retiring-239-laptop-models-instead-of-fixing-vulnerable-driver",
+          "published_at": "2026-12-30T15:52:10+08:00",
+          "collected_at": "2026-12-30T19:17:15+08:00",
+          "importance": "medium",
+          "tags": [
+            "华硕",
+            "笔记本",
+            "安全漏洞",
+            "驱动"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-30T15-19",
       "generated_at": "2026-12-30T15:19:13+08:00",
@@ -3724,60 +3874,6 @@
             "Radeon VII",
             "显卡趣闻",
             "硬件翻车"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-25T19-07",
-      "generated_at": "2026-12-25T19:07:36+08:00",
-      "items": [
-        {
-          "id": "tcl-sqd-mini-led-ces-2027-1225",
-          "title": "TCL 官宣将在 CES 2027 展出全球首款 SQD-Mini LED 显示器",
-          "summary": "TCL 宣布把超级量子点（SQD）技术引入显示器领域，并确认将在 CES 2027 上带来全球首款 SQD-Mini LED 显示器，进一步提升桌面显示画质。",
-          "why_it_matters": "标志着超级量子点与 Mini LED 技术的深度融合正式向桌面显示器市场推进，将显著提升高端显示器的色彩表现力。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
-          "published_at": "2026-12-25T17:38:50+08:00",
-          "collected_at": "2026-12-25T19:07:36+08:00",
-          "importance": "high",
-          "tags": [
-            "TCL",
-            "CES 2027",
-            "Mini LED",
-            "显示器"
-          ]
-        },
-        {
-          "id": "game-boy-mp3-cartridge-1225",
-          "title": "开发者推出全新 Game Boy 专用卡带，让1989年经典掌机变身 MP3 播放器",
-          "summary": "日本开发者 nanu 推出一款名为“anyway”的 Game Boy 专用音乐卡带（售价约91美元），成功让这台发布于1989年的传奇掌机摇身一变成为便携 MP3 播放器。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 52,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/new-game-boy-cartridge-turns-nintendos-1989-handheld-into-a-mp3-music-player",
-          "published_at": "2026-12-25T18:44:21+08:00",
-          "collected_at": "2026-12-25T19:07:36+08:00",
-          "importance": "medium",
-          "tags": [
-            "Game Boy",
-            "复古硬件",
-            "DIY",
-            "MP3"
           ]
         }
       ]

@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-30T15:19:13+08:00",
-  "total_archived": 129,
+  "updated_at": "2026-12-30T19:17:15+08:00",
+  "total_archived": 132,
   "items": [
+    {
+      "id": "google-gemini-4-code-theft-2026-12-30",
+      "title": "谷歌向 SEC 提交 8-K 警告：黑客通过员工凭证窃取 Gemini 4 核心模型代码",
+      "summary": "谷歌证实测试环境遭到黑客入侵，窃取了 Gemini 4 Hydrogen 与 Carbon 模型的代码副本，但公司表示关键模型权重未受影响。",
+      "why_it_matters": "顶级 AI 巨头核心模型代码遭窃引发行业对供应链与凭证安全的强烈震动。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 88,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+      "published_at": "2026-12-30T19:00:00+08:00",
+      "collected_at": "2026-12-30T19:17:15+08:00",
+      "importance": "high",
+      "tags": [
+        "Google",
+        "Gemini 4",
+        "信息安全",
+        "AI"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-4990x-bfc-leak-2026-12-30",
+      "title": "英特尔下一代 Nova Lake 旗舰 Core Ultra 9 4990X BFC 规格及跑分曝光",
+      "summary": "流出的 CPU-Z 截图显示了英特尔次世代 Nova Lake 顶级处理器的激进核心与缓存配置，其单线程性能成功突破 1,000 分大关。",
+      "why_it_matters": "作为英特尔未来消费级旗舰，Nova Lake 的超规格配置展示了其反击竞争对手的野心。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 82,
+      "confidence": "likely",
+      "url": "https://www.techpowerup.com/356256/intel-core-ultra-9-4990x-bfc-nova-lake-cpu-z-screenshot-reveals-crazy-core-and-cache-configurations",
+      "published_at": "2026-12-30T18:44:16+08:00",
+      "collected_at": "2026-12-30T19:17:15+08:00",
+      "importance": "high",
+      "tags": [
+        "Intel",
+        "Nova Lake",
+        "CPU",
+        "跑分泄漏"
+      ]
+    },
+    {
+      "id": "moore-threads-mtt-s180-speedway-2026-12-30",
+      "title": "摩尔线程 MTT S180 旗舰显卡 3DMark Speedway 测试表现曝光：对标 RTX 5060 级别",
+      "summary": "在发布搭载 96GB 显存的 MTT S180 旗舰显卡后，其最新 3DMark Speedway 实测性能浮出水面，图形表现达到 RTX 5060 同等水平。",
+      "why_it_matters": "国产旗舰显卡在重负载光追基准测试中的性能落地，验证了其游戏与图形渲染的实际潜力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level",
+      "published_at": "2026-12-30T17:30:29+08:00",
+      "collected_at": "2026-12-30T19:17:15+08:00",
+      "importance": "high",
+      "tags": [
+        "摩尔线程",
+        "MTT S180",
+        "显卡",
+        "国产硬件"
+      ]
+    },
     {
       "id": "moore-threads-mtagr-dlss-rival-2026-12-30",
       "title": "摩尔线程发布类 DLSS 技术 MTAGR：结合 AI 超分与帧生成，适配 Windows 平台",

@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 15:19 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 19:17 (CST)。
 
 
 
@@ -41,6 +41,13 @@
 
 
 
+
+
+## 2026-12-30 19:17 同步归档（+3 条）
+
+- **[模型与发布]** **谷歌向 SEC 提交 8-K 警告：黑客通过员工凭证窃取 Gemini 4 核心模型代码**（2026-12-30 · 媒体 · S:88）— 顶级 AI 巨头核心模型代码遭窃引发行业对供应链与凭证安全的强烈震动。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen)
+- **[显卡与二手]** **英特尔下一代 Nova Lake 旗舰 Core Ultra 9 4990X BFC 规格及跑分曝光**（2026-12-30 · 媒体 · S:82）— 作为英特尔未来消费级旗舰，Nova Lake 的超规格配置展示了其反击竞争对手的野心。 [TechPowerUp](https://www.techpowerup.com/356256/intel-core-ultra-9-4990x-bfc-nova-lake-cpu-z-screenshot-reveals-crazy-core-and-cache-configurations)
+- **[显卡与二手]** **摩尔线程 MTT S180 旗舰显卡 3DMark Speedway 测试表现曝光：对标 RTX 5060 级别**（2026-12-30 · 媒体 · S:78）— 国产旗舰显卡在重负载光追基准测试中的性能落地，验证了其游戏与图形渲染的实际潜力。 [TechPowerUp](https://www.techpowerup.com/356255/moore-threads-mtt-s180-3dmark-speedway-test-puts-it-at-rtx-5060-performance-level)
 
 ## 2026-12-30 15:19 同步归档（+2 条）
 
