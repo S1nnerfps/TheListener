@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-30T22:43:30+08:00",
+  "updated_at": "2026-12-31T01:18:20+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-31T01-18",
+      "generated_at": "2026-12-31T01:18:20+08:00",
+      "items": [
+        {
+          "id": "frore-airjet-mini-g3-20261230",
+          "title": "Frore Systems 发布 AirJet Mini G3 主动固态散热芯片，解散热容提升至 10W",
+          "summary": "Frore Systems 正式推出第三代固态主动散热芯片 AirJet Mini G3，在相同尺寸下性能较初代实现翻倍，单芯片解散热容达到 10W。该芯片将主要面向即将亮相 CES 2027 的超薄无风扇 AI 笔记本电脑。",
+          "why_it_matters": "突破了超薄无风扇笔记本和边缘AI设备的散热瓶颈，有望推动被动/固态散热在下一代移动终端的大规模普及。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/frore-unveils-airjet-mini-g3-with-10w-cooling-capacity-coming-to-ces-2027-fanless-laptops",
+          "published_at": "2026-12-30T22:05:57+08:00",
+          "collected_at": "2026-12-31T01:18:20+08:00",
+          "importance": "high",
+          "tags": [
+            "散热技术",
+            "CES 2027",
+            "AirJet",
+            "笔记本"
+          ]
+        },
+        {
+          "id": "lastkv-ai-kv-cache-20261230",
+          "title": "AI 研究人员推出 LastKV 方案，声称通过层间共享实现 10 倍 KV 缓存优化",
+          "summary": "有 AI 研究人员公布最新技术方案 LastKV，通过让模型不同层共享单个 KV 缓存副本来实现极高的显存节省。在 128K 长文本测试中，其将某测试模型的 KV 缓存从 36 GiB 锐减至 3.75 GiB。",
+          "why_it_matters": "大幅降低了大语言模型在长文本推理过程中的显存开销，对边缘端及大规模推理成本优化具有潜在重要意义。",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-models",
+          "subcategory_name": "模型与发布",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings",
+          "published_at": "2026-12-30T23:08:53+08:00",
+          "collected_at": "2026-12-31T01:18:20+08:00",
+          "importance": "high",
+          "tags": [
+            "大模型",
+            "KV Cache",
+            "显存优化",
+            "AI 研究"
+          ]
+        },
+        {
+          "id": "hltv-top-20-makazze-20261231",
+          "title": "HLTV 公布 2026 年度 TOP 20 选手：科索沃新星 makazze 位列第 13 位",
+          "summary": "HLTV 持续揭晓 2026 年度百大选手榜单，来自科索沃的年轻选手 makazze 凭借在顶级联赛首个完整赛季的出色下限与高光表现成功入围，位列第 13 位。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13",
+          "published_at": "2026-12-31T00:00:00+08:00",
+          "collected_at": "2026-12-31T01:18:20+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "HLTV",
+            "电竞",
+            "Top 20"
+          ]
+        },
+        {
+          "id": "rog-ally-npu-framegen-20261230",
+          "title": "掌机爱好者利用 NPU 为 ROG Xbox Ally X 实现硬件级帧生成",
+          "summary": "针对掌机端对功耗和帧率的严苛需求，有技术爱好者通过利用处理器内部闲置的 NPU 单元来运行帧生成算法，实现在 ROG Xbox Ally X 上降低输入延迟并减少传统 GPU 帧生成的性能损失。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+          "published_at": "2026-12-30T23:45:11+08:00",
+          "collected_at": "2026-12-31T01:18:20+08:00",
+          "importance": "medium",
+          "tags": [
+            "掌机",
+            "NPU",
+            "帧生成",
+            "ROG Ally"
+          ]
+        },
+        {
+          "id": "rebios-uefi-legacy-tool-20261230",
+          "title": "开发者推出开源工具 ReBIOS，让现代 UEFI 电脑原生支持传统 Legacy BIOS 引导",
+          "summary": "开发者发布了一款名为 ReBIOS 的免费开源工具，通过在极简虚拟机监控程序下运行 SeaBIOS，使现代仅支持 UEFI 的硬件设备能够重新引导 Windows 98、XP 等古董级操作系统。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
+          "published_at": "2026-12-30T20:20:00+08:00",
+          "collected_at": "2026-12-31T01:18:20+08:00",
+          "importance": "medium",
+          "tags": [
+            "BIOS",
+            "UEFI",
+            "开源工具",
+            "怀旧"
+          ]
+        },
+        {
+          "id": "pain-roster-update-20261230",
+          "title": "paiN 战队阵容调整：n1ssim 回归担任指挥，biguzera 转任主狙",
+          "summary": "巴甲劲旅 paiN 战队在新赛季到来前继续重组，官方确认 n1ssim 归队并接过指挥（IGL）重任，而原核心大将 biguzera 则将转型主狙（AWP）。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 52,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
+          "published_at": "2026-12-30T23:00:00+08:00",
+          "collected_at": "2026-12-31T01:18:20+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "paiN",
+            "阵容变动",
+            "转会"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-30T22-43",
       "generated_at": "2026-12-30T22:43:30+08:00",
@@ -3254,29 +3404,6 @@
           ]
         },
         {
-          "id": "hlvt-top-20-xertion-20261226",
-          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：xertioN 荣膺第 18 位",
-          "summary": "HLTV 正式揭晓 2026 年度最佳选手排名的第 18 位获得者——以色列步枪手 xertioN 在兼任队内指挥（IGL）的同时保持了极高的个人稳定性，连续第三年入选该榜单。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46313/top-20-players-of-2026-xertion-18",
-          "published_at": "2026-12-26T00:00:00+08:00",
-          "collected_at": "2026-12-26T23:54:43+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "HLTV",
-            "电竞选手"
-          ]
-        },
-        {
           "id": "thermalright-gpu-bracket-lcd-20261226",
           "title": "利民推出自带 4.58 英寸 LCD 屏的显卡防下垂支架",
           "summary": "硬件厂商利民（Thermalright）推出了一款名为 GPU Bracket LCD 4.58 的创新显卡支架，不仅具备基础支撑功能，还额外内嵌了一块 4.58 英寸的显示屏幕。",
@@ -3525,30 +3652,6 @@
             "CPU",
             "性能优化"
           ]
-        },
-        {
-          "id": "hlv-top-20-xertion-20261226",
-          "title": "HLTV 公布 2026 年度 TOP 20 选手榜单：xertioN 位列第 18 位",
-          "summary": "HLTV 2026 年度选手排行榜继续推进，效力于 MOUZ 等战队的以色列步枪手 xertioN 在转型游戏内指挥（IGL）的情况下依然保持个人竞技水平，连续第三年入选 TOP 20。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46312/top-20-players-of-2026-xertion-18",
-          "published_at": "2026-12-26T00:00:00+08:00",
-          "collected_at": "2026-12-26T18:38:53+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "HLTV",
-            "TOP20",
-            "xertioN"
-          ]
         }
       ]
     },
@@ -3600,113 +3703,6 @@
             "OSCOO",
             "移动固态硬盘",
             "存储"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-26T03-01",
-      "generated_at": "2026-12-26T03:01:42+08:00",
-      "items": [
-        {
-          "id": "modder-turns-xbox-series-s-into-handheld-20261226",
-          "title": "极客大神将 Xbox Series S 改造成便携掌机，配备 7 英寸 AMOLED 屏与双 NVMe 固态",
-          "summary": "知名硬件玩家成功将微软次世代主机 Xbox Series S 原生改造成一台带有 7 英寸 AMOLED 屏幕及双 NVMe SSD 的高性能游戏掌机，实现游戏原生运行。",
-          "why_it_matters": "展示了极限硬件 DIY 与跨界整合的顶尖实力，为掌机玩家和硬核极客提供了极具想象力的硬件改装案例。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/modder-turns-xbox-series-s-into-gaming-handheld-with-7-inch-amoled-screen-and-dual-nvme-ssds",
-          "published_at": "2026-12-26T01:15:54+08:00",
-          "collected_at": "2026-12-26T03:01:42+08:00",
-          "importance": "high",
-          "tags": [
-            "硬件改装",
-            "Xbox",
-            "掌机",
-            "DIY"
-          ]
-        },
-        {
-          "id": "spirit-bench-zont1x-20261225",
-          "title": "官方：Spirit 正式将 zont1x 下放至替补席",
-          "summary": "CS 战队 Team Spirit 官方宣布，在效力一年之后，乌克兰选手 zont1x 的第二段效力期正式告一段落并被下放替补席。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 65,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46312/spirit-bench-zont1x",
-          "published_at": "2026-12-25T23:09:00+08:00",
-          "collected_at": "2026-12-26T03:01:42+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS",
-            "Spirit",
-            "阵容变动"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-26T00-51",
-      "generated_at": "2026-12-26T00:51:43+08:00",
-      "items": [
-        {
-          "id": "anbernic-mangmi-recycled-storage-chips-2026-12-26",
-          "title": "多款安伯尼克与 MANGMI 游戏掌机被曝采用磨损率高达 60% 的回收闪存",
-          "summary": "多位玩家反馈新购入的 ANBERNIC 和 MANGMI 掌机内部 NAND 存储芯片显示高达 60% 的异常磨损，引发社区对厂商违规使用二手闪存芯片的强烈质疑。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 65,
-          "confidence": "likely",
-          "url": "https://videocardz.com/newz/anbernic-and-mangmi-suspected-of-using-recycled-storage-chips-in-gaming-handhelds",
-          "published_at": "2026-12-26T00:29:04+08:00",
-          "collected_at": "2026-12-26T00:51:43+08:00",
-          "importance": "medium",
-          "tags": [
-            "掌机",
-            "闪存",
-            "硬件质量",
-            "二手翻新"
-          ]
-        },
-        {
-          "id": "playstation-portal-open-source-jailbreak-2026-12-25",
-          "title": "索尼 PlayStation Portal 迎开源硬件越狱方案",
-          "summary": "开发者 Sy1ens 推出了名为 qLiteOut 的开源硬件越狱项目，通过外接 ESP32-C3 板成功实现了对索尼 PlayStation Portal 掌机的临时 Root 权限获取。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 62,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/playstation-portal-gets-open-source-jailbreak",
-          "published_at": "2026-12-25T23:24:34+08:00",
-          "collected_at": "2026-12-26T00:51:43+08:00",
-          "importance": "medium",
-          "tags": [
-            "PlayStation Portal",
-            "越狱",
-            "硬件破解",
-            "索尼"
           ]
         }
       ]

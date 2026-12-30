@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-30T22:43:30+08:00",
-  "total_archived": 136,
+  "updated_at": "2026-12-31T01:18:20+08:00",
+  "total_archived": 138,
   "items": [
+    {
+      "id": "frore-airjet-mini-g3-20261230",
+      "title": "Frore Systems 发布 AirJet Mini G3 主动固态散热芯片，解散热容提升至 10W",
+      "summary": "Frore Systems 正式推出第三代固态主动散热芯片 AirJet Mini G3，在相同尺寸下性能较初代实现翻倍，单芯片解散热容达到 10W。该芯片将主要面向即将亮相 CES 2027 的超薄无风扇 AI 笔记本电脑。",
+      "why_it_matters": "突破了超薄无风扇笔记本和边缘AI设备的散热瓶颈，有望推动被动/固态散热在下一代移动终端的大规模普及。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/frore-unveils-airjet-mini-g3-with-10w-cooling-capacity-coming-to-ces-2027-fanless-laptops",
+      "published_at": "2026-12-30T22:05:57+08:00",
+      "collected_at": "2026-12-31T01:18:20+08:00",
+      "importance": "high",
+      "tags": [
+        "散热技术",
+        "CES 2027",
+        "AirJet",
+        "笔记本"
+      ]
+    },
+    {
+      "id": "lastkv-ai-kv-cache-20261230",
+      "title": "AI 研究人员推出 LastKV 方案，声称通过层间共享实现 10 倍 KV 缓存优化",
+      "summary": "有 AI 研究人员公布最新技术方案 LastKV，通过让模型不同层共享单个 KV 缓存副本来实现极高的显存节省。在 128K 长文本测试中，其将某测试模型的 KV 缓存从 36 GiB 锐减至 3.75 GiB。",
+      "why_it_matters": "大幅降低了大语言模型在长文本推理过程中的显存开销，对边缘端及大规模推理成本优化具有潜在重要意义。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings",
+      "published_at": "2026-12-30T23:08:53+08:00",
+      "collected_at": "2026-12-31T01:18:20+08:00",
+      "importance": "high",
+      "tags": [
+        "大模型",
+        "KV Cache",
+        "显存优化",
+        "AI 研究"
+      ]
+    },
     {
       "id": "innosilicon-dram-on-logic-20261230",
       "title": "芯动科技演示 32 TB/s 带宽 DRAM-on-Logic 芯片，性能对标 16 堆栈 HBM4",

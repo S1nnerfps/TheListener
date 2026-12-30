@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 22:43 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 01:18 (CST)。
 
 
 
@@ -43,6 +43,12 @@
 
 
 
+
+
+## 2026-12-31 01:18 同步归档（+2 条）
+
+- **[显卡与二手]** **Frore Systems 发布 AirJet Mini G3 主动固态散热芯片，解散热容提升至 10W**（2026-12-30 · 媒体 · S:75）— 突破了超薄无风扇笔记本和边缘AI设备的散热瓶颈，有望推动被动/固态散热在下一代移动终端的大规模普及。 [VideoCardz](https://videocardz.com/newz/frore-unveils-airjet-mini-g3-with-10w-cooling-capacity-coming-to-ces-2027-fanless-laptops)
+- **[模型与发布]** **AI 研究人员推出 LastKV 方案，声称通过层间共享实现 10 倍 KV 缓存优化**（2026-12-30 · 媒体 · S:72）— 大幅降低了大语言模型在长文本推理过程中的显存开销，对边缘端及大规模推理成本优化具有潜在重要意义。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings)
 
 ## 2026-12-30 22:43 同步归档（+4 条）
 
