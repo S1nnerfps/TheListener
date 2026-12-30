@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:45:00+08:00",
+  "updated_at": "2026-12-30T13:05:00+08:00",
   "cs_hub": {
     "hltv_top20": {
       "year": 2026,
@@ -7,12 +7,48 @@
       "progress": "已揭晓 #20 – #15（每日更新至 1 月颁奖礼）",
       "hltv_url": "https://www.hltv.org/news",
       "players": [
-        { "rank": 15, "name": "NiKo", "team": "Falcons", "country": "🇧🇦", "note": "转任指挥前最后一年纯步枪手收官" },
-        { "rank": 16, "name": "Wicadia", "team": "Aurora", "country": "🇹🇷", "note": "土耳其新星首次冲入 Top 20" },
-        { "rank": 17, "name": "latto", "team": "Legacy", "country": "🇧🇷", "note": "巴西阵营核心火力输出" },
-        { "rank": 18, "name": "xertioN", "team": "MOUZ", "country": "🇮🇱", "note": "MOUZ 突破核心稳定入选" },
-        { "rank": 19, "name": "YEKINDAR", "team": "FURIA", "country": "🇱🇻", "note": "随 FURIA 夺冠新加坡 Major 重回榜单" },
-        { "rank": 20, "name": "dem0n", "team": "FUT", "country": "🇺🇦", "note": "新加坡 Major 黑马 FUT 领军人物" }
+        {
+          "rank": 15,
+          "name": "NiKo",
+          "team": "Falcons",
+          "country": "🇧🇦",
+          "note": "转任指挥前最后一年纯步枪手收官"
+        },
+        {
+          "rank": 16,
+          "name": "Wicadia",
+          "team": "Aurora",
+          "country": "🇹🇷",
+          "note": "土耳其新星首次冲入 Top 20"
+        },
+        {
+          "rank": 17,
+          "name": "latto",
+          "team": "Legacy",
+          "country": "🇧🇷",
+          "note": "巴西阵营核心火力输出"
+        },
+        {
+          "rank": 18,
+          "name": "xertioN",
+          "team": "MOUZ",
+          "country": "🇮🇱",
+          "note": "MOUZ 突破核心稳定入选"
+        },
+        {
+          "rank": 19,
+          "name": "YEKINDAR",
+          "team": "FURIA",
+          "country": "🇱🇻",
+          "note": "随 FURIA 夺冠新加坡 Major 重回榜单"
+        },
+        {
+          "rank": 20,
+          "name": "dem0n",
+          "team": "FUT",
+          "country": "🇺🇦",
+          "note": "新加坡 Major 黑马 FUT 领军人物"
+        }
       ]
     },
     "transfer_predictions": {
@@ -112,8 +148,20 @@
         "badge": "GPT-6.3 上线",
         "url": "https://openai.com/api/pricing/",
         "models": [
-          { "model": "GPT-6.3 / 6.2 Astra", "tier": "旗舰", "input": "$8.00", "output": "$40.00", "cache": "$0.40" },
-          { "model": "GPT-6.2 Sol", "tier": "主力", "input": "$2.00", "output": "$10.00", "cache": "$0.10" }
+          {
+            "model": "GPT-6.3 / 6.2 Astra",
+            "tier": "旗舰",
+            "input": "$8.00",
+            "output": "$40.00",
+            "cache": "$0.40"
+          },
+          {
+            "model": "GPT-6.2 Sol",
+            "tier": "主力",
+            "input": "$2.00",
+            "output": "$10.00",
+            "cache": "$0.10"
+          }
         ],
         "footnote": "GPT-5/o3 已停服；Batch API 5 折；Skydive 桌面视频操控扩大推送。"
       },
@@ -122,9 +170,27 @@
         "badge": "5.6 系列上线",
         "url": "https://www.anthropic.com/pricing",
         "models": [
-          { "model": "Claude Fable 5.2", "tier": "顶配", "input": "$8.00", "output": "$40.00", "cache": "$0.20" },
-          { "model": "Claude Opus 5.6", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
-          { "model": "Claude Sonnet 5.6", "tier": "主力/免费默认", "input": "$2.00", "output": "$10.00", "cache": "$0.10" }
+          {
+            "model": "Claude Fable 5.2",
+            "tier": "顶配",
+            "input": "$8.00",
+            "output": "$40.00",
+            "cache": "$0.20"
+          },
+          {
+            "model": "Claude Opus 5.6",
+            "tier": "旗舰",
+            "input": "$4.00",
+            "output": "$20.00",
+            "cache": "$0.20"
+          },
+          {
+            "model": "Claude Sonnet 5.6",
+            "tier": "主力/免费默认",
+            "input": "$2.00",
+            "output": "$10.00",
+            "cache": "$0.10"
+          }
         ],
         "footnote": "Sonnet 5.6 成为免费层默认模型；Batch API 统一 5 折。"
       },
@@ -133,9 +199,27 @@
         "badge": "Helium GA / Argon 退役",
         "url": "https://ai.google.dev/pricing",
         "models": [
-          { "model": "Gemini 4 Carbon", "tier": "旗舰", "input": "$4.00", "output": "$20.00", "cache": "$0.20" },
-          { "model": "Gemini 4 Neon", "tier": "高速推理", "input": "$3.00", "output": "$15.00", "cache": "$0.15" },
-          { "model": "Gemini Helium / Hydrogen", "tier": "轻量高并发", "input": "$1.50", "output": "$7.50", "cache": "$0.075" }
+          {
+            "model": "Gemini 4 Carbon",
+            "tier": "旗舰",
+            "input": "$4.00",
+            "output": "$20.00",
+            "cache": "$0.20"
+          },
+          {
+            "model": "Gemini 4 Neon",
+            "tier": "高速推理",
+            "input": "$3.00",
+            "output": "$15.00",
+            "cache": "$0.15"
+          },
+          {
+            "model": "Gemini Helium / Hydrogen",
+            "tier": "轻量高并发",
+            "input": "$1.50",
+            "output": "$7.50",
+            "cache": "$0.075"
+          }
         ],
         "footnote": "Argon 退役并路由至 Carbon；同步推出安全工具 Gemini Titanium。"
       },
@@ -144,8 +228,20 @@
         "badge": "非高峰 5 折",
         "url": "https://api-docs.deepseek.com/quick_start/pricing",
         "models": [
-          { "model": "DeepSeek-V4-Pro", "tier": "旗舰", "input": "$1.32", "output": "$3.96", "cache": "$0.044" },
-          { "model": "DeepSeek-V4.1-Flash", "tier": "轻量", "input": "$0.30", "output": "$1.20", "cache": "$0.006" }
+          {
+            "model": "DeepSeek-V4-Pro",
+            "tier": "旗舰",
+            "input": "$1.32",
+            "output": "$3.96",
+            "cache": "$0.044"
+          },
+          {
+            "model": "DeepSeek-V4.1-Flash",
+            "tier": "轻量",
+            "input": "$0.30",
+            "output": "$1.20",
+            "cache": "$0.006"
+          }
         ],
         "footnote": "上表为高峰时段基准价，非高峰时段享 50% 折扣。"
       }
@@ -162,9 +258,21 @@
         "trend_type": "up",
         "advice": "急需 A 卡抓紧 12 月最后缓冲窗（1 月拟转嫁显存涨价）；RTX 5080 街价回落至 ¥9,899–11,000。",
         "items": [
-          { "spec": "RTX 5070 12G（现货）", "price": "¥8,000–9,000", "note": "特价偶现 ¥5,600，溢价仍高" },
-          { "spec": "RTX 5080 16G（街价）", "price": "¥9,899–11,000", "note": "较上月高点回落，高配仍 ¥1.3万+" },
-          { "spec": "RX 9070 XT 16G", "price": "¥5,700–6,550", "note": "厂商延至 1 月涨价，最后窗口" }
+          {
+            "spec": "RTX 5070 12G（现货）",
+            "price": "¥8,000–9,000",
+            "note": "特价偶现 ¥5,600，溢价仍高"
+          },
+          {
+            "spec": "RTX 5080 16G（街价）",
+            "price": "¥9,899–11,000",
+            "note": "较上月高点回落，高配仍 ¥1.3万+"
+          },
+          {
+            "spec": "RX 9070 XT 16G",
+            "price": "¥5,700–6,550",
+            "note": "厂商延至 1 月涨价，最后窗口"
+          }
         ]
       },
       {
@@ -174,9 +282,21 @@
         "trend_type": "soft",
         "advice": "上游 16Gb DDR5 颗粒跌破 $50，但零售降温滞后，非刚需可观望至 2027 上半年。",
         "items": [
-          { "spec": "DDR5 16Gb 颗粒现货", "price": "跌破 $50", "note": "连续多周走低开启阶段回调" },
-          { "spec": "DDR5 32GB (16G×2) 套装", "price": "¥1,800–2,600", "note": "部分渠道现货开始阴跌" },
-          { "spec": "DDR5 16GB 单条（主流）", "price": "¥850–900", "note": "零售端仍有库存滞后" }
+          {
+            "spec": "DDR5 16Gb 颗粒现货",
+            "price": "跌破 $50",
+            "note": "连续多周走低开启阶段回调"
+          },
+          {
+            "spec": "DDR5 32GB (16G×2) 套装",
+            "price": "¥1,800–2,600",
+            "note": "部分渠道现货开始阴跌"
+          },
+          {
+            "spec": "DDR5 16GB 单条（主流）",
+            "price": "¥850–900",
+            "note": "零售端仍有库存滞后"
+          }
         ]
       },
       {
@@ -186,9 +306,21 @@
         "trend_type": "soft",
         "advice": "512Gb NAND 晶圆腰斩、囤货商集中清库，1TB SSD 下探 ¥460–790，刚需可放心入手。",
         "items": [
-          { "spec": "1TB PCIe 4.0/3.0 SSD", "price": "¥460–790", "note": "渠道抛售清库，较峰值明显回落" },
-          { "spec": "512Gb TLC NAND 晶圆", "price": "$9.38（腰斩）", "note": "较两月前 $18.83 暴跌超 50%" },
-          { "spec": "2TB 主流 NVMe SSD", "price": "¥1,100–1,450", "note": "消费端率先回归理性区间" }
+          {
+            "spec": "1TB PCIe 4.0/3.0 SSD",
+            "price": "¥460–790",
+            "note": "渠道抛售清库，较峰值明显回落"
+          },
+          {
+            "spec": "512Gb TLC NAND 晶圆",
+            "price": "$9.38（腰斩）",
+            "note": "较两月前 $18.83 暴跌超 50%"
+          },
+          {
+            "spec": "2TB 主流 NVMe SSD",
+            "price": "¥1,100–1,450",
+            "note": "消费端率先回归理性区间"
+          }
         ]
       }
     ]
@@ -267,7 +399,7 @@
               "uma": "创升（Transcend）",
               "support": "10 选 2 复刻 / 过渡池",
               "priority": "观望",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E5%88%9B%E5%8D%87",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E8%88%88%E5%A5%AE%E4%B8%8D%E5%B7%B2GIZMO%E3%80%91%E5%89%B5%E5%8D%87",
               "support_wiki_url": "",
               "note": "3 周年后首个新马，泥地英里向；3 周年抽干后建议跳过回血。"
             },
@@ -277,8 +409,8 @@
               "uma": "莱茵力量（Rhein Kraft）",
               "support": "SSR【玉響】高尚俊逸",
               "priority": "观望 / 剧情党",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E8%8E%B1%E8%8C%B5%E5%8A%9B%E9%87%8F",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E9%AB%98%E5%B0%9A%E4%BF%8A%E9%80%B8",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90Dream_Successor%E3%80%91%E8%90%8A%E8%8C%B5%E5%AF%A6%E5%8A%9B",
+              "support_wiki_url": "",
               "note": "主线第二部第 1 章主推角色，短/英里好手，非刚需可留钻。"
             },
             {
@@ -287,8 +419,8 @@
               "uma": "舞会第一红宝 / 舞会大拓太阳神",
               "support": "SSR 舞会野文摄辉 / 凯斯奇迹",
               "priority": "XP 党可抽",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E7%AC%AC%E4%B8%80%E7%BA%A2%E5%AE%9D",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E5%87%AF%E6%96%AF%E5%A5%87%E8%BF%B9",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90Flowing_Blue%E3%80%91%E7%AC%AC%E4%B8%80%E7%BA%A2%E5%AE%9D%E7%9F%B3",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E8%AA%B0%E3%82%82%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E9%A2%A8%E3%81%B8%E3%80%91%E3%83%A4%E3%83%9E%E3%83%8B%E3%83%B3%E3%82%BC%E3%83%95%E3%82%A1%E3%83%BC",
               "note": "春季舞会礼服换装池，颜值高但非版本必抽人权。"
             },
             {
@@ -297,8 +429,8 @@
               "uma": "新衣胜利奖券",
               "support": "SSR【清夏】新宇宙（Neo Universe）",
               "priority": "推荐关注",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E8%83%9C%E5%88%A9%E5%A5%96%E5%88%B8",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E6%96%B0%E5%AE%87%E5%AE%99",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90Glorious_Coat%E3%80%91%E8%83%9C%E5%88%A9%E5%A5%96%E5%88%B8",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90Like_%E2%80%9CZEER%E2%80%9D%E3%80%91%E6%96%B0%E5%AE%87%E5%AE%99",
               "note": "SSR 新宇宙泛用性与技能质量优秀，萝卜充裕可酌情关注。"
             },
             {
@@ -307,7 +439,7 @@
               "uma": "万籁争鸣（Sounds of Earth）",
               "support": "自选 / 复刻过渡池",
               "priority": "观望",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%87%E7%B1%81%E4%BA%89%E9%B8%A3",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E5%9C%B0%E7%90%83%E7%9A%84%E7%AF%80%E5%A5%8F%E3%80%91%E8%90%AC%E7%B1%9F%E7%88%AD%E9%B3%B4",
               "support_wiki_url": "",
               "note": "人气中长距离马娘，强度党继续攒井备战 4 月剧场版与大丰食祭。"
             },
@@ -317,8 +449,8 @@
               "uma": "★ 丛林口袋（剧场版 1.5 倍率池）",
               "support": "★ SSR 丛林口袋（T0 速卡人权）",
               "priority": "★ 必抽留井",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%9B%E6%9E%97%E5%8F%A3%E8%A2%8B",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%9B%E6%9E%97%E5%8F%A3%E8%A2%8B",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E7%8E%8B%E8%80%85%E7%9A%84%E5%90%B6%E5%96%8A%E3%80%91%E5%8F%A2%E6%9E%97%E5%8F%A3%E8%A2%8B",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90The_frontier%E3%80%91%E5%8F%A2%E6%9E%97%E5%8F%A3%E8%A2%8B",
               "note": "日服首个 1.5 倍率 3☆ 池，SSR 丛林口袋为 T0 顶级速卡人权。"
             },
             {
@@ -327,8 +459,8 @@
               "uma": "★ 梦之旅（Dream Journey）",
               "support": "★ 大丰食祭新剧本友人卡（秋川弥生理事长）",
               "priority": "★ 必抽留井",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E6%A2%A6%E4%B9%8B%E6%97%85",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E7%A7%8B%E5%B7%9D%E5%BC%A5%E7%94%9F",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E5%A4%A2%E4%B9%8B%E6%89%80%E6%AD%B8%E3%80%91%E5%A4%A2%E4%B9%8B%E6%97%85",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E8%AC%B9%E8%A3%BD%EF%BC%81%E7%89%B9%E5%A4%A7%E5%A4%A2%E6%83%B3%E8%83%A1%E8%98%BF%E8%94%94%EF%BC%81%E3%80%91%E7%A7%8B%E5%B7%9D%E7%90%86%E4%BA%8B%E9%95%B7",
               "note": "大丰食祭料理新剧本上线，剧本友人卡刚需，梦之旅强力追马。"
             },
             {
@@ -337,8 +469,8 @@
               "uma": "★ 贵妇人 / 冬娜（Gentildonna）",
               "support": "★ 3.5 周年核心 SSR 支援卡（附免费十连）",
               "priority": "★ 必抽留井",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E8%B4%B5%E5%A6%87%E4%BA%BA",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E8%B4%B5%E5%A6%87%E4%BA%BA",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90La_dama_perfetta%E3%80%91%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%86%E3%82%A3%E3%83%AB%E3%83%89%E3%83%B3%E3%83%8A",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90Balliamo%3F%E3%80%91%E8%B2%B4%E5%A9%A6%E4%BA%BA",
               "note": "3.5 周年重磅限定七冠马「冬娜」，中长距离统治级人权马娘。"
             },
             {
@@ -347,7 +479,7 @@
               "uma": "★ 凯旋芭蕾（Win Variation）",
               "support": "年末核心支援卡 / 复刻",
               "priority": "★ 重点关注",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E5%87%AF%E6%97%8B%E8%8A%AD%E8%95%BE",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E6%88%B2%E5%A4%A2%E8%8A%AD%E8%95%BE%E8%A3%99%E3%80%91%E5%87%B1%E6%97%8B%E8%8A%AD%E8%95%BE",
               "support_wiki_url": "",
               "note": "超高人气实力马娘「芭蕾」实装，临近 4 周年请合理分配井数。"
             },
@@ -357,8 +489,8 @@
               "uma": "★ 黄金巨匠（Orfevre，本体实装）",
               "support": "★ SSR 杏目（速杏目，顶级人权速卡）",
               "priority": "★ 必抽双井",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E9%BB%84%E9%87%91%E5%B7%A8%E5%8C%A0",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E6%9D%8F%E7%9B%AE",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E7%B8%BD%E6%94%AC%E3%80%91%E9%BB%83%E9%87%91%E5%B7%A8%E5%8C%A0",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E6%94%B9%E8%AE%8A%E4%B8%96%E7%95%8C%E7%9A%84%E7%9C%BC%E7%A5%9E%E3%80%91%E6%9D%8F%E7%9B%AE",
               "note": "4 周年年度最高峰！金色暴君「巨匠」本体 + 绝对人权「速杏目」双炸裂，务必提前预留 2 井。"
             },
             {
@@ -367,8 +499,8 @@
               "uma": "★ 爱如往昔 / 爱昔（Still in Love）",
               "support": "★ SSR 黄金旅程（Stay Gold）",
               "priority": "★ 远期必留",
-              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E7%88%B1%E5%A6%82%E5%BE%80%E6%98%94",
-              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E9%BB%84%E9%87%91%E6%97%85%E7%A8%8B",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E7%B7%8B%E5%BF%B5%E8%AA%93%E8%A1%A3%E3%80%91%E6%84%9B%E5%A6%82%E5%BE%80%E6%98%94",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E3%80%90%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C%E6%B8%A1%E3%82%8A%E6%98%9F%E3%80%91%E3%82%B9%E3%83%86%E3%82%A4%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89",
               "note": "4.5 周年超人气限定「爱昔」实装 + 黄金旅程强力支援卡，长线规划终点锚点。"
             }
           ]
