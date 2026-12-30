@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 19:17 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-30 22:43 (CST)。
 
 
 
@@ -42,6 +42,14 @@
 
 
 
+
+
+## 2026-12-30 22:43 同步归档（+4 条）
+
+- **[存储 SSD/HDD]** **芯动科技演示 32 TB/s 带宽 DRAM-on-Logic 芯片，性能对标 16 堆栈 HBM4**（2026-12-30 · 媒体 · S:78）— 该技术在带宽上直接对标 HBM4 的 16 堆栈方案，为下一代高密度异构集成存储开辟了新路径。 [Tom's Hardware](https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps)
+- **[显卡与二手]** **英伟达 RTX 5090 实现非官方 SLI 支持并冲击 3DMark 纪录**（2026-12-30 · 媒体 · S:75）— 标志着自 Ampere 架构后被官方废弃的多卡互联技术在极客手中以非官方形式重回顶尖硬件跑台。 [VideoCardz](https://videocardz.com/newz/nvidia-sli-is-back-geforce-rtx-5090-gets-unofficial-sli-support-to-break-3dmark-records)
+- **[存储 SSD/HDD]** **博通下一代 AI 芯片封装功耗将飙升至 3000W，需配合多级液冷散热**（2026-12-30 · 媒体 · S:74）— 标志着数据中心 AI 芯片向极高功耗密度演进，对传统散热方案提出了巨大挑战。 [Tom's Hardware](https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots)
+- **[显卡与二手]** **机械革命提前确认将推出搭载 AMD Zen 6 Medusa Point 处理器的游戏本**（2026-12-30 · 媒体 · S:72）— 首次提前曝光了下一代 Zen 6 架构移动端处理器的核心规模及终端落地计划。 [VideoCardz](https://videocardz.com/newz/mechrevo-confirms-amd-ryzen-ai-500-medusa-point-processor-with-44-threads-ahead-of-ces-2027)
 
 ## 2026-12-30 19:17 同步归档（+3 条）
 
