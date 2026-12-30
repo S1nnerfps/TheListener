@@ -639,27 +639,32 @@
               <tr>
                 <th>预计国服日期</th>
                 <th>日服原日期</th>
-                <th>预测 UP 赛马娘</th>
-                <th>预测 UP 协助卡</th>
+                <th>预测 UP 赛马娘（点开 BWIKI）</th>
+                <th>预测 UP 协助卡（点开 BWIKI）</th>
                 <th>建议</th>
                 <th>前瞻要点</th>
-                <th>日服 Wiki</th>
               </tr>
             </thead>
             <tbody>
               ${pools
                 .map((p) => {
                   const isMust = String(p.priority || "").includes("★");
-                  const wikiUrl = p.wiki_url || cv.wiki_index_url || "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0";
+                  const umaUrl = p.uma_wiki_url || p.wiki_url || "";
+                  const supUrl = p.support_wiki_url || "";
+                  const umaCell = umaUrl
+                    ? `<a class="ext-link" href="${esc(umaUrl)}" target="_blank" rel="noopener noreferrer"><strong>${esc(p.uma)}</strong> ↗</a>`
+                    : `<strong>${esc(p.uma)}</strong>`;
+                  const supCell = supUrl
+                    ? `<a class="ext-link" href="${esc(supUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.support)} ↗</a>`
+                    : esc(p.support);
                   return `
                   <tr>
                     <td style="white-space:nowrap;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;">${esc(p.eta)}</td>
                     <td style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(p.jp_ref)}</td>
-                    <td><strong>${esc(p.uma)}</strong></td>
-                    <td>${esc(p.support)}</td>
+                    <td>${umaCell}</td>
+                    <td>${supCell}</td>
                     <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
                     <td>${esc(p.note)}</td>
-                    <td style="white-space:nowrap;"><a class="ext-link" href="${esc(wikiUrl)}" target="_blank" rel="noopener noreferrer">BWIKI ↗</a></td>
                   </tr>
                 `;
                 })

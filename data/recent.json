@@ -1,11 +1,36 @@
 {
-  "updated_at": "2026-12-30T12:45:00+08:00",
+  "updated_at": "2026-12-30T12:55:00+08:00",
   "retention_hours": 120,
   "runs": [
     {
       "run_id": "2026-12-30T12-45",
       "generated_at": "2026-12-30T12:45:00+08:00",
       "items": [
+        {
+          "id": "cs-20261230-yuqilin-acquires-lvg",
+          "title": "玉麒麟正式官宣收购 LVG（拟明年 1 月更名 Team Kylin），完整继承 VRS 积分并计划赴欧长期集训",
+          "summary": "知名主播兼投资人玉麒麟直播官宣接手 LVG（原老板 Jeff 无额外转会费转让），计划 2027 年 1 月更名（粉丝投票倾向 Team Kylin）并完整继承原 VRS 与赛事积分；基地保留在成都、明年大部分时间拟赴欧洲集训。除主狙 z4kr 缺席直播去留存疑外，Starry、EmiliaQAQ、C4LLM3SU3、Westmelon 及教练 GUM 均现身保留核心框架。",
+          "why_it_matters": "LVG 摆脱停运危机并获得长期欧洲集训与青训投入，仅主狙 z4kr 动向与潜在外援补强成后续看点。",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "玉麒麟官宣 / 5EPlay",
+          "source_tier": "official",
+          "signal_score": 87,
+          "confidence": "confirmed",
+          "url": "https://www.5eplay.com/article/yuqilin-lvg-team-kylin",
+          "published_at": "2026-12-26T18:00:00+08:00",
+          "collected_at": "2026-12-30T12:55:00+08:00",
+          "importance": "high",
+          "tags": [
+            "玉麒麟",
+            "LVG",
+            "Team Kylin",
+            "z4kr",
+            "CNCS收购"
+          ]
+        },
         {
           "id": "cs-20261230-spirit-syph0-official",
           "title": "Team Spirit 官宣提拔 18 岁青训步枪手 syph0 顶替 zont1x，新阵容锁定 PGL 布加勒斯特首秀",

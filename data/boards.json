@@ -74,13 +74,13 @@
           "reasoning": "Attacker 转教练、功勋主狙 Jee 离队，天禄开启彻底本土年轻化重组，新主狙人选为最大看点。"
         },
         {
-          "team": "Lynn Vision (LVG)",
+          "team": "Lynn Vision (LVG → Team Kylin)",
           "tier": "热门 · CNCS",
-          "likelihood": "官宣停运 / 打包寻下家",
-          "out": "老板 SoulJeff 宣布停止运营原 LVG",
-          "in_rumor": "教练 GUM 与队员班底大概率整体打包寻找新俱乐部接手（亦存在被本土强队拆签风险）",
-          "sources": "SoulJeff / 5EPlay",
-          "reasoning": "新加坡 Major 止步第二阶段叠加连年亏损致撤资，原班人马具备现成亚洲区积分与大赛经验，具备整体接盘价值。"
+          "likelihood": "已官宣收购",
+          "out": "原老板 SoulJeff 无转会费移交；主狙 z4kr 缺席直播去留存疑",
+          "in_rumor": "玉麒麟正式收购（拟 2027-01 更名 Team Kylin），保留 Starry/EmiliaQAQ/C4LLM3SU3/Westmelon + 教练 GUM，拟赴欧集训且不排除微调/引外援",
+          "sources": "玉麒麟直播官宣 / 5EPlay",
+          "reasoning": "完整继承原 LVG 的 VRS 与赛事积分、基地留成都并筹建青训队；唯一悬念在于主狙 z4kr 动向及欧洲拉练前是否补强。"
         },
         {
           "team": "HEROIC",
@@ -264,10 +264,11 @@
             {
               "eta": "2027-01-09",
               "jp_ref": "2024-03-12",
-              "uma": "创昇（Transcend）",
+              "uma": "创升（Transcend）",
               "support": "10 选 2 复刻 / 过渡池",
               "priority": "观望",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E5%88%9B%E5%8D%87",
+              "support_wiki_url": "",
               "note": "3 周年后首个新马，泥地英里向；3 周年抽干后建议跳过回血。"
             },
             {
@@ -276,7 +277,8 @@
               "uma": "莱茵力量（Rhein Kraft）",
               "support": "SSR【玉響】高尚俊逸",
               "priority": "观望 / 剧情党",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E8%8E%B1%E8%8C%B5%E5%8A%9B%E9%87%8F",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E8%8E%B1%E8%8C%B5%E5%8A%9B%E9%87%8F",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E9%AB%98%E5%B0%9A%E4%BF%8A%E9%80%B8",
               "note": "主线第二部第 1 章主推角色，短/英里好手，非刚需可留钻。"
             },
             {
@@ -285,7 +287,8 @@
               "uma": "舞会第一红宝 / 舞会大拓太阳神",
               "support": "SSR 舞会野文摄辉 / 凯斯奇迹",
               "priority": "XP 党可抽",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E5%8D%A1%E6%B1%A0",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E7%AC%AC%E4%B8%80%E7%BA%A2%E5%AE%9D",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E5%87%AF%E6%96%AF%E5%A5%87%E8%BF%B9",
               "note": "春季舞会礼服换装池，颜值高但非版本必抽人权。"
             },
             {
@@ -294,7 +297,8 @@
               "uma": "新衣胜利奖券",
               "support": "SSR【清夏】新宇宙（Neo Universe）",
               "priority": "推荐关注",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E6%96%B0%E5%AE%87%E5%AE%99",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E8%83%9C%E5%88%A9%E5%A5%96%E5%88%B8",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E6%96%B0%E5%AE%87%E5%AE%99",
               "note": "SSR 新宇宙泛用性与技能质量优秀，萝卜充裕可酌情关注。"
             },
             {
@@ -303,7 +307,8 @@
               "uma": "万籁争鸣（Sounds of Earth）",
               "support": "自选 / 复刻过渡池",
               "priority": "观望",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%87%E7%B1%81%E4%BA%89%E9%B8%A3",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%87%E7%B1%81%E4%BA%89%E9%B8%A3",
+              "support_wiki_url": "",
               "note": "人气中长距离马娘，强度党继续攒井备战 4 月剧场版与大丰食祭。"
             },
             {
@@ -312,16 +317,18 @@
               "uma": "★ 丛林口袋（剧场版 1.5 倍率池）",
               "support": "★ SSR 丛林口袋（T0 速卡人权）",
               "priority": "★ 必抽留井",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%9B%E6%9E%97%E5%8F%A3%E8%A2%8B",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%9B%E6%9E%97%E5%8F%A3%E8%A2%8B",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E4%B8%9B%E6%9E%97%E5%8F%A3%E8%A2%8B",
               "note": "日服首个 1.5 倍率 3☆ 池，SSR 丛林口袋为 T0 顶级速卡人权。"
             },
             {
               "eta": "2027-04-25",
               "jp_ref": "2024-06-26",
               "uma": "★ 梦之旅（Dream Journey）",
-              "support": "★ 大丰食祭新剧本友人卡（理事长）",
+              "support": "★ 大丰食祭新剧本友人卡（秋川弥生理事长）",
               "priority": "★ 必抽留井",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E6%A2%A6%E4%B9%8B%E6%97%85",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E6%A2%A6%E4%B9%8B%E6%97%85",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E7%A7%8B%E5%B7%9D%E5%BC%A5%E7%94%9F",
               "note": "大丰食祭料理新剧本上线，剧本友人卡刚需，梦之旅强力追马。"
             },
             {
@@ -330,7 +337,8 @@
               "uma": "★ 贵妇人 / 冬娜（Gentildonna）",
               "support": "★ 3.5 周年核心 SSR 支援卡（附免费十连）",
               "priority": "★ 必抽留井",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E8%B4%B5%E5%A6%87%E4%BA%BA",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E8%B4%B5%E5%A6%87%E4%BA%BA",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E8%B4%B5%E5%A6%87%E4%BA%BA",
               "note": "3.5 周年重磅限定七冠马「冬娜」，中长距离统治级人权马娘。"
             },
             {
@@ -339,7 +347,8 @@
               "uma": "★ 凯旋芭蕾（Win Variation）",
               "support": "年末核心支援卡 / 复刻",
               "priority": "★ 重点关注",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E5%87%AF%E6%97%8B%E8%8A%AD%E8%95%BE",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E5%87%AF%E6%97%8B%E8%8A%AD%E8%95%BE",
+              "support_wiki_url": "",
               "note": "超高人气实力马娘「芭蕾」实装，临近 4 周年请合理分配井数。"
             },
             {
@@ -348,7 +357,8 @@
               "uma": "★ 黄金巨匠（Orfevre，本体实装）",
               "support": "★ SSR 杏目（速杏目，顶级人权速卡）",
               "priority": "★ 必抽双井",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E9%BB%84%E9%87%91%E5%B7%A8%E5%8C%A0",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E9%BB%84%E9%87%91%E5%B7%A8%E5%8C%A0",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E6%9D%8F%E7%9B%AE",
               "note": "4 周年年度最高峰！金色暴君「巨匠」本体 + 绝对人权「速杏目」双炸裂，务必提前预留 2 井。"
             },
             {
@@ -357,7 +367,8 @@
               "uma": "★ 爱如往昔 / 爱昔（Still in Love）",
               "support": "★ SSR 黄金旅程（Stay Gold）",
               "priority": "★ 远期必留",
-              "wiki_url": "https://wiki.biligame.com/umamusume/%E7%88%B1%E5%A6%82%E5%BE%80%E6%98%94",
+              "uma_wiki_url": "https://wiki.biligame.com/umamusume/%E7%88%B1%E5%A6%82%E5%BE%80%E6%98%94",
+              "support_wiki_url": "https://wiki.biligame.com/umamusume/%E9%BB%84%E9%87%91%E6%97%85%E7%A8%8B",
               "note": "4.5 周年超人气限定「爱昔」实装 + 黄金旅程强力支援卡，长线规划终点锚点。"
             }
           ]

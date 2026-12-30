@@ -43,6 +43,7 @@
 
 ## 2026-12-30 12:45 同步归档（+5 条）
 
+- **[CS 职业赛场]** **玉麒麟正式官宣收购 LVG（拟明年 1 月更名 Team Kylin），完整继承 VRS 积分并计划赴欧长期集训**（2026-12-26 · 官方 · S:87）— LVG 摆脱停运危机并获得长期欧洲集训与青训投入，仅主狙 z4kr 动向与潜在外援补强成后续看点。 [玉麒麟官宣 / 5EPlay](https://www.5eplay.com/article/yuqilin-lvg-team-kylin)
 - **[CS 职业赛场]** **Team Spirit 官宣提拔 18 岁青训步枪手 syph0 顶替 zont1x，新阵容锁定 PGL 布加勒斯特首秀**（2026-12-29 · S:88）— Spirit 冬季变阵正式尘埃落定，零转会费启用状态火热的青训新星，新赛季火力上限值得关注。 [Team Spirit 官方 / HLTV](https://www.hltv.org/news?q=spirit-syph0-official)
 - **[模型与发布]** **Anthropic 发布 Claude Opus/Sonnet 5.6（Sonnet 5.6 成免费层默认），Google 退役 Argon 并推 Gemini Titanium**（2026-12-29 · S:86）— 免费层默认模型跃升至 Sonnet 5.6，Google 推理线进一步收敛至 Carbon/Neon/Helium 三档。 [Anthropic / Google / CloudQuell](https://www.anthropic.com/news#claude-5-6)
 - **[存储 SSD/HDD]** **消费级 SSD 迎年末跳水抛售潮：512Gb TLC NAND 晶圆腰斩至 .38，1TB SSD 下探 460–790 元**（2026-12-30 · S:84）— SSD 成为硬件三大件中率先实质性回调的品类，刚需装机与扩容已进入理性入手窗口。 [TrendForce / 什么值得买](https://www.trendforce.com/price/flash/flash_spot#20261230)

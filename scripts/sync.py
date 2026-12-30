@@ -584,7 +584,7 @@ def maybe_recalibrate_uma_clairvoyance(
 请执行以下校准任务：
 1. 核对《闪耀！优俊少女》简中服截至 {now_cst.strftime("%Y-%m-%d")} 的最新官方卡池与对应日服历史日期，计算最新的实际时间差 `offset_days`（天）与加速节奏；
 2. 移除已经结束的旧预测池，保留并精确推算未来至少 1 年以上的核心卡池（必须完整保留尚未实装的重点角色/支援卡：贵妇人/冬娜、凯旋芭蕾、黄金巨匠本体、速杏目、爱如往昔/爱昔等）；
-3. 每个预测卡池的 `eta` 必须精确到 `YYYY-MM-DD`，且必须保留指向 B站 Wiki 日服界面的 `wiki_url`（`https://wiki.biligame.com/umamusume/...`）。
+3. 每个预测卡池的 `eta` 必须精确到 `YYYY-MM-DD`，且必须分别给出指向具体马娘/协助卡词条页的 `uma_wiki_url` 与 `support_wiki_url`（`https://wiki.biligame.com/umamusume/<精确角色或支援卡中文名>`，不要填卡池总页面）。
 
 请只返回一个合法 JSON 对象（不要输出多余文字）：
 {{
@@ -601,7 +601,8 @@ def maybe_recalibrate_uma_clairvoyance(
       "uma": "...",
       "support": "...",
       "priority": "★ 必抽留井 | 推荐关注 | 观望",
-      "wiki_url": "https://wiki.biligame.com/umamusume/...",
+      "uma_wiki_url": "https://wiki.biligame.com/umamusume/...",
+      "support_wiki_url": "https://wiki.biligame.com/umamusume/...",
       "note": "..."
     }}
   ]
