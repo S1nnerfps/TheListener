@@ -635,41 +635,42 @@
 
         <div class="table-scroll">
           <table class="cv-table">
-            <thead>
-              <tr>
-                <th>预计国服日期</th>
-                <th>日服原日期</th>
-                <th>预测 UP 赛马娘（点开 BWIKI）</th>
-                <th>预测 UP 协助卡（点开 BWIKI）</th>
-                <th>建议</th>
-                <th>前瞻要点</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${pools
-                .map((p) => {
-                  const isMust = String(p.priority || "").includes("★");
-                  const umaUrl = p.uma_wiki_url || p.wiki_url || "";
-                  const supUrl = p.support_wiki_url || "";
-                  const umaCell = umaUrl
-                    ? `<a class="ext-link" href="${esc(umaUrl)}" target="_blank" rel="noopener noreferrer"><strong>${esc(p.uma)}</strong> ↗</a>`
-                    : `<strong>${esc(p.uma)}</strong>`;
-                  const supCell = supUrl
-                    ? `<a class="ext-link" href="${esc(supUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.support)} ↗</a>`
-                    : esc(p.support);
-                  return `
-                  <tr>
-                    <td style="white-space:nowrap;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;">${esc(p.eta)}</td>
-                    <td style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(p.jp_ref)}</td>
-                    <td>${umaCell}</td>
-                    <td>${supCell}</td>
-                    <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
-                    <td>${esc(p.note)}</td>
-                  </tr>
-                `;
-                })
-                .join("")}
-            </tbody>
+              <thead>
+                <tr>
+                  <th>预计日期（国 / 日）</th>
+                  <th>预测 UP 赛马娘</th>
+                  <th>预测 UP 协助卡</th>
+                  <th>建议</th>
+                  <th class="cv-note-col">前瞻要点</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${pools
+                  .map((p) => {
+                    const isMust = String(p.priority || "").includes("★");
+                    const umaUrl = p.uma_wiki_url || p.wiki_url || "";
+                    const supUrl = p.support_wiki_url || "";
+                    const umaCell = umaUrl
+                      ? `<a class="ext-link" href="${esc(umaUrl)}" target="_blank" rel="noopener noreferrer"><strong>${esc(p.uma)}</strong> ↗</a>`
+                      : `<strong>${esc(p.uma)}</strong>`;
+                    const supCell = supUrl
+                      ? `<a class="ext-link" href="${esc(supUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.support)} ↗</a>`
+                      : esc(p.support);
+                    return `
+                    <tr>
+                      <td style="white-space:nowrap;font-variant-numeric:tabular-nums;">
+                        <strong style="color:var(--text);">${esc(p.eta)}</strong><br/>
+                        <span class="count">日 ${esc(p.jp_ref)}</span>
+                      </td>
+                      <td>${umaCell}</td>
+                      <td>${supCell}</td>
+                      <td><span class="${isMust ? "cv-priority-must" : "cv-priority-normal"}">${esc(p.priority)}</span></td>
+                      <td class="cv-note-col">${esc(p.note)}</td>
+                    </tr>
+                  `;
+                  })
+                  .join("")}
+              </tbody>
           </table>
         </div>
       </section>
@@ -754,7 +755,7 @@
                     <td><span class="${isHot ? "cv-priority-must" : "cv-priority-normal"}">${esc(t.likelihood)}</span></td>
                     <td>${esc(t.out || "-")}</td>
                     <td><strong>${esc(t.in_rumor || "-")}</strong></td>
-                    <td>${esc(t.reasoning || "")}<br/><span class="count">信源：${esc(t.sources || "-")}</span></td>
+                    <td class="cv-note-col">${esc(t.reasoning || "")}<br/><span class="count">信源：${esc(t.sources || "-")}</span></td>
                   </tr>
                 `;
                 })
