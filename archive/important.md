@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 01:30 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 04:14 (CST)。
 
 
 
@@ -49,6 +49,11 @@
 
 
 
+
+
+## 2027-01-01 04:14 同步归档（+1 条）
+
+- **[模型与发布]** **美政府五大机构确认 AI 发现公钥密码学漏洞，敦促立即弃用部分传统标准**（2027-01-01 · 媒体 · S:92）— AI 首次在国家安全与底层密码学领域展现出系统性威胁发现能力，将直接加速全球互联网安全标准的代际更替。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027)
 
 ## 2027-01-01 01:30 同步归档（+4 条）
 

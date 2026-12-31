@@ -1,7 +1,30 @@
 {
-  "updated_at": "2027-01-01T01:30:42+08:00",
-  "total_archived": 151,
+  "updated_at": "2027-01-01T04:14:28+08:00",
+  "total_archived": 152,
   "items": [
+    {
+      "id": "nsa-cisa-nist-ai-crypto-weakness-2027-01-01",
+      "title": "美政府五大机构确认 AI 发现公钥密码学漏洞，敦促立即弃用部分传统标准",
+      "summary": "美国 NSA、CISA 与 NIST 联合确认，前沿实验室的 AI 模型发现多项公钥密码学弱点，致使多类传统曲线及算法面临风险。各大浏览器正计划在 2027 年 3 月前彻底放弃不安全证书，政府呼吁行业加速迁移。",
+      "why_it_matters": "AI 首次在国家安全与底层密码学领域展现出系统性威胁发现能力，将直接加速全球互联网安全标准的代际更替。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 92,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "published_at": "2027-01-01T03:52:04+08:00",
+      "collected_at": "2027-01-01T04:14:28+08:00",
+      "importance": "high",
+      "tags": [
+        "AI安全",
+        "密码学",
+        "政府政策"
+      ]
+    },
     {
       "id": "claude-users-sue-anthropic-2027-01-01",
       "title": "Claude 用户因桌面端内置“Umber Finch”间谍扫描软件向 Anthropic 提起集体诉讼",
