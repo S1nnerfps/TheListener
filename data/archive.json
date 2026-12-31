@@ -1,7 +1,53 @@
 {
-  "updated_at": "2026-12-31T19:37:11+08:00",
-  "total_archived": 145,
+  "updated_at": "2026-12-31T22:55:26+08:00",
+  "total_archived": 147,
   "items": [
+    {
+      "id": "amd-rdna-5-192-cus-2026-12-31",
+      "title": "AMD RDNA 5 架构旗舰 GPU 驱动曝光：最高有望集成 192 个计算单元 (CU)",
+      "summary": "最新 AMD Adrenalin 驱动中出现的代号与配置暗示，AMD 下一代 RDNA 5 架构的旗舰级 GPU 将拥有高达 192 个计算单元，显示出极高的核心规模扩展潜力。",
+      "why_it_matters": "暗示 AMD 下一代 GPU 架构在规模上将迎来了重大跃升，直接对标未来的高性能图形市场。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "TechPowerUp",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "likely",
+      "url": "https://www.techpowerup.com/356292/amd-rdna-5-could-pack-up-to-192-cus-in-flagship-gpu",
+      "published_at": "2026-12-31T22:42:37+08:00",
+      "collected_at": "2026-12-31T22:55:26+08:00",
+      "importance": "high",
+      "tags": [
+        "AMD",
+        "RDNA 5",
+        "GPU"
+      ]
+    },
+    {
+      "id": "gtx-1650-unlocked-rtx-2070-2026-12-31",
+      "title": "【爆料】玩家利用免费工具成功将 GTX 1650 变身 RTX 2070 规格，激活全部残血核心",
+      "summary": "极客通过社区开源工具 nv-uefi-unlocker，成功激活了采用 salvaged TU106 核心的 GTX 1650 上被屏蔽的 2,304 个 CUDA 核心及 Tensor 核心，性能大幅提升。",
+      "why_it_matters": "极客社区再次通过非官方手段解锁硬件潜力，揭示了部分低端显卡使用残血高端芯片的内部规格真相。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "community_hot",
+      "signal_score": 70,
+      "confidence": "likely",
+      "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+      "published_at": "2026-12-31T21:00:00+08:00",
+      "collected_at": "2026-12-31T22:55:26+08:00",
+      "importance": "high",
+      "tags": [
+        "显卡",
+        "极客破解",
+        "GTX 1650"
+      ]
+    },
     {
       "id": "spacex-lunarlink-constellation-20261231",
       "title": "SpaceX 揭晓 605 颗卫星“Lunarlink”星座计划，拟为月球提供高速互联网",

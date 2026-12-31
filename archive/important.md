@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 19:37 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 22:55 (CST)。
 
 
 
@@ -47,6 +47,12 @@
 
 
 
+
+
+## 2026-12-31 22:55 同步归档（+2 条）
+
+- **[显卡与二手]** **AMD RDNA 5 架构旗舰 GPU 驱动曝光：最高有望集成 192 个计算单元 (CU)**（2026-12-31 · 媒体 · S:75）— 暗示 AMD 下一代 GPU 架构在规模上将迎来了重大跃升，直接对标未来的高性能图形市场。 [TechPowerUp](https://www.techpowerup.com/356292/amd-rdna-5-could-pack-up-to-192-cus-in-flagship-gpu)
+- **[存储 SSD/HDD]** **【爆料】玩家利用免费工具成功将 GTX 1650 变身 RTX 2070 规格，激活全部残血核心**（2026-12-31 · 高热帖 · S:70）— 极客社区再次通过非官方手段解锁硬件潜力，揭示了部分低端显卡使用残血高端芯片的内部规格真相。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores)
 
 ## 2026-12-31 19:37 同步归档（+2 条）
 
