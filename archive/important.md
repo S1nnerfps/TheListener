@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 22:55 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 01:30 (CST)。
 
 
 
@@ -48,6 +48,14 @@
 
 
 
+
+
+## 2027-01-01 01:30 同步归档（+4 条）
+
+- **[大规模报错与故障]** **Claude 用户因桌面端内置“Umber Finch”间谍扫描软件向 Anthropic 提起集体诉讼**（2027-01-01 · 媒体 · S:85）— 主流 AI 厂商桌面客户端被曝植入类似间谍软件的隐私扫描组件并遭起诉，对整个 AI 行业的合规与用户隐私保护敲响了警钟。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)
+- **[存储 SSD/HDD]** **吹哨人称超微电脑 CEO 知晓并涉入 AI GPU 走私贿赂案**（2027-01-01 · 媒体 · S:82）— 服务器巨头高管卷入高端 AI 芯片走私黑幕，将对半导体供应链监管和地缘出口管制产生重大震动。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years)
+- **[显卡与二手]** **【爆料】玩家成功通过硬件级魔改解锁 GTX 1650，激活全尺寸 TU106 核心对标 RTX 2070**（2026-12-31 · 传闻 · S:75）— 残血版显卡被大幅度硬件魔改激活全部核心，为低成本硬件复活和极客圈改造提供了标志性案例。 [VideoCardz](https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650)
+- **[显卡与二手]** **知名开发者 TheFloW 推出 Q-HEN 越狱，成功将 PlayStation Portal 变更为 Android 掌机**（2026-12-31 · 媒体 · S:70）— 索尼官方串流设备的底层系统遭完全攻破并实现 Android 运行，极大地拓宽了此类闭环硬件的可玩边界。 [TechPowerUp](https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld)
 
 ## 2026-12-31 22:55 同步归档（+2 条）
 
