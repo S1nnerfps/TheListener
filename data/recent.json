@@ -1,7 +1,157 @@
 {
-  "updated_at": "2026-12-31T15:24:34+08:00",
+  "updated_at": "2026-12-31T19:37:11+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2026-12-31T19-37",
+      "generated_at": "2026-12-31T19:37:11+08:00",
+      "items": [
+        {
+          "id": "spacex-lunarlink-constellation-20261231",
+          "title": "SpaceX 揭晓 605 颗卫星“Lunarlink”星座计划，拟为月球提供高速互联网",
+          "summary": "埃隆·马斯克的 SpaceX 计划构建由 605 颗低月轨卫星组成的 Lunarlink 星座，通过光学激光链路与地球 Starlink 网络连接，为未来的登月及月面任务提供高速互联网支持。",
+          "why_it_matters": "标志着商业航天与星链网络正式向深空和地月系延伸，对未来长期月球科考基础设施建设具有里程碑意义。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 78,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+          "published_at": "2026-12-31T19:00:00+08:00",
+          "collected_at": "2026-12-31T19:37:11+08:00",
+          "importance": "high",
+          "tags": [
+            "SpaceX",
+            "星链",
+            "月球互联网",
+            "航天"
+          ]
+        },
+        {
+          "id": "used-ddr4-prices-plummet-china-20261231",
+          "title": "中国市场二手 DDR4 内存价格暴跌，部分模块降幅超过 70%",
+          "summary": "随着市场需求结构性转变，深圳华强北等地的二手 DDR4 内存价格相比年内高点遭遇断崖式下跌，部分常规及高频模块跌幅甚至超过 70%。",
+          "why_it_matters": "反映了内存市场向 DDR5 过渡期中二手旧世代硬件的价值重估，对预算型装机市场产生直接冲击。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356284/used-ddr4-memory-prices-plummet-in-china-some-modules-down-over-70",
+          "published_at": "2026-12-31T17:29:56+08:00",
+          "collected_at": "2026-12-31T19:37:11+08:00",
+          "importance": "high",
+          "tags": [
+            "DDR4",
+            "内存",
+            "硬件价格",
+            "华强北"
+          ]
+        },
+        {
+          "id": "tyloo-confirm-z4kr-signing-20261231",
+          "title": "TYLOO 战队官宣签下明星狙击手 z4kr",
+          "summary": "在效力 Lynn Vision 超过七年后，中国知名 AWPer 选手 z4kr 正式转会加盟 TYLOO 战队，开启职业生涯新挑战。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 65,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+          "published_at": "2026-12-31T17:04:00+08:00",
+          "collected_at": "2026-12-31T19:37:11+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS2",
+            "TYLOO",
+            "转会",
+            "z4kr"
+          ]
+        },
+        {
+          "id": "gamers-unlocking-cuda-cores-20261231",
+          "title": "【热议】玩家通过非官方工具解锁显卡被屏蔽的 CUDA 核心，GTX 1660 变身 Ti",
+          "summary": "极客玩家与黑客社区近期通过底层工具成功为部分 NVIDIA 显卡（如 GTX 1660 SUPER 转 Ti、GTX 1650 开启 RT/Tensor 核心等）解锁被屏蔽的核心，部分型号性能提升显著。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "community_hot",
+          "signal_score": 62,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/gamers-are-now-unlocking-cuda-cores-to-match-higher-end-geforce-gpus",
+          "published_at": "2026-12-31T00:23:33+08:00",
+          "collected_at": "2026-12-31T19:37:11+08:00",
+          "importance": "medium",
+          "tags": [
+            "NVIDIA",
+            "CUDA",
+            "显卡魔改",
+            "社区热议"
+          ]
+        },
+        {
+          "id": "radeon-rx-9050-low-profile-review-20261231",
+          "title": "低功耗版 Radeon RX 9050 显卡性能测试曝光：日本市场售价为 RTX 5050 的 64%",
+          "summary": "日本媒体对 Crowxis Radeon RX 9050 Low Profile 显卡进行了十款游戏实测，结果显示其能提供 RTX 5050 约 82% 的性能，而价格仅为其 64%。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/low-profile-radeon-rx-9050-delivers-82-of-rtx-5050-performance-at-64-of-its-price-in-japan",
+          "published_at": "2026-12-31T17:22:24+08:00",
+          "collected_at": "2026-12-31T19:37:11+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "Radeon",
+            "RX 9050",
+            "显卡"
+          ]
+        },
+        {
+          "id": "modders-run-gta-on-3d-printer-20261231",
+          "title": "【热议】极客脑洞大开：成功将《侠盗猎车手》经典三部曲在 3D 打印机上运行",
+          "summary": "继此前在 3D 打印机上运行《毁灭战士 3》之后，开发者 Damian Borkowski 与团队再次成功将《GTA: 三部曲 - 终极版》移植并在 3D 打印机的主控硬件上流畅运行。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "community_hot",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/modders-get-gta-san-andreas-vice-city-and-gta-iii-running-on-a-3d-printer",
+          "published_at": "2026-12-30T21:05:15+08:00",
+          "collected_at": "2026-12-31T19:37:11+08:00",
+          "importance": "medium",
+          "tags": [
+            "GTA",
+            "3D打印",
+            "极客整活",
+            "硬件移植"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2026-12-31T15-24",
       "generated_at": "2026-12-31T15:24:34+08:00",
@@ -1002,31 +1152,6 @@
       "run_id": "2026-12-30T12-45",
       "generated_at": "2026-12-30T12:45:00+08:00",
       "items": [
-        {
-          "id": "cs-20261230-yuqilin-acquires-lvg",
-          "title": "玉麒麟正式官宣收购 LVG（拟明年 1 月更名 Team Kylin），完整继承 VRS 积分并计划赴欧长期集训",
-          "summary": "知名主播兼投资人玉麒麟直播官宣接手 LVG（原老板 Jeff 无额外转会费转让），计划 2027 年 1 月更名（粉丝投票倾向 Team Kylin）并完整继承原 VRS 与赛事积分；基地保留在成都、明年大部分时间拟赴欧洲集训。除主狙 z4kr 缺席直播去留存疑外，Starry、EmiliaQAQ、C4LLM3SU3、Westmelon 及教练 GUM 均现身保留核心框架。",
-          "why_it_matters": "LVG 摆脱停运危机并获得长期欧洲集训与青训投入，仅主狙 z4kr 动向与潜在外援补强成后续看点。",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "玉麒麟官宣 / 5EPlay",
-          "source_tier": "official",
-          "signal_score": 87,
-          "confidence": "confirmed",
-          "url": "https://www.5eplay.com/article/yuqilin-lvg-team-kylin",
-          "published_at": "2026-12-26T18:00:00+08:00",
-          "collected_at": "2026-12-30T12:55:00+08:00",
-          "importance": "high",
-          "tags": [
-            "玉麒麟",
-            "LVG",
-            "Team Kylin",
-            "z4kr",
-            "CNCS收购"
-          ]
-        },
         {
           "id": "cs-20261230-spirit-syph0-official",
           "title": "Team Spirit 官宣提拔 18 岁青训步枪手 syph0 顶替 zont1x，新阵容锁定 PGL 布加勒斯特首秀",
@@ -3758,53 +3883,6 @@
           ]
         },
         {
-          "id": "ps5-latest-firmware-jailbroken-2026-12-26",
-          "title": "索尼 PlayStation 5 最新系统固件已被宣告越狱",
-          "summary": "PS5 黑客与开发者社区近日宣布，越狱方案已正式支持全部 14.xx 系列固件版本，其中包括索尼此前推送的最新 14.42 更新。",
-          "why_it_matters": "标志着索尼现阶段主流的 PS5 固件防御全面告破，将进一步推动自制系统与相关研究的发展。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
-          "published_at": "2026-12-26T18:52:39+08:00",
-          "collected_at": "2026-12-26T21:45:03+08:00",
-          "importance": "high",
-          "tags": [
-            "PlayStation 5",
-            "越狱",
-            "固件安全"
-          ]
-        },
-        {
-          "id": "linux-kernel-zen-cpu-memory-optimization-2026-12-26",
-          "title": "Linux 内核移除 67 行冗余代码，大幅提升多代 AMD Ryzen 内存操作性能",
-          "summary": "Linux 7.5 更新通过精简代码减少了旧款 AMD CPU 在执行 Safe RET 时的性能开销，使 Zen 1 至 Zen 4 架构处理器的内存操作效率获得显著提升。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 68,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/multiple-amd-ryzen-generations-get-faster-memory-operations-by-removing-67-lines-of-linux-code",
-          "published_at": "2026-12-26T16:58:11+08:00",
-          "collected_at": "2026-12-26T21:45:03+08:00",
-          "importance": "medium",
-          "tags": [
-            "Linux",
-            "AMD",
-            "CPU",
-            "性能优化"
-          ]
-        },
-        {
           "id": "nvidia-engineer-rejects-open-iov-driver-2026-12-26",
           "title": "英伟达工程师公开拒绝开源 Linux 内核 GPU 共享驱动，痛斥其为“大模型胡言乱语”",
           "summary": "针对 Open-IOV 社区提交的 GeForce 卡内核级 GPU 共享驱动提案，维护人员 Alexandre Courbot 直接予以拒绝，并指出邮件内容毫无逻辑、属于 AI 生成的垃圾文本。",
@@ -3850,30 +3928,6 @@
             "复古硬件",
             "Kickstarter",
             "MP3"
-          ]
-        },
-        {
-          "id": "snapmaker-3d-printer-doom3-2026-12-26",
-          "title": "玩出新花样：极客将 Snapmaker 3D 打印机改装流畅运行《毁灭战士 3》",
-          "summary": "开发者通过固件修改，利用 3D 打印机内置的 ARM Mali-G52 GPU 与 480x320 触控屏成功以 30 FPS 运行《毁灭战士 3》，甚至支持通过 USB 连接手柄游玩《雷神之锤 3》和《暗黑破坏神》。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-storage",
-          "subcategory_name": "存储 SSD/HDD",
-          "source_name": "Tom's Hardware",
-          "source_tier": "media",
-          "signal_score": 55,
-          "confidence": "confirmed",
-          "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-con",
-          "published_at": "2026-12-26T19:00:00+08:00",
-          "collected_at": "2026-12-26T21:45:03+08:00",
-          "importance": "medium",
-          "tags": [
-            "3D打印机",
-            "硬件整活",
-            "Doom 3",
-            "极客改装"
           ]
         }
       ]

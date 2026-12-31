@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 15:24 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 19:37 (CST)。
 
 
 
@@ -46,6 +46,12 @@
 
 
 
+
+
+## 2026-12-31 19:37 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **SpaceX 揭晓 605 颗卫星“Lunarlink”星座计划，拟为月球提供高速互联网**（2026-12-31 · 媒体 · S:78）— 标志着商业航天与星链网络正式向深空和地月系延伸，对未来长期月球科考基础设施建设具有里程碑意义。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links)
+- **[显卡与二手]** **中国市场二手 DDR4 内存价格暴跌，部分模块降幅超过 70%**（2026-12-31 · 媒体 · S:75）— 反映了内存市场向 DDR5 过渡期中二手旧世代硬件的价值重估，对预算型装机市场产生直接冲击。 [TechPowerUp](https://www.techpowerup.com/356284/used-ddr4-memory-prices-plummet-in-china-some-modules-down-over-70)
 
 ## 2026-12-31 15:24 同步归档（+3 条）
 
