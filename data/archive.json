@@ -1,7 +1,80 @@
 {
-  "updated_at": "2026-12-31T03:54:52+08:00",
-  "total_archived": 140,
+  "updated_at": "2026-12-31T15:24:34+08:00",
+  "total_archived": 143,
   "items": [
+    {
+      "id": "ai-destroying-uk-job-market-20261231",
+      "title": "招聘机构报告显示 AI 正在重创英国就业市场：毕业生岗位暴跌近 80%，编程岗首当其冲",
+      "summary": "英国大型招聘巨头 Reed 发布的最新数据显示，其网站上发布的毕业生职位数量出现断崖式下跌，其中软件编程及相关技术岗位受 AI 普及的冲击最为严重。",
+      "why_it_matters": "直观反映了生成式 AI 在劳动力市场引发的实质性冲击，特别是对初级程序员与应届毕业生就业生态的颠覆性影响。",
+      "category_id": "ai",
+      "category_name": "AI 前沿",
+      "subcategory_id": "ai-models",
+      "subcategory_name": "模型与发布",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 78,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+      "published_at": "2026-12-31T02:59:33+08:00",
+      "collected_at": "2026-12-31T15:24:34+08:00",
+      "importance": "high",
+      "tags": [
+        "AI冲击",
+        "就业市场",
+        "英国",
+        "编程岗",
+        "行业报告"
+      ]
+    },
+    {
+      "id": "apex-neural-rendering-dlss-alternative-20261231",
+      "title": "Apex Neural Rendering 发布 0.2.0 版本，推出支持 AMD、Intel 及 NVIDIA 的神经超分与光追重建方案",
+      "summary": "Apex Compute 推出了旨在对标 DLSS 的通用神经渲染替代方案，宣称在特定测试中能实现高达 30% 的性能优势，且不限显卡品牌，全面兼容三大主流硬件厂商。",
+      "why_it_matters": "跨平台的通用 AI 渲染与超分辨率技术可能打破英伟达 DLSS 的生态壁垒，对未来游戏画面渲染技术产生深远影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/apex-neural-rendering-adds-super-resolution-and-ray-reconstruction-claims-up-to-30-lead-over-dlss",
+      "published_at": "2026-12-31T03:30:59+08:00",
+      "collected_at": "2026-12-31T15:24:34+08:00",
+      "importance": "high",
+      "tags": [
+        "AI渲染",
+        "DLSS",
+        "超分辨率",
+        "跨平台"
+      ]
+    },
+    {
+      "id": "intel-core-ultra-9-4950h-nova-lake-h-20261231",
+      "title": "英特尔 Core Ultra 9 4950H“Nova Lake-H”移动处理器曝光，拥有 16 核心与 5.2GHz 加速频率",
+      "summary": "戴尔下一代 Pro Precision 笔记本现身 Geekbench，搭载英特尔即将推出的 Core Ultra 4000 系列移动处理器，其中 Core Ultra 9 4950H 采用 16 核心设计，最高加速频率可达 5.2 GHz。",
+      "why_it_matters": "标志着英特尔新一代移动端平台在架构与能效上的重要演进，备受高端轻薄与工作站笔记本市场关注。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/intel-core-ultra-9-4950h-nova-lake-h-with-16-cores-and-5-2-ghz-boost-surfaces",
+      "published_at": "2026-12-31T04:40:58+08:00",
+      "collected_at": "2026-12-31T15:24:34+08:00",
+      "importance": "high",
+      "tags": [
+        "英特尔",
+        "Nova Lake",
+        "移动处理器",
+        "Geekbench"
+      ]
+    },
     {
       "id": "amd-rdna5-alphatrion2-gpus-20261231",
       "title": "AMD 正在测试 RDNA 5 AlphaTrion2 架构 GPU，包含 44、48 与 64 CU 多种规格",

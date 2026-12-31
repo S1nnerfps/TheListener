@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 03:54 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2026-12-31 15:24 (CST)。
 
 
 
@@ -45,6 +45,13 @@
 
 
 
+
+
+## 2026-12-31 15:24 同步归档（+3 条）
+
+- **[模型与发布]** **招聘机构报告显示 AI 正在重创英国就业市场：毕业生岗位暴跌近 80%，编程岗首当其冲**（2026-12-31 · 媒体 · S:78）— 直观反映了生成式 AI 在劳动力市场引发的实质性冲击，特别是对初级程序员与应届毕业生就业生态的颠覆性影响。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted)
+- **[显卡与二手]** **Apex Neural Rendering 发布 0.2.0 版本，推出支持 AMD、Intel 及 NVIDIA 的神经超分与光追重建方案**（2026-12-31 · 媒体 · S:75）— 跨平台的通用 AI 渲染与超分辨率技术可能打破英伟达 DLSS 的生态壁垒，对未来游戏画面渲染技术产生深远影响。 [VideoCardz](https://videocardz.com/newz/apex-neural-rendering-adds-super-resolution-and-ray-reconstruction-claims-up-to-30-lead-over-dlss)
+- **[显卡与二手]** **英特尔 Core Ultra 9 4950H“Nova Lake-H”移动处理器曝光，拥有 16 核心与 5.2GHz 加速频率**（2026-12-31 · 媒体 · S:72）— 标志着英特尔新一代移动端平台在架构与能效上的重要演进，备受高端轻薄与工作站笔记本市场关注。 [VideoCardz](https://videocardz.com/newz/intel-core-ultra-9-4950h-nova-lake-h-with-16-cores-and-5-2-ghz-boost-surfaces)
 
 ## 2026-12-31 03:54 同步归档（+2 条）
 
