@@ -1,7 +1,55 @@
 {
-  "updated_at": "2027-01-01T23:24:58+08:00",
-  "total_archived": 161,
+  "updated_at": "2027-01-02T04:30:23+08:00",
+  "total_archived": 163,
   "items": [
+    {
+      "id": "china-ai-law-draft-2027-01-02",
+      "title": "中国发布全面人工智能法案草案，赋权应对外部技术限制与跨境大模型监管",
+      "summary": "中国正式发布涵盖81条的全面人工智能法案草案，确立了国家层面的AI法律框架。提案赋予相关部门针对外部限制实施对等反制的权力，并进一步强化了大模型及离岸提供商的安全护栏与合规监管。",
+      "why_it_matters": "这是全球主要经济体针对AI产业出台的重磅综合性法律草案，将对国际大模型出海及跨境合规产生深远影响。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "official",
+      "signal_score": 85,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "published_at": "2027-01-02T02:02:37+08:00",
+      "collected_at": "2027-01-02T04:30:23+08:00",
+      "importance": "high",
+      "tags": [
+        "人工智能",
+        "法律法规",
+        "中国AI",
+        "合规监管"
+      ]
+    },
+    {
+      "id": "amds-next-gen-rdna-5-gpus-192-cus-2027-01-02",
+      "title": "【爆料】AMD RDNA 5 驱动暗示下代旗舰架构最高支持 192 个计算单元",
+      "summary": "最新曝光的 Adrenalin 驱动文件显示，AMD RDNA 5 架构最高可支持 12 个着色引擎、共计 192 个计算单元（CU），规模达到现款旗舰 RX 9070 XT 的三倍。",
+      "why_it_matters": "显示出 AMD 下一代 GPU 架构在规格上的巨大跃升潜力，引发硬件社区对高端卡性能的高度期待。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "likely",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "published_at": "2027-01-02T03:10:18+08:00",
+      "collected_at": "2027-01-02T04:30:23+08:00",
+      "importance": "high",
+      "tags": [
+        "AMD",
+        "RDNA 5",
+        "显卡",
+        "GPU架构"
+      ]
+    },
     {
       "id": "apple-m4-nvidia-amd-egpu-windfall-2027-01-01",
       "title": "开源驱动突破：非官方 Windfall 驱动让 Apple M4 成功支持 AMD 与英伟达独显外接加速",

@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 23:24 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-02 04:30 (CST)。
 
 
 
@@ -53,6 +53,12 @@
 
 
 
+
+
+## 2027-01-02 04:30 同步归档（+2 条）
+
+- **[存储 SSD/HDD]** **中国发布全面人工智能法案草案，赋权应对外部技术限制与跨境大模型监管**（2027-01-02 · 官方 · S:85）— 这是全球主要经济体针对AI产业出台的重磅综合性法律草案，将对国际大模型出海及跨境合规产生深远影响。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers)
+- **[存储 SSD/HDD]** **【爆料】AMD RDNA 5 驱动暗示下代旗舰架构最高支持 192 个计算单元**（2027-01-02 · 媒体 · S:75）— 显示出 AMD 下一代 GPU 架构在规格上的巨大跃升潜力，引发硬件社区对高端卡性能的高度期待。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192)
 
 ## 2027-01-01 23:24 同步归档（+4 条）
 
