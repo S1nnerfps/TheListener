@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 19:52 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 23:24 (CST)。
 
 
 
@@ -52,6 +52,14 @@
 
 
 
+
+
+## 2027-01-01 23:24 同步归档（+4 条）
+
+- **[显卡与二手]** **开源驱动突破：非官方 Windfall 驱动让 Apple M4 成功支持 AMD 与英伟达独显外接加速**（2027-01-01 · 媒体 · S:88）— 打破了苹果架构对外部独立显卡的长期限制，为 Mac 用户带来了极具性价比的强力算力扩展方案。 [Tom's Hardware](https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads)
+- **[模型与发布]** **Epoch AI 报告：谷歌 TPU 崛起成英伟达在 AI 算力领域的主要劲敌，份额超 25%**（2027-01-01 · 媒体 · S:82）— 揭示了全球 AI 芯片市场格局的最新演变，谷歌 TPU 正在加速打破英伟达的垄断地位。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-com)
+- **[存储 SSD/HDD]** **TrendForce 预测：2027 年初 NAND 闪存面临供给过剩，消费级 SSD 价格有望进一步下跌**（2027-01-01 · 媒体 · S:75）— 直接影响存储硬件市场价格走势，对消费者和装机用户是明显的利好降价信号。 [Tom's Hardware](https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens)
+- **[显卡与二手]** **蓝宝石警告 RX 9070 XT 用户避免使用第三方 12V-2x6 电源线**（2027-01-01 · 媒体 · S:72）— 涉及新一代高功耗显卡的硬件安全与质保政策，提醒用户注意线材兼容风险。 [VideoCardz](https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables)
 
 ## 2027-01-01 19:52 同步归档（+3 条）
 
