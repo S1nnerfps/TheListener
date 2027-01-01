@@ -1,7 +1,204 @@
 {
-  "updated_at": "2027-01-01T04:14:28+08:00",
+  "updated_at": "2027-01-01T15:40:08+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2027-01-01T15-40",
+      "generated_at": "2027-01-01T15:40:08+08:00",
+      "items": [
+        {
+          "id": "colorful-rtx-5080-mini-leaks-2027-01-01",
+          "title": "七彩虹正筹备双风扇设计的 iGame GeForce RTX 5080 Mini 显卡",
+          "summary": "七彩虹正在扩展其 Mini 系列紧凑型显卡产品线，计划推出面向高端市场的 GeForce RTX 5080 Mini，采用双风扇散热设计。",
+          "why_it_matters": "首次有厂商将次旗舰级高端 GPU 做成紧凑型双风扇规格，为 ITX 及小机箱用户带来全新选择。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-leaks-out",
+          "published_at": "2027-01-01T04:05:26+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "high",
+          "tags": [
+            "显卡",
+            "七彩虹",
+            "RTX 5080",
+            "硬件"
+          ]
+        },
+        {
+          "id": "oracle-michigan-datacenter-tax-freeze-2027-01-01",
+          "title": "甲骨文价值 43 亿美元的密歇根州数据中心 12 年税收减免遭法院叫停",
+          "summary": "因当地业主提起诉讼并促使法官下达审查令，甲骨文在萨林镇投资 43 亿美元的数据中心项目原本计划生效的 12 年免税期被紧急冻结。",
+          "why_it_matters": "大厂巨额 AI 基础设施投资在地方上面临法律及社区阻力的典型案例。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-storage",
+          "subcategory_name": "存储 SSD/HDD",
+          "source_name": "Tom's Hardware",
+          "source_tier": "media",
+          "signal_score": 72,
+          "confidence": "confirmed",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+          "published_at": "2027-01-01T02:10:58+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "high",
+          "tags": [
+            "数据中心",
+            "甲骨文",
+            "基建",
+            "法律"
+          ]
+        },
+        {
+          "id": "lg-display-750hz-woled-2027-01-01",
+          "title": "LG Display 传闻拟于 2027 年底推出 750Hz QHD WOLED 面板",
+          "summary": "行业消息称 LG Display 正在开发一款 26.5 英寸的 WOLED 显示面板，原生支持 2560×1440 分辨率及惊人的 750Hz 超高刷新率。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 68,
+          "confidence": "likely",
+          "url": "https://videocardz.com/newz/lg-display-reportedly-plans-750hz-qhd-woled-panel-for-late-2027",
+          "published_at": "2027-01-01T03:08:47+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "medium",
+          "tags": [
+            "显示器",
+            "LG",
+            "高刷",
+            "WOLED"
+          ]
+        },
+        {
+          "id": "geekom-panther-lake-lpcamm2-2026-12-31",
+          "title": "GEEKOM 将在 CES 2027 展示搭载 64GB LPCAMM2-9600 内存的 Panther Lake 笔记本",
+          "summary": "GEEKOM 预热即将在 CES 2027 亮相的 GeekBook P14 Ultra 笔记本，确认将采用英特尔处理器及超规格的 64GB LPCAMM2 内存。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 62,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/geekom-teases-panther-lake-laptop-with-64gb-of-lpcamm2-9600-memory",
+          "published_at": "2026-12-31T22:34:41+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "medium",
+          "tags": [
+            "笔记本",
+            "英特尔",
+            "CES 2027",
+            "内存"
+          ]
+        },
+        {
+          "id": "mibr-bids-farewell-to-insani-2026-12-31",
+          "title": "MIBR 战队官方宣布与效力五年的年轻核心 insani 解除合约",
+          "summary": "巴西老牌电竞俱乐部 MIBR 宣布告别现年 22 岁的明星选手 insani，后者在效力组织超过五年后将开启职业生涯的新挑战。",
+          "why_it_matters": "",
+          "category_id": "cs-valve",
+          "category_name": "CS & V社",
+          "subcategory_id": "cs-esports",
+          "subcategory_name": "CS 职业赛场",
+          "source_name": "HLTV",
+          "source_tier": "media",
+          "signal_score": 60,
+          "confidence": "confirmed",
+          "url": "https://www.hltv.org/news/46337/mibr-bid-farewell-to-insani",
+          "published_at": "2026-12-31T23:34:00+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "medium",
+          "tags": [
+            "CS",
+            "MIBR",
+            "转会",
+            "电竞"
+          ]
+        },
+        {
+          "id": "afmf-linux-version-210-2026-12-31",
+          "title": "非官方 Linux 版 AMD 帧生成工具 AFMF-Linux 更新至 2.1.0，新增 3× 和 4× 模式",
+          "summary": "开源 AMD 帧生成工具 AFMF-Linux 发布 2.1.0 版本，正式引入多帧生成功能，在原先基础上扩展支持 3 倍和 4 倍插帧。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/unofficial-amd-fluid-motion-frames-for-linux-adds-3x-and-4x-frame-generation",
+          "published_at": "2026-12-31T23:37:17+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "Linux",
+            "开源",
+            "驱动"
+          ]
+        },
+        {
+          "id": "openai-status-incident-2027-01-01",
+          "title": "OpenAI 状态报告：ChatGPT Work 及 Projects 功能短时出现高错误率故障现已修复",
+          "summary": "OpenAI 官方状态显示，在元旦当天部分用户在 iOS、Android 及网页端发送 ChatGPT Work 消息时遇到错误，现已全面恢复正常。",
+          "why_it_matters": "",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-incidents",
+          "subcategory_name": "大规模报错与故障",
+          "source_name": "OpenAI Status",
+          "source_tier": "official",
+          "signal_score": 55,
+          "confidence": "confirmed",
+          "url": "https://status.openai.com//incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S",
+          "published_at": "2027-01-01T04:09:00+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "medium",
+          "tags": [
+            "OpenAI",
+            "ChatGPT",
+            "服务故障"
+          ]
+        },
+        {
+          "id": "anthropic-claude-ios-status-2027-01-01",
+          "title": "Anthropic 确认 Claude iOS 应用内购故障已解决",
+          "summary": "Anthropic 发布状态公告称，此前影响 Claude iOS 端付费订阅及购买失败的异常问题已成功修复，用户若仍未同步权益可前往设置恢复。",
+          "why_it_matters": "",
+          "category_id": "ai",
+          "category_name": "AI 前沿",
+          "subcategory_id": "ai-incidents",
+          "subcategory_name": "大规模报错与故障",
+          "source_name": "Anthropic Status",
+          "source_tier": "official",
+          "signal_score": 50,
+          "confidence": "confirmed",
+          "url": "https://status.claude.com/incidents/69zc2j27fhhf",
+          "published_at": "2027-01-01T11:19:08+08:00",
+          "collected_at": "2027-01-01T15:40:08+08:00",
+          "importance": "medium",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "iOS",
+            "故障修复"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2027-01-01T04-14",
       "generated_at": "2027-01-01T04:14:28+08:00",
@@ -4015,84 +4212,6 @@
             "越狱",
             "自制固件",
             "帧生成"
-          ]
-        },
-        {
-          "id": "take-two-sixm-trademark-2026-12-27",
-          "title": "【爆料】Take-Two 申请 “SixM” 商标，或将覆盖多人模组与专用服务器",
-          "summary": "Take-Two Interactive 近期提交了一项名为“SixM”的新商标申请，其业务范围涵盖了多人游戏模组与服务器托管服务，引发业界对未来《GTA 6》PC端及多人社区生态布局的猜想。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "rumor",
-          "signal_score": 58,
-          "confidence": "likely",
-          "url": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers",
-          "published_at": "2026-12-27T06:59:38+08:00",
-          "collected_at": "2026-12-27T18:44:03+08:00",
-          "importance": "medium",
-          "tags": [
-            "Take-Two",
-            "GTA 6",
-            "模组",
-            "商标"
-          ]
-        }
-      ]
-    },
-    {
-      "run_id": "2026-12-27T14-36",
-      "generated_at": "2026-12-27T14:36:04+08:00",
-      "items": [
-        {
-          "id": "anbernic-mangmi-worn-storage-chips-2026-12-27",
-          "title": "【热议】多款安伯尼克与 MANGMI 掌机被曝出厂预装高度磨损闪存芯片",
-          "summary": "多名 Reddit 社区用户反映，他们购买的全新安伯尼克及 MANGMI 掌机自带的存储芯片在开机时便已经消耗了相当一部分额定寿命，引发玩家对二手或劣质回收闪存的强烈质疑。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "community_hot",
-          "signal_score": 65,
-          "confidence": "likely",
-          "url": "https://www.techpowerup.com/356144/anbernic-and-mangmi-handhelds-reportedly-ship-with-heavily-worn-storage-chips",
-          "published_at": "2026-12-27T07:58:17+08:00",
-          "collected_at": "2026-12-27T14:36:04+08:00",
-          "importance": "medium",
-          "tags": [
-            "掌机",
-            "安伯尼克",
-            "闪存",
-            "社区热议"
-          ]
-        },
-        {
-          "id": "steam-deck-sales-drop-2026-2026-12-27",
-          "title": "行业报告估算 Steam Deck 在 2026 年销量同比下降约 76%",
-          "summary": "根据 Linux 游戏网站 Boiling Steam 的估算数据，Valve 在 2026 年售出的 Steam Deck 约为 27 万台，较 2025 年的约 113 万台出现大幅下滑。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 58,
-          "confidence": "likely",
-          "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
-          "published_at": "2026-12-27T06:01:41+08:00",
-          "collected_at": "2026-12-27T14:36:04+08:00",
-          "importance": "medium",
-          "tags": [
-            "Steam Deck",
-            "Valve",
-            "销量",
-            "掌机"
           ]
         }
       ]

@@ -1,7 +1,55 @@
 {
-  "updated_at": "2027-01-01T04:14:28+08:00",
-  "total_archived": 152,
+  "updated_at": "2027-01-01T15:40:08+08:00",
+  "total_archived": 154,
   "items": [
+    {
+      "id": "colorful-rtx-5080-mini-leaks-2027-01-01",
+      "title": "七彩虹正筹备双风扇设计的 iGame GeForce RTX 5080 Mini 显卡",
+      "summary": "七彩虹正在扩展其 Mini 系列紧凑型显卡产品线，计划推出面向高端市场的 GeForce RTX 5080 Mini，采用双风扇散热设计。",
+      "why_it_matters": "首次有厂商将次旗舰级高端 GPU 做成紧凑型双风扇规格，为 ITX 及小机箱用户带来全新选择。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-leaks-out",
+      "published_at": "2027-01-01T04:05:26+08:00",
+      "collected_at": "2027-01-01T15:40:08+08:00",
+      "importance": "high",
+      "tags": [
+        "显卡",
+        "七彩虹",
+        "RTX 5080",
+        "硬件"
+      ]
+    },
+    {
+      "id": "oracle-michigan-datacenter-tax-freeze-2027-01-01",
+      "title": "甲骨文价值 43 亿美元的密歇根州数据中心 12 年税收减免遭法院叫停",
+      "summary": "因当地业主提起诉讼并促使法官下达审查令，甲骨文在萨林镇投资 43 亿美元的数据中心项目原本计划生效的 12 年免税期被紧急冻结。",
+      "why_it_matters": "大厂巨额 AI 基础设施投资在地方上面临法律及社区阻力的典型案例。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+      "published_at": "2027-01-01T02:10:58+08:00",
+      "collected_at": "2027-01-01T15:40:08+08:00",
+      "importance": "high",
+      "tags": [
+        "数据中心",
+        "甲骨文",
+        "基建",
+        "法律"
+      ]
+    },
     {
       "id": "nsa-cisa-nist-ai-crypto-weakness-2027-01-01",
       "title": "美政府五大机构确认 AI 发现公钥密码学漏洞，敦促立即弃用部分传统标准",

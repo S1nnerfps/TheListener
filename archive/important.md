@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 04:14 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 15:40 (CST)。
 
 
 
@@ -50,6 +50,12 @@
 
 
 
+
+
+## 2027-01-01 15:40 同步归档（+2 条）
+
+- **[显卡与二手]** **七彩虹正筹备双风扇设计的 iGame GeForce RTX 5080 Mini 显卡**（2027-01-01 · 媒体 · S:75）— 首次有厂商将次旗舰级高端 GPU 做成紧凑型双风扇规格，为 ITX 及小机箱用户带来全新选择。 [VideoCardz](https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-leaks-out)
+- **[存储 SSD/HDD]** **甲骨文价值 43 亿美元的密歇根州数据中心 12 年税收减免遭法院叫停**（2027-01-01 · 媒体 · S:72）— 大厂巨额 AI 基础设施投资在地方上面临法律及社区阻力的典型案例。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect)
 
 ## 2027-01-01 04:14 同步归档（+1 条）
 
