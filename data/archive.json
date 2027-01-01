@@ -1,7 +1,76 @@
 {
-  "updated_at": "2027-01-01T15:40:08+08:00",
-  "total_archived": 154,
+  "updated_at": "2027-01-01T19:52:49+08:00",
+  "total_archived": 157,
   "items": [
+    {
+      "id": "developer-jams-sub-1mb-ai-model-onto-ti84-calculator-2027-01-01",
+      "title": "开发者成功将不足 1MB 的 AI 模型移植至 TI-84 计算器并实现离线运行",
+      "summary": "有开发者将体积不到 1MB、包含 374 万个权重的微型语言模型 CalcLM 成功运行在配备 48MHz CPU 与 150KB RAM 的 TI-84 Plus CE 计算器上，可在完全离线状态下自主编写 TI-BASIC 程序。",
+      "why_it_matters": "展示了极低算力边缘设备上运行大语言模型的极限探索，对端侧轻量化 AI 落地具有极高参考价值。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-storage",
+      "subcategory_name": "存储 SSD/HDD",
+      "source_name": "Tom's Hardware",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+      "published_at": "2027-01-01T19:40:00+08:00",
+      "collected_at": "2027-01-01T19:52:49+08:00",
+      "importance": "high",
+      "tags": [
+        "AI模型",
+        "边缘计算",
+        "硬件极客"
+      ]
+    },
+    {
+      "id": "amd-rdna-5-driver-192-compute-units-2027-01-01",
+      "title": "AMD RDNA 5 驱动曝光：最高支持 192 个计算单元，Medusa 核显规格流出",
+      "summary": "最新泄露的 AMD 显卡驱动代码显示，RDNA 5 架构将着色器引擎数量提升了一倍，最高有望支持 192 个计算单元（CU），同时曝光了下一代 Medusa 架构集成显卡的相关规格。",
+      "why_it_matters": "AMD 下一代架构核心规模与规格的首次曝光，揭示了其未来旗舰 GPU 在图形与并行计算性能上的大幅跃升。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 74,
+      "confidence": "likely",
+      "url": "https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface",
+      "published_at": "2027-01-01T16:10:06+08:00",
+      "collected_at": "2027-01-01T19:52:49+08:00",
+      "importance": "high",
+      "tags": [
+        "AMD",
+        "RDNA 5",
+        "GPU驱动"
+      ]
+    },
+    {
+      "id": "asus-mystery-graphics-card-triple-fan-ces-2027-2027-01-01",
+      "title": "华硕神秘三风扇散热显卡曝光，预计将于 CES 2027 正式发布",
+      "summary": "华硕官方分享了一张疑似全新三风扇散热设计的显卡预告图，外界推测该产品属于即将扩充的 PRIME 显卡系列，并有望在 CES 2027 大展期间亮相。",
+      "why_it_matters": "一线显卡大厂在 CES 前夕释出全新系列或非公版外观设计，预示着新一代桌面显卡矩阵将迎来重要扩充。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 72,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/asus-mystery-graphics-card-features-triple-fan-cooling-design-launches-at-ces-2027",
+      "published_at": "2027-01-01T17:16:11+08:00",
+      "collected_at": "2027-01-01T19:52:49+08:00",
+      "importance": "high",
+      "tags": [
+        "华硕",
+        "显卡",
+        "CES 2027"
+      ]
+    },
     {
       "id": "colorful-rtx-5080-mini-leaks-2027-01-01",
       "title": "七彩虹正筹备双风扇设计的 iGame GeForce RTX 5080 Mini 显卡",

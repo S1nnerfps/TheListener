@@ -1,6 +1,6 @@
 # The Listener — 重要信息归档
 
-> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 15:40 (CST)。
+> 仅永久保留高重要度（`High`）条目，与 HTTP 平台「重要归档」同步。最后更新：2027-01-01 19:52 (CST)。
 
 
 
@@ -51,6 +51,13 @@
 
 
 
+
+
+## 2027-01-01 19:52 同步归档（+3 条）
+
+- **[存储 SSD/HDD]** **开发者成功将不足 1MB 的 AI 模型移植至 TI-84 计算器并实现离线运行**（2027-01-01 · 媒体 · S:75）— 展示了极低算力边缘设备上运行大语言模型的极限探索，对端侧轻量化 AI 落地具有极高参考价值。 [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb)
+- **[显卡与二手]** **AMD RDNA 5 驱动曝光：最高支持 192 个计算单元，Medusa 核显规格流出**（2027-01-01 · 媒体 · S:74）— AMD 下一代架构核心规模与规格的首次曝光，揭示了其未来旗舰 GPU 在图形与并行计算性能上的大幅跃升。 [VideoCardz](https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface)
+- **[显卡与二手]** **华硕神秘三风扇散热显卡曝光，预计将于 CES 2027 正式发布**（2027-01-01 · 媒体 · S:72）— 一线显卡大厂在 CES 前夕释出全新系列或非公版外观设计，预示着新一代桌面显卡矩阵将迎来重要扩充。 [VideoCardz](https://videocardz.com/newz/asus-mystery-graphics-card-features-triple-fan-cooling-design-launches-at-ces-2027)
 
 ## 2027-01-01 15:40 同步归档（+2 条）
 
