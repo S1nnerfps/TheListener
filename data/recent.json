@@ -1,7 +1,85 @@
 {
-  "updated_at": "2027-01-02T15:11:26+08:00",
+  "updated_at": "2027-01-02T18:52:09+08:00",
   "retention_hours": 120,
   "runs": [
+    {
+      "run_id": "2027-01-02T18-52",
+      "generated_at": "2027-01-02T18:52:09+08:00",
+      "items": [
+        {
+          "id": "apple-m4-egpu-windfall-driver-2027-01-01",
+          "title": "开源驱动突破：Windfall 驱动让 Apple M4 成功支持 AMD 与英伟达独显外接加速",
+          "summary": "开发者 Jeff Geerling 推出了开源 Metal 驱动程序 Windfall，成功突破了 Apple Silicon 的限制，首次让搭载 M4 芯片的 Mac 设备支持外接 AMD 与英伟达独立显卡（eGPU）加速。",
+          "why_it_matters": "打破了 Apple Silicon 平台长期以来无法外接主流独显的硬件生态壁垒，极大拓展了 Mac 在图形渲染和 AI 计算领域的扩展潜力。",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "VideoCardz",
+          "source_tier": "media",
+          "signal_score": 75,
+          "confidence": "confirmed",
+          "url": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
+          "published_at": "2027-01-01T19:40:04+08:00",
+          "collected_at": "2027-01-02T18:52:09+08:00",
+          "importance": "high",
+          "tags": [
+            "Apple M4",
+            "eGPU",
+            "开源驱动",
+            "AMD",
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "mechrevo-ryzen-7-9800hx3d-2027-01-02",
+          "title": "【爆料】机械革命预热蛟龙 16 Pro 游戏本，或首发 AMD 未发布锐龙 7 9800HX3D",
+          "summary": "机械革命近日发布 CES 2027 预热海报，暗示其新款蛟龙 16 Pro 游戏本将搭载 AMD 最新的“X3D 技术”。外界推测该机有望首发尚未正式官宣的移动端旗舰处理器锐龙 7 9800HX3D。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "rumor",
+          "signal_score": 68,
+          "confidence": "likely",
+          "url": "https://www.techpowerup.com/356318/mechrevos-next-x3d-gaming-laptop-could-feature-amds-unreleased-ryzen-7-9800hx3d",
+          "published_at": "2027-01-02T07:58:14+08:00",
+          "collected_at": "2027-01-02T18:52:09+08:00",
+          "importance": "medium",
+          "tags": [
+            "AMD",
+            "机械革命",
+            "笔记本",
+            "X3D"
+          ]
+        },
+        {
+          "id": "asus-ces-2027-triple-fan-gpu-2027-01-02",
+          "title": "华硕 ROG 中国社媒释出 CES 2027 预热，神秘三风扇显卡曝光",
+          "summary": "华硕 ROG 品牌通过官方微博发布了 CES 2027 的最新预热海报，展示了一款采用全新三风扇散热设计的神秘显卡。该卡并未直接标注 ROG 专属标志，引发业界对其属于新一代旗舰显卡系列的猜测。",
+          "why_it_matters": "",
+          "category_id": "hardware",
+          "category_name": "硬件行情",
+          "subcategory_id": "hw-gpu",
+          "subcategory_name": "显卡与二手",
+          "source_name": "TechPowerUp",
+          "source_tier": "media",
+          "signal_score": 58,
+          "confidence": "confirmed",
+          "url": "https://www.techpowerup.com/356316/asus-teases-a-new-triple-fan-graphics-card-for-ces-2027",
+          "published_at": "2027-01-02T07:32:04+08:00",
+          "collected_at": "2027-01-02T18:52:09+08:00",
+          "importance": "medium",
+          "tags": [
+            "华硕",
+            "CES 2027",
+            "显卡"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "2027-01-02T15-11",
       "generated_at": "2027-01-02T15:11:26+08:00",
@@ -3720,30 +3798,6 @@
           ]
         },
         {
-          "id": "asrock-ces2027-preview-20261229",
-          "title": "华擎提前预热 CES 2027 新品矩阵：涵盖 Z990 主板、3000W 电源及 520Hz 显示器",
-          "summary": "华擎公布 CES 2027 参展阵容，包括面向英特尔新一代处理器的 Z990 主板、多款创新显示器、3000W 巨型电源及高端水冷和显卡产品线。",
-          "why_it_matters": "",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "TechPowerUp",
-          "source_tier": "media",
-          "signal_score": 63,
-          "confidence": "confirmed",
-          "url": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
-          "published_at": "2026-12-28T18:47:03+08:00",
-          "collected_at": "2026-12-29T04:20:04+08:00",
-          "importance": "medium",
-          "tags": [
-            "华擎",
-            "CES 2027",
-            "主板",
-            "电源"
-          ]
-        },
-        {
           "id": "aoc-710hz-ips-monitor-20261229",
           "title": "AOC 在国内推出 Q27G41SE6 游戏显示器：搭载 710Hz 三模 Fast IPS 面板",
           "summary": "AOC 延续行业高刷浪潮，在其中国产品目录中新增一款 27 英寸、具备 710Hz 极高刷新率的三模 Fast IPS 游戏显示屏。",
@@ -3838,30 +3892,6 @@
             "SSD",
             "赛博朋克2077",
             "售后"
-          ]
-        },
-        {
-          "id": "pgl-lodz-invites-20261229",
-          "title": "PGL 公布 PGL Lodz 赛事受邀战队名单：Spirit 与 Aurora 确认婉拒邀请",
-          "summary": "赛事主办方 PGL 正式公布了 PGL Lodz 的直邀战队阵容，其中 Spirit 和 Aurora 两支知名战队选择婉拒本次赛事邀请。",
-          "why_it_matters": "",
-          "category_id": "cs-valve",
-          "category_name": "CS & V社",
-          "subcategory_id": "cs-esports",
-          "subcategory_name": "CS 职业赛场",
-          "source_name": "HLTV",
-          "source_tier": "media",
-          "signal_score": 52,
-          "confidence": "confirmed",
-          "url": "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
-          "published_at": "2026-12-28T17:30:00+08:00",
-          "collected_at": "2026-12-29T04:20:04+08:00",
-          "importance": "medium",
-          "tags": [
-            "CS2",
-            "PGL",
-            "Spirit",
-            "Aurora"
           ]
         }
       ]
@@ -4114,30 +4144,6 @@
             "HBM4E",
             "内存",
             "AI硬件"
-          ]
-        },
-        {
-          "id": "amd-ryzen-japan-market-share-20261228",
-          "title": "AMD 锐龙处理器称霸日本秋叶原市场：占有率达 70%，部分零售商峰值突破 90%",
-          "summary": "根据日本 ITmedia 对秋叶原主流硬件零售商 2026 年度 CPU 销售数据的统计，AMD 锐龙处理器在当地市场占有率高达 70%，部分店铺的销量占比甚至达到了 90% 的历史新高。",
-          "why_it_matters": "AMD 在零售市场的压倒性表现反映出其在 DIY 玩家群体中的强大统治力。",
-          "category_id": "hardware",
-          "category_name": "硬件行情",
-          "subcategory_id": "hw-gpu",
-          "subcategory_name": "显卡与二手",
-          "source_name": "VideoCardz",
-          "source_tier": "media",
-          "signal_score": 75,
-          "confidence": "confirmed",
-          "url": "https://videocardz.com/newz/amd-ryzen-accounted-for-70-of-japans-akihabara-cpu-sales-reaching-90-at-some-store",
-          "published_at": "2026-12-28T18:32:34+08:00",
-          "collected_at": "2026-12-28T20:30:29+08:00",
-          "importance": "high",
-          "tags": [
-            "AMD",
-            "锐龙",
-            "CPU",
-            "市场份额"
           ]
         },
         {

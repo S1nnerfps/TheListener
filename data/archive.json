@@ -1,7 +1,32 @@
 {
-  "updated_at": "2027-01-02T15:11:26+08:00",
-  "total_archived": 164,
+  "updated_at": "2027-01-02T18:52:09+08:00",
+  "total_archived": 165,
   "items": [
+    {
+      "id": "apple-m4-egpu-windfall-driver-2027-01-01",
+      "title": "开源驱动突破：Windfall 驱动让 Apple M4 成功支持 AMD 与英伟达独显外接加速",
+      "summary": "开发者 Jeff Geerling 推出了开源 Metal 驱动程序 Windfall，成功突破了 Apple Silicon 的限制，首次让搭载 M4 芯片的 Mac 设备支持外接 AMD 与英伟达独立显卡（eGPU）加速。",
+      "why_it_matters": "打破了 Apple Silicon 平台长期以来无法外接主流独显的硬件生态壁垒，极大拓展了 Mac 在图形渲染和 AI 计算领域的扩展潜力。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
+      "published_at": "2027-01-01T19:40:04+08:00",
+      "collected_at": "2027-01-02T18:52:09+08:00",
+      "importance": "high",
+      "tags": [
+        "Apple M4",
+        "eGPU",
+        "开源驱动",
+        "AMD",
+        "NVIDIA"
+      ]
+    },
     {
       "id": "asus-rog-zephyrus-2027-leak-2027-01-01",
       "title": "华硕 2027 款 ROG 冰刃/幻系列笔记本规格前瞻：将引入下一代锐龙、Nova Lake 及 RTX 5090",
