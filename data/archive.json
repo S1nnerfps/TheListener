@@ -1,7 +1,31 @@
 {
-  "updated_at": "2027-01-02T04:30:23+08:00",
-  "total_archived": 163,
+  "updated_at": "2027-01-02T15:11:26+08:00",
+  "total_archived": 164,
   "items": [
+    {
+      "id": "asus-rog-zephyrus-2027-leak-2027-01-01",
+      "title": "华硕 2027 款 ROG 冰刃/幻系列笔记本规格前瞻：将引入下一代锐龙、Nova Lake 及 RTX 5090",
+      "summary": "在一篇获华硕赞助的前瞻文章中，2027 年全新 ROG 幻系列笔记本的配置提前泄露，确认将搭载 AMD 下一代移动处理器、英特尔 Nova Lake 处理器及顶级 RTX 5090 笔记本显卡。",
+      "why_it_matters": "旗舰游戏本提前换代揭晓，全面迈入次世代移动级 AI 与图形算力新高度。",
+      "category_id": "hardware",
+      "category_name": "硬件行情",
+      "subcategory_id": "hw-gpu",
+      "subcategory_name": "显卡与二手",
+      "source_name": "VideoCardz",
+      "source_tier": "media",
+      "signal_score": 75,
+      "confidence": "confirmed",
+      "url": "https://videocardz.com/newz/asus-rog-zephyrus-g14-and-g16-2027-laptops-leak-with-next-gen-ryzen-nova-lake-and-rtx-5090",
+      "published_at": "2027-01-01T21:46:10+08:00",
+      "collected_at": "2027-01-02T15:11:26+08:00",
+      "importance": "high",
+      "tags": [
+        "华硕",
+        "ROG",
+        "笔记本",
+        "CES2027"
+      ]
+    },
     {
       "id": "china-ai-law-draft-2027-01-02",
       "title": "中国发布全面人工智能法案草案，赋权应对外部技术限制与跨境大模型监管",
